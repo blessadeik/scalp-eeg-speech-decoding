@@ -1,0 +1,123 @@
+{
+  "run_id": "20260901_162029_bandpower_lr_karaone_LOSO",
+  "timestamp": "2026-09-01T16:20:29",
+  "status": "OK",
+  "git_rev": "8e1b8cc",
+  "git_sha": "8e1b8ccb8b04ddedf75a9176ea758c328601e78b",
+  "dirty_worktree": false,
+  "python": "3.10.11",
+  "device": "cpu",
+  "wall_clock_s": 0.0,
+  "model": "bandpower_lr",
+  "dataset": "karaone",
+  "protocol": "LOSO",
+  "task": "SHUFFLE_CONTROL_route_b_separated",
+  "task_name": "shuffle_route_b_separated",
+  "class_names": [
+    "0",
+    "1"
+  ],
+  "n_classes": 2,
+  "chance": 0.5,
+  "seed": 42,
+  "cache": "karaone_route_b_timeshift_128.0hz_1.0-45.0",
+  "cache_sha256": "8acc9e80172fd58997b8822f42f75a9ff860a0f3dabd9d110a437cbbde7d4f36",
+  "split_hash": "e1bccb982e27d2ac9252b11bf83e4e7fcef5524014f568a09ab00d5a1c0d976d",
+  "fold_split_hashes": [
+    "shuffle-route_b_separated"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.648,
+  "acc_std": 0.0,
+  "macro_f1": 0.3932038834951456,
+  "n_train": null,
+  "n_val": 0,
+  "n_test": 1000,
+  "n_subjects": 1,
+  "per_subject_accuracy": [
+    0.648
+  ],
+  "per_subject": {
+    "pooled": 0.648
+  },
+  "validation": {
+    "val_source": "none - this model performs no model selection",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.648,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.3932038834951456,
+    "macro_f1_std": 0.0,
+    "macro_recall_mean": 0.324,
+    "macro_recall_std": 0.0,
+    "macro_precision_mean": 0.5,
+    "macro_precision_std": 0.0,
+    "chance": 0.5
+  },
+  "folds": [
+    {
+      "fold_id": "pooled",
+      "n_test": 1000,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "shuffle-route_b_separated",
+      "accuracy": 0.648,
+      "macro_f1": 0.3932038834951456,
+      "macro_recall": 0.324,
+      "macro_precision": 0.5,
+      "per_class": {
+        "0": {
+          "f1": 0.7864077669902912,
+          "recall": 0.648,
+          "precision": 1.0
+        },
+        "1": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          648,
+          352
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "target": "route_b_separated",
+    "n_shuffle": 200,
+    "observed": 0.6475455206371237,
+    "chance": 0.5,
+    "null_mean": 0.49877864247711573,
+    "null_sd": 0.008490250449710055,
+    "null_p95": 0.5132675101615941,
+    "p_empirical": 0.004975124378109453,
+    "p_empirical_floor": 0.004975124378109453,
+    "n_draws_at_or_above_observed": 0,
+    "p_null_mean_above_chance": 0.9781208716991371,
+    "verdict": "OK",
+    "permutation": "within_subject",
+    "seed": 42,
+    "cache": "karaone_route_b_timeshift_128.0hz_1.0-45.0",
+    "arm": "separated",
+    "rest": "clearing_onset_2",
+    "speech": "thinking_onset_2",
+    "omp_num_threads": "4"
+  },
+  "notes": "Shuffle-label control for route_b_separated: speech-vs-rest, the paper's one positive finding. PROTOCOL.md invariant 5 requires one before any positive result is quoted, and an audit found that none of the four positives this manuscript quotes had one. Labels are permuted WITHIN SUBJECT and the identical pipeline re-run 200 times; a global permutation would also destroy the subject structure, so an inflated null could come from that rather than from the labels. The observed value is recomputed by the SAME code path as the null draws rather than copied from the parent run, so the comparison cannot drift if a loader changes. The null is judged by its MEAN against chance, which is what invariant 5 names, because this project has measured that LOSO nulls land on chance while within-subject nulls land BELOW it, making p_empirical anti-conservative within subject."
+}

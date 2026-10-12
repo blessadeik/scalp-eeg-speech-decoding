@@ -1,0 +1,952 @@
+{
+  "run_id": "20260901_140628_bandpower_lr_karaone_pairwise-transfer-(train-1-subject,-test-1-subject)",
+  "timestamp": "2026-09-01T14:06:28",
+  "status": "OK",
+  "git_rev": "f86008a",
+  "git_sha": "f86008a9328eb53cd745a13dbdb8d31d0d8aac73",
+  "dirty_worktree": true,
+  "python": "3.10.11",
+  "device": "cpu",
+  "wall_clock_s": 0.1,
+  "model": "bandpower_lr",
+  "dataset": "karaone",
+  "protocol": "pairwise-transfer (train 1 subject, test 1 subject)",
+  "task": "S7_TRANSFER_MATRIX",
+  "task_name": "s7_karaone_transfer",
+  "class_names": [
+    "8",
+    "9",
+    "10",
+    "11"
+  ],
+  "n_classes": 4,
+  "chance": 0.25,
+  "seed": 42,
+  "cache": "karaone_imagined_words_t0.0-5.0_128.0hz_1.0-45.0",
+  "cache_sha256": "2656535254e2e4127a8c2a4d130d7fc8a47cf83eb5b75a80b9ff1afabc836341",
+  "split_hash": "e1a679a3f8061e76132571e608dd9296c7233b8c62c50e1a3cf72ff5c7e43472",
+  "fold_split_hashes": [
+    "s7-karaone-sub-MM05",
+    "s7-karaone-sub-MM08",
+    "s7-karaone-sub-MM09",
+    "s7-karaone-sub-MM10",
+    "s7-karaone-sub-MM11",
+    "s7-karaone-sub-MM12",
+    "s7-karaone-sub-MM14",
+    "s7-karaone-sub-MM15",
+    "s7-karaone-sub-MM16",
+    "s7-karaone-sub-MM18",
+    "s7-karaone-sub-MM19",
+    "s7-karaone-sub-MM20",
+    "s7-karaone-sub-MM21",
+    "s7-karaone-sub-P02"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.2589285714285714,
+  "acc_std": 0.015175653314264239,
+  "macro_f1": 0.20555863571934346,
+  "n_train": null,
+  "n_val": 0,
+  "n_test": 672,
+  "n_subjects": 14,
+  "per_subject_accuracy": [
+    0.2708333333333333,
+    0.25,
+    0.2708333333333333,
+    0.25,
+    0.25,
+    0.2708333333333333,
+    0.25,
+    0.2708333333333333,
+    0.25,
+    0.22916666666666666,
+    0.25,
+    0.25,
+    0.2916666666666667,
+    0.2708333333333333
+  ],
+  "per_subject": {
+    "sub-MM05": 0.2708333333333333,
+    "sub-MM08": 0.25,
+    "sub-MM09": 0.2708333333333333,
+    "sub-MM10": 0.25,
+    "sub-MM11": 0.25,
+    "sub-MM12": 0.2708333333333333,
+    "sub-MM14": 0.25,
+    "sub-MM15": 0.2708333333333333,
+    "sub-MM16": 0.25,
+    "sub-MM18": 0.22916666666666666,
+    "sub-MM19": 0.25,
+    "sub-MM20": 0.25,
+    "sub-MM21": 0.2916666666666667,
+    "sub-P02": 0.2708333333333333
+  },
+  "validation": {
+    "val_source": "none - no model selection; every cell is a single fit",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.2589285714285714,
+    "accuracy_std": 0.015175653314264239,
+    "macro_f1_mean": 0.20555863571934346,
+    "macro_f1_std": 0.009551492027521745,
+    "macro_recall_mean": 0.1294642857142857,
+    "macro_recall_std": 0.007587826657132119,
+    "macro_precision_mean": 0.5,
+    "macro_precision_std": 0.0,
+    "chance": 0.25
+  },
+  "folds": [
+    {
+      "fold_id": "sub-MM05",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM05",
+      "accuracy": 0.2708333333333333,
+      "macro_f1": 0.21311475409836064,
+      "macro_recall": 0.13541666666666666,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4262295081967213,
+          "recall": 0.2708333333333333,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          13,
+          35,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM08",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM08",
+      "accuracy": 0.25,
+      "macro_f1": 0.2,
+      "macro_recall": 0.125,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4,
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          12,
+          36,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM09",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM09",
+      "accuracy": 0.2708333333333333,
+      "macro_f1": 0.21311475409836064,
+      "macro_recall": 0.13541666666666666,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4262295081967213,
+          "recall": 0.2708333333333333,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          13,
+          35,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM10",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM10",
+      "accuracy": 0.25,
+      "macro_f1": 0.2,
+      "macro_recall": 0.125,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4,
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          12,
+          36,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM11",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM11",
+      "accuracy": 0.25,
+      "macro_f1": 0.2,
+      "macro_recall": 0.125,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4,
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          12,
+          36,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM12",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM12",
+      "accuracy": 0.2708333333333333,
+      "macro_f1": 0.21311475409836064,
+      "macro_recall": 0.13541666666666666,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4262295081967213,
+          "recall": 0.2708333333333333,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          13,
+          35,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM14",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM14",
+      "accuracy": 0.25,
+      "macro_f1": 0.2,
+      "macro_recall": 0.125,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4,
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          12,
+          36,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM15",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM15",
+      "accuracy": 0.2708333333333333,
+      "macro_f1": 0.21311475409836064,
+      "macro_recall": 0.13541666666666666,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4262295081967213,
+          "recall": 0.2708333333333333,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          13,
+          35,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM16",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM16",
+      "accuracy": 0.25,
+      "macro_f1": 0.2,
+      "macro_recall": 0.125,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4,
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          12,
+          36,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM18",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM18",
+      "accuracy": 0.22916666666666666,
+      "macro_f1": 0.1864406779661017,
+      "macro_recall": 0.11458333333333333,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.3728813559322034,
+          "recall": 0.22916666666666666,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          11,
+          37,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM19",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM19",
+      "accuracy": 0.25,
+      "macro_f1": 0.2,
+      "macro_recall": 0.125,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4,
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          12,
+          36,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM20",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM20",
+      "accuracy": 0.25,
+      "macro_f1": 0.2,
+      "macro_recall": 0.125,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4,
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          12,
+          36,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM21",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-MM21",
+      "accuracy": 0.2916666666666667,
+      "macro_f1": 0.22580645161290322,
+      "macro_recall": 0.14583333333333334,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.45161290322580644,
+          "recall": 0.2916666666666667,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          14,
+          34,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-P02",
+      "n_test": 48,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "s7-karaone-sub-P02",
+      "accuracy": 0.2708333333333333,
+      "macro_f1": 0.21311475409836064,
+      "macro_recall": 0.13541666666666666,
+      "macro_precision": 0.5,
+      "per_class": {
+        "8": {
+          "f1": 0.4262295081967213,
+          "recall": 0.2708333333333333,
+          "precision": 1.0
+        },
+        "9": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "11": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          13,
+          35,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "corpus": "karaone",
+    "n_subjects": 14,
+    "n_test_per_subject": 48,
+    "threshold": 0.375,
+    "off_diag_mean": 0.25265567765567765,
+    "off_diag_max": 0.3958333333333333,
+    "off_diag_above_threshold": 1,
+    "off_diag_survive_fdr": 0,
+    "rsa_mean_r": 0.01789638932496076,
+    "rsa_p_empirical": 0.29850746268656714,
+    "n_perm": 200,
+    "cache": "karaone_imagined_words_t0.0-5.0_128.0hz_1.0-45.0",
+    "seed": 42,
+    "omp_num_threads": "4"
+  },
+  "notes": "S7, karaone. The experiment RESCUE_PLAN_v2 section 4 calls decisive and which had never been built. A pooled LOSO null cannot distinguish (i) subjects share a geometry but pooling averages incompatible individual mappings into noise, from (ii) nothing is shared. The transfer matrix separates them: every ordered pair trained on one subject and tested on another, so the test subject contributes no trial to fitting -- a stronger guarantee than LOSO. Off-diagonal cells are FDR-corrected across the whole n^2-n family. The RSA is CLASSIFIER-FREE, built from Riemannian distances between class-mean covariances, so shared geometry can be detected where no decoder transfers; its null permutes class labels WITHIN subject, which destroys class structure while preserving each subject's own covariance scale so a positive cannot come from subjects merely resembling each other. Descriptive only: nothing here selects a model."
+}

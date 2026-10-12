@@ -1,0 +1,605 @@
+{
+  "run_id": "20260728_213827_riemann_inner_speech_LOSO",
+  "timestamp": "2026-07-28T21:38:27",
+  "git_rev": "not-a-git-repo",
+  "python": "3.10.13",
+  "model": "riemann",
+  "dataset": "inner_speech",
+  "protocol": "LOSO",
+  "task": "4class_action",
+  "class_names": [
+    "pronounced/up",
+    "pronounced/down",
+    "pronounced/right",
+    "pronounced/left"
+  ],
+  "n_classes": 4,
+  "chance": 0.25,
+  "validation": {
+    "val_source": "none (no model selection; test scored once)",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "aggregate": {
+    "accuracy_mean": 0.24899074074074073,
+    "accuracy_std": 0.026605461203362397,
+    "macro_f1_mean": 0.1640994951177847,
+    "macro_f1_std": 0.03377975014880043,
+    "macro_recall_mean": 0.24899074074074073,
+    "macro_recall_std": 0.026605461203362397,
+    "macro_precision_mean": 0.19076792935707748,
+    "macro_precision_std": 0.06683229664874517,
+    "chance": 0.25
+  },
+  "folds": [
+    {
+      "fold_id": "sub-01",
+      "n_test": 200,
+      "accuracy": 0.265,
+      "macro_f1": 0.18904637775605518,
+      "macro_recall": 0.265,
+      "macro_precision": 0.26066176470588237,
+      "per_class": {
+        "pronounced/up": {
+          "f1": 0.07407407407407407,
+          "recall": 0.04,
+          "precision": 0.5
+        },
+        "pronounced/down": {
+          "f1": 0.32727272727272727,
+          "recall": 0.36,
+          "precision": 0.3
+        },
+        "pronounced/right": {
+          "f1": 0.3548387096774194,
+          "recall": 0.66,
+          "precision": 0.2426470588235294
+        },
+        "pronounced/left": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          2,
+          14,
+          34,
+          0
+        ],
+        [
+          0,
+          18,
+          32,
+          0
+        ],
+        [
+          1,
+          16,
+          33,
+          0
+        ],
+        [
+          1,
+          12,
+          37,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-02",
+      "n_test": 240,
+      "accuracy": 0.25,
+      "macro_f1": 0.1,
+      "macro_recall": 0.25,
+      "macro_precision": 0.0625,
+      "per_class": {
+        "pronounced/up": {
+          "f1": 0.4,
+          "recall": 1.0,
+          "precision": 0.25
+        },
+        "pronounced/down": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "pronounced/right": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "pronounced/left": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          60,
+          0,
+          0,
+          0
+        ],
+        [
+          60,
+          0,
+          0,
+          0
+        ],
+        [
+          60,
+          0,
+          0,
+          0
+        ],
+        [
+          60,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-03",
+      "n_test": 180,
+      "accuracy": 0.2222222222222222,
+      "macro_f1": 0.1599899218946838,
+      "macro_recall": 0.2222222222222222,
+      "macro_precision": 0.16771488469601675,
+      "per_class": {
+        "pronounced/up": {
+          "f1": 0.07407407407407407,
+          "recall": 0.044444444444444446,
+          "precision": 0.2222222222222222
+        },
+        "pronounced/down": {
+          "f1": 0.24489795918367346,
+          "recall": 0.26666666666666666,
+          "precision": 0.22641509433962265
+        },
+        "pronounced/right": {
+          "f1": 0.32098765432098764,
+          "recall": 0.5777777777777777,
+          "precision": 0.2222222222222222
+        },
+        "pronounced/left": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          2,
+          15,
+          28,
+          0
+        ],
+        [
+          2,
+          12,
+          30,
+          1
+        ],
+        [
+          3,
+          16,
+          26,
+          0
+        ],
+        [
+          2,
+          10,
+          33,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-04",
+      "n_test": 240,
+      "accuracy": 0.275,
+      "macro_f1": 0.14657104437471985,
+      "macro_recall": 0.275,
+      "macro_precision": 0.2316017316017316,
+      "per_class": {
+        "pronounced/up": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "pronounced/down": {
+          "f1": 0.17391304347826086,
+          "recall": 0.1,
+          "precision": 0.6666666666666666
+        },
+        "pronounced/right": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "pronounced/left": {
+          "f1": 0.41237113402061853,
+          "recall": 1.0,
+          "precision": 0.2597402597402597
+        }
+      },
+      "confusion": [
+        [
+          0,
+          2,
+          0,
+          58
+        ],
+        [
+          0,
+          6,
+          0,
+          54
+        ],
+        [
+          0,
+          1,
+          0,
+          59
+        ],
+        [
+          0,
+          0,
+          0,
+          60
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-05",
+      "n_test": 240,
+      "accuracy": 0.2791666666666667,
+      "macro_f1": 0.167512383713906,
+      "macro_recall": 0.2791666666666667,
+      "macro_precision": 0.15733421168203776,
+      "per_class": {
+        "pronounced/up": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "pronounced/down": {
+          "f1": 0.25806451612903225,
+          "recall": 0.2,
+          "precision": 0.36363636363636365
+        },
+        "pronounced/right": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "pronounced/left": {
+          "f1": 0.41198501872659177,
+          "recall": 0.9166666666666666,
+          "precision": 0.26570048309178745
+        }
+      },
+      "confusion": [
+        [
+          0,
+          11,
+          0,
+          49
+        ],
+        [
+          0,
+          12,
+          0,
+          48
+        ],
+        [
+          0,
+          5,
+          0,
+          55
+        ],
+        [
+          0,
+          5,
+          0,
+          55
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-06",
+      "n_test": 216,
+      "accuracy": 0.22685185185185186,
+      "macro_f1": 0.1684562341683085,
+      "macro_recall": 0.22685185185185186,
+      "macro_precision": 0.2375410733844469,
+      "per_class": {
+        "pronounced/up": {
+          "f1": 0.13157894736842105,
+          "recall": 0.09259259259259259,
+          "precision": 0.22727272727272727
+        },
+        "pronounced/down": {
+          "f1": 0.33636363636363636,
+          "recall": 0.6851851851851852,
+          "precision": 0.22289156626506024
+        },
+        "pronounced/right": {
+          "f1": 0.058823529411764705,
+          "recall": 0.037037037037037035,
+          "precision": 0.14285714285714285
+        },
+        "pronounced/left": {
+          "f1": 0.14705882352941177,
+          "recall": 0.09259259259259259,
+          "precision": 0.35714285714285715
+        }
+      },
+      "confusion": [
+        [
+          5,
+          45,
+          4,
+          0
+        ],
+        [
+          5,
+          37,
+          4,
+          8
+        ],
+        [
+          6,
+          45,
+          2,
+          1
+        ],
+        [
+          6,
+          39,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-07",
+      "n_test": 240,
+      "accuracy": 0.2833333333333333,
+      "macro_f1": 0.23615655891356827,
+      "macro_recall": 0.2833333333333333,
+      "macro_precision": 0.2997011144883485,
+      "per_class": {
+        "pronounced/up": {
+          "f1": 0.32727272727272727,
+          "recall": 0.3,
+          "precision": 0.36
+        },
+        "pronounced/down": {
+          "f1": 0.205607476635514,
+          "recall": 0.18333333333333332,
+          "precision": 0.23404255319148937
+        },
+        "pronounced/right": {
+          "f1": 0.031746031746031744,
+          "recall": 0.016666666666666666,
+          "precision": 0.3333333333333333
+        },
+        "pronounced/left": {
+          "f1": 0.38,
+          "recall": 0.6333333333333333,
+          "precision": 0.2714285714285714
+        }
+      },
+      "confusion": [
+        [
+          18,
+          9,
+          0,
+          33
+        ],
+        [
+          14,
+          11,
+          1,
+          34
+        ],
+        [
+          8,
+          16,
+          1,
+          35
+        ],
+        [
+          10,
+          11,
+          1,
+          38
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-08",
+      "n_test": 200,
+      "accuracy": 0.23,
+      "macro_f1": 0.13930878552971576,
+      "macro_recall": 0.23,
+      "macro_precision": 0.13863636363636364,
+      "per_class": {
+        "pronounced/up": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "pronounced/down": {
+          "f1": 0.19444444444444445,
+          "recall": 0.14,
+          "precision": 0.3181818181818182
+        },
+        "pronounced/right": {
+          "f1": 0.3627906976744186,
+          "recall": 0.78,
+          "precision": 0.23636363636363636
+        },
+        "pronounced/left": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          0,
+          2,
+          45,
+          3
+        ],
+        [
+          1,
+          7,
+          39,
+          3
+        ],
+        [
+          3,
+          6,
+          39,
+          2
+        ],
+        [
+          1,
+          7,
+          42,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-09",
+      "n_test": 240,
+      "accuracy": 0.2,
+      "macro_f1": 0.18281192681311664,
+      "macro_recall": 0.2,
+      "macro_precision": 0.2134286412512219,
+      "per_class": {
+        "pronounced/up": {
+          "f1": 0.2702702702702703,
+          "recall": 0.4166666666666667,
+          "precision": 0.2
+        },
+        "pronounced/down": {
+          "f1": 0.16393442622950818,
+          "recall": 0.16666666666666666,
+          "precision": 0.16129032258064516
+        },
+        "pronounced/right": {
+          "f1": 0.125,
+          "recall": 0.08333333333333333,
+          "precision": 0.25
+        },
+        "pronounced/left": {
+          "f1": 0.17204301075268819,
+          "recall": 0.13333333333333333,
+          "precision": 0.24242424242424243
+        }
+      },
+      "confusion": [
+        [
+          25,
+          22,
+          5,
+          8
+        ],
+        [
+          39,
+          10,
+          3,
+          8
+        ],
+        [
+          29,
+          17,
+          5,
+          9
+        ],
+        [
+          32,
+          13,
+          7,
+          8
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-10",
+      "n_test": 240,
+      "accuracy": 0.25833333333333336,
+      "macro_f1": 0.1511417180137731,
+      "macro_recall": 0.25833333333333336,
+      "macro_precision": 0.1385595081247255,
+      "per_class": {
+        "pronounced/up": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "pronounced/down": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "pronounced/right": {
+          "f1": 0.3895131086142322,
+          "recall": 0.8666666666666667,
+          "precision": 0.25120772946859904
+        },
+        "pronounced/left": {
+          "f1": 0.21505376344086022,
+          "recall": 0.16666666666666666,
+          "precision": 0.30303030303030304
+        }
+      },
+      "confusion": [
+        [
+          0,
+          0,
+          50,
+          10
+        ],
+        [
+          0,
+          0,
+          55,
+          5
+        ],
+        [
+          0,
+          0,
+          52,
+          8
+        ],
+        [
+          0,
+          0,
+          50,
+          10
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "cache": "inner_speech_c1_action_128.0hz_1.0-45.0",
+    "eval": "loso",
+    "n_folds": 5,
+    "notes": "Riemann InnerOvert LOSO",
+    "tmin": 1.0,
+    "tmax": 3.5
+  },
+  "notes": "Riemann InnerOvert LOSO"
+}

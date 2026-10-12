@@ -1,0 +1,47 @@
+data_root: ${oc.env:PROJECT_ROOT, .}/data
+
+# You can enable/disable any dataset below.
+datasets:
+  - name: inner_speech
+    type: inner_speech_bids               # use dedicated inner-speech loader
+    root: ${data_root}/raw/inner_speech   # OpenNeuro ds003626 (already BIDS)
+    # conditions:
+    #   0 = inner speech (imagined)
+    #   1 = pronounced speech (overt)
+    #   2 = visualized condition
+    conditions: [0]                       # [0] inner-only | [0,1] cross-paradigm
+    enabled: true
+
+  - name: karaone
+    type: bids                            # after convert KaraOne to BIDS
+    root: ${data_root}/bids/karaone
+    tasks: ["speech"]
+    enabled: false                        # enable after BIDS conversion is verified
+
+  # - name: speech_decoding_2025
+  #   type: bids
+  #   root: ${data_root}/raw/speech_decoding_2025
+  #   tasks: []
+  #   enabled: false
+
+# Global processing knobs
+# NOTE: sfreq_target and tmax here match the argparse defaults in scripts/train_model.py
+# (--sfreq 128, --tmax 0.6). If you change either value here, update the CLI defaults too.
+sfreq_target: 128
+tmin: -0.2
+tmax: 0.6
+
+# Inner Speech label map (ds003626 BDF stimulus codes → class names)
+# These are the ONLY 4 codes that mark speech-stimulus onsets.
+# All other codes (11-17, 21-23, 42/44-46, 51, 6x, 65536) are housekeeping.
+inner_speech_event_id:
+  up:    31
+  down:  32
+  right: 33
+  left:  34
+
+# Minimum trials per subject-session to include
+min_trials: 20
+
+#bash
+#python scripts/train_baseline_riemann_fast.py | tee runs/riemann_inner_$(date +%Y%m%d_%H%M).log

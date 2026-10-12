@@ -1,0 +1,229 @@
+{
+  "run_id": "20260802_055911_bandpower_lr_karaone_route_b_LOSO",
+  "timestamp": "2026-08-02T05:59:11",
+  "status": "OK",
+  "git_rev": "a8b3f9e",
+  "git_sha": "a8b3f9ee29082c80385213a8f36c7095dd1604db",
+  "dirty_worktree": true,
+  "python": "3.10.13",
+  "device": "cpu",
+  "wall_clock_s": 0.2,
+  "model": "bandpower_lr",
+  "dataset": "karaone_route_b",
+  "protocol": "LOSO",
+  "task": "speech-vs-rest",
+  "task_name": null,
+  "class_names": [
+    "rest",
+    "speech"
+  ],
+  "n_classes": 2,
+  "chance": 0.5,
+  "seed": 42,
+  "cache": "karaone_route_b_timeshift_128.0hz_1.0-45.0",
+  "cache_sha256": "4c571ab5a58e260112b653db17d2003f533ee20cc1c4ab3b3406b94740e0a3c8",
+  "split_hash": "d7e31f60168df272fb9d8a86720c5c0d859df743717da41c94bb1f9884579843",
+  "fold_split_hashes": [
+    "597f89b99061286953b3d9664e4bf9636e29f6e2f1524834db6667dfc835e2e9",
+    "84e12bd6f41b7438d6c464e79918faa0a993dce880fc484286106bf740f126e7",
+    "e798d7a195bbffdb35221f8c57447f99f18f44dd309eac585d99c517c95006b9",
+    "9cc9fc65bff30b2f18f6ee95ec850f399e6d9066b4a57f7480aa356926691e51"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.5672348484848485,
+  "acc_std": 0.04500846453907631,
+  "macro_f1": 0.5007668449521003,
+  "n_train": 3168,
+  "n_val": 0,
+  "n_test": 1056,
+  "n_subjects": 4,
+  "per_subject_accuracy": [
+    0.5075757575757576,
+    0.553030303030303,
+    0.6325757575757576,
+    0.5757575757575758
+  ],
+  "per_subject": {
+    "MM12": 0.5075757575757576,
+    "MM14": 0.553030303030303,
+    "MM16": 0.6325757575757576,
+    "MM21": 0.5757575757575758
+  },
+  "validation": {
+    "val_source": "none \u2014 this model performs no model selection; it is fitted once on the training rows and scored once on test",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.5672348484848485,
+    "accuracy_std": 0.04500846453907631,
+    "macro_f1_mean": 0.5007668449521003,
+    "macro_f1_std": 0.08927604218834606,
+    "macro_recall_mean": 0.5672348484848485,
+    "macro_recall_std": 0.04500846453907631,
+    "macro_precision_mean": 0.6713735230742415,
+    "macro_precision_std": 0.08702171441332832,
+    "chance": 0.5
+  },
+  "folds": [
+    {
+      "fold_id": "MM12",
+      "n_test": 264,
+      "n_train": 792,
+      "n_val": 0,
+      "split_hash": "597f89b99061286953b3d9664e4bf9636e29f6e2f1524834db6667dfc835e2e9",
+      "accuracy": 0.5075757575757576,
+      "macro_f1": 0.34995075384498825,
+      "macro_recall": 0.5075757575757576,
+      "macro_precision": 0.7519083969465649,
+      "per_class": {
+        "rest": {
+          "f1": 0.029850746268656716,
+          "recall": 0.015151515151515152,
+          "precision": 1.0
+        },
+        "speech": {
+          "f1": 0.6700507614213198,
+          "recall": 1.0,
+          "precision": 0.5038167938931297
+        }
+      },
+      "confusion": [
+        [
+          2,
+          130
+        ],
+        [
+          0,
+          132
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM14",
+      "n_test": 264,
+      "n_train": 792,
+      "n_val": 0,
+      "split_hash": "84e12bd6f41b7438d6c464e79918faa0a993dce880fc484286106bf740f126e7",
+      "accuracy": 0.553030303030303,
+      "macro_f1": 0.5251219512195122,
+      "macro_recall": 0.553030303030303,
+      "macro_precision": 0.569327731092437,
+      "per_class": {
+        "rest": {
+          "f1": 0.6402439024390244,
+          "recall": 0.7954545454545454,
+          "precision": 0.5357142857142857
+        },
+        "speech": {
+          "f1": 0.41,
+          "recall": 0.3106060606060606,
+          "precision": 0.6029411764705882
+        }
+      },
+      "confusion": [
+        [
+          105,
+          27
+        ],
+        [
+          91,
+          41
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM16",
+      "n_test": 264,
+      "n_train": 792,
+      "n_val": 0,
+      "split_hash": "e798d7a195bbffdb35221f8c57447f99f18f44dd309eac585d99c517c95006b9",
+      "accuracy": 0.6325757575757576,
+      "macro_f1": 0.5805199272691532,
+      "macro_recall": 0.6325757575757576,
+      "macro_precision": 0.7632478632478632,
+      "per_class": {
+        "rest": {
+          "f1": 0.7282913165266106,
+          "recall": 0.9848484848484849,
+          "precision": 0.5777777777777777
+        },
+        "speech": {
+          "f1": 0.4327485380116959,
+          "recall": 0.2803030303030303,
+          "precision": 0.9487179487179487
+        }
+      },
+      "confusion": [
+        [
+          130,
+          2
+        ],
+        [
+          95,
+          37
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM21",
+      "n_test": 264,
+      "n_train": 792,
+      "n_val": 0,
+      "split_hash": "9cc9fc65bff30b2f18f6ee95ec850f399e6d9066b4a57f7480aa356926691e51",
+      "accuracy": 0.5757575757575758,
+      "macro_f1": 0.5474747474747474,
+      "macro_recall": 0.5757575757575758,
+      "macro_precision": 0.601010101010101,
+      "per_class": {
+        "rest": {
+          "f1": 0.43434343434343436,
+          "recall": 0.32575757575757575,
+          "precision": 0.6515151515151515
+        },
+        "speech": {
+          "f1": 0.6606060606060606,
+          "recall": 0.8257575757575758,
+          "precision": 0.5505050505050505
+        }
+      },
+      "confusion": [
+        [
+          43,
+          89
+        ],
+        [
+          23,
+          109
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "model": "logreg on log band power",
+    "C": 0.1,
+    "feature_window_s": "[0.0, 4.0]",
+    "feature_bands_hz": "[[1.0, 4.0], [4.0, 8.0], [8.0, 13.0], [13.0, 20.0], [20.0, 30.0], [30.0, 45.0]]",
+    "n_features": 372,
+    "n_channels": 62,
+    "channels": "scalp",
+    "rereference_subset": true,
+    "control_cell": "C4-0",
+    "window_latencies_s": "{'clearing_onset_4': [-4.9970625000000055, -0.9970625000000055], 'thinking_onset_4': [2.026374999999973, 6.026374999999973], 'edge_gap_s': 3.023, 'centre_separation_s': 7.023}",
+    "seed": 42,
+    "cache": "karaone_route_b_timeshift_128.0hz_1.0-45.0",
+    "n_subjects": 4,
+    "sfreq": 128.0,
+    "l_freq": 1.0,
+    "h_freq": 45.0,
+    "signal_preprocessing": "re-extracted from .cnt with the build_route_b_cache.py chain verbatim: 60 Hz notch, 1-45 Hz, pick_types(eeg), CAR over 68, resample 128 Hz"
+  },
+  "notes": "Route B control cell C4-0: the cached window positions, re-extracted from raw \u2014 the anchor every other cell is a paired delta against"
+}

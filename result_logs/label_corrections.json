@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "created": "2026-07-30",
+  "stage": "S0-PRE-A verdict, applied in S0-PRE-B step 0",
+  "applies_to_dataset": "ds003626 (Inner Speech, Nieto et al. 2022)",
+  "reason": "S0-PRE-A (2026-07-30): the ds003626 condition codes were transposed in src/dataio/inner_speech_derivatives_loader.py for the entire project \u2014 code 0 was called 'inner' and code 1 'pronounced'. The correct mapping is 0=PRONOUNCED, 1=INNER, 2=visualized, established seven independent ways: the acquisition protocol's MATLAB source (Paradigms_order=[1,2,2,3,3] \u2014 one pronounced run, two inner, two visualized); the marker definitions; the authors' events decoder (21->0 Pron, 22->1 Im, 23->2 Vis); the authors' loading API; the observed 40/80/80 block structure in 30 of 30 sessions; the authors' EMG control excluding cond0 by name with 0 of 115 flags falling in cond0; and direct EXG 20-45 Hz measurement showing cond0 elevated ~9x in 10 of 10 subjects. The cached ARRAYS were always correct because caches select by condition CODE; only the names were wrong. See docs/S0_PRE_A_VERDICT.md.",
+  "condition_code_to_name": {
+    "0": "pronounced",
+    "1": "inner",
+    "2": "visualized"
+  },
+  "condition_code_to_previous_wrong_name": {
+    "0": "inner",
+    "1": "pronounced",
+    "2": "visualized"
+  },
+  "resolution_rule": "For any ds003626 run, resolve the condition from the CONDITION CODE embedded in config.cache (the 'cN' component), then map it through condition_code_to_name. Do NOT trust the run's stored `task` string, and do NOT edit the run JSONs \u2014 result_logs/ is append-only.",
+  "trial_budget_corrected": {
+    "pronounced": 1128,
+    "inner": 2236,
+    "visualized": 2276,
+    "note": "protocol ratio 1 : 2 : 2 for pronounced : inner : visualized"
+  },
+  "n_runs_affected": 12,
+  "runs": {
+    "20260721_111305_eegnet_inner_speech_LOSO": {
+      "cache": "inner_speech_c0_action_128.0hz_1.0-45.0",
+      "condition_codes": [
+        0
+      ],
+      "corrected_condition": [
+        "pronounced"
+      ],
+      "previously_labelled": [
+        "inner"
+      ],
+      "task_as_logged": "4class_shuffled_SANITY",
+      "accuracy_as_logged": 0.2803148148148148,
+      "corrected_task": "4class_shuffled_SANITY",
+      "direction_reversed": false
+    },
+    "20260727_145403_eegnet_inner_speech_LOSO": {
+      "cache": "inner_speech_c0_action_128.0hz_1.0-45.0",
+      "condition_codes": [
+        0
+      ],
+      "corrected_condition": [
+        "pronounced"
+      ],
+      "previously_labelled": [
+        "inner"
+      ],
+      "task_as_logged": "4class_action",
+      "accuracy_as_logged": 0.2443888888888889,
+      "corrected_task": "4class_action",
+      "direction_reversed": false
+    },
+    "20260727_153100_eegnet_inner_speech_within-subject-5fold": {
+      "cache": "inner_speech_c0_action_128.0hz_1.0-45.0",
+      "condition_codes": [
+        0
+      ],
+      "corrected_condition": [
+        "pronounced"
+      ],
+      "previously_labelled": [
+        "inner"
+      ],
+      "task_as_logged": "4class_action",
+      "accuracy_as_logged": 0.34224074074074073,
+      "corrected_task": "4class_action",
+      "direction_reversed": false
+    },
+    "20260727_214016_eegnet_inner_speech_within-subject-5fold": {
+      "cache": "inner_speech_c0_cue_128.0hz_1.0-45.0",
+      "condition_codes": [
+        0
+      ],
+      "corrected_condition": [
+        "pronounced"
+      ],
+      "previously_labelled": [
+        "inner"
+      ],
+      "task_as_logged": "4class_cue",
+      "accuracy_as_logged": 0.2856666666666667,
+      "corrected_task": "4class_cue",
+      "direction_reversed": false
+    },
+    "20260727_214559_eegnet_inner_speech_LOSO": {
+      "cache": "inner_speech_c0_cue_128.0hz_1.0-45.0",
+      "condition_codes": [
+        0
+      ],
+      "corrected_condition": [
+        "pronounced"
+      ],
+      "previously_labelled": [
+        "inner"
+      ],
+      "task_as_logged": "4class_cue",
+      "accuracy_as_logged": 0.2516481481481482,
+      "corrected_task": "4class_cue",
+      "direction_reversed": false
+    },
+    "20260728_194653_eegnet_inner_speech_LOSO": {
+      "cache": "inner_speech_c1_action_128.0hz_1.0-45.0",
+      "condition_codes": [
+        1
+      ],
+      "corrected_condition": [
+        "inner"
+      ],
+      "previously_labelled": [
+        "pronounced"
+      ],
+      "task_as_logged": "4class_action",
+      "accuracy_as_logged": 0.24854629629629632,
+      "corrected_task": "4class_action",
+      "direction_reversed": false
+    },
+    "20260728_213209_eegnet_inner_speech_within-subject-5fold": {
+      "cache": "inner_speech_c1_action_128.0hz_1.0-45.0",
+      "condition_codes": [
+        1
+      ],
+      "corrected_condition": [
+        "inner"
+      ],
+      "previously_labelled": [
+        "pronounced"
+      ],
+      "task_as_logged": "4class_action",
+      "accuracy_as_logged": 0.23918518518518522,
+      "corrected_task": "4class_action",
+      "direction_reversed": false
+    },
+    "20260728_213351_riemann_inner_speech_LOSO": {
+      "cache": "inner_speech_c0_action_128.0hz_1.0-45.0",
+      "condition_codes": [
+        0
+      ],
+      "corrected_condition": [
+        "pronounced"
+      ],
+      "previously_labelled": [
+        "inner"
+      ],
+      "task_as_logged": "4class_action",
+      "accuracy_as_logged": 0.2484074074074074,
+      "corrected_task": "4class_action",
+      "direction_reversed": false
+    },
+    "20260728_213827_riemann_inner_speech_LOSO": {
+      "cache": "inner_speech_c1_action_128.0hz_1.0-45.0",
+      "condition_codes": [
+        1
+      ],
+      "corrected_condition": [
+        "inner"
+      ],
+      "previously_labelled": [
+        "pronounced"
+      ],
+      "task_as_logged": "4class_action",
+      "accuracy_as_logged": 0.24899074074074073,
+      "corrected_task": "4class_action",
+      "direction_reversed": false
+    },
+    "20260728_225027_eegnet_inner_speech_xparadigm_LOSO": {
+      "cache": "inner_speech_c0_action_128.0hz_1.0-45.0+inner_speech_c1_action_128.0hz_1.0-45.0",
+      "condition_codes": [
+        0,
+        1
+      ],
+      "corrected_condition": [
+        "pronounced",
+        "inner"
+      ],
+      "previously_labelled": [
+        "inner",
+        "pronounced"
+      ],
+      "task_as_logged": "mixed-paradigm-direction",
+      "accuracy_as_logged": 0.24866137566137564,
+      "corrected_task": "mixed-paradigm-direction",
+      "direction_reversed": false,
+      "note": "Both conditions are pooled and the target is DIRECTION, so this run's result is unchanged by the correction."
+    },
+    "20260729_005413_eegnet_inner_speech_xparadigm_LOSO": {
+      "cache": "inner_speech_c0_action_128.0hz_1.0-45.0+inner_speech_c1_action_128.0hz_1.0-45.0",
+      "condition_codes": [
+        0,
+        1
+      ],
+      "corrected_condition": [
+        "pronounced",
+        "inner"
+      ],
+      "previously_labelled": [
+        "inner",
+        "pronounced"
+      ],
+      "task_as_logged": "transfer-imagined->overt",
+      "accuracy_as_logged": 0.24386111111111108,
+      "corrected_task": "transfer-overt->imagined",
+      "direction_reversed": true
+    },
+    "20260729_012959_eegnet_inner_speech_xparadigm_LOSO": {
+      "cache": "inner_speech_c0_action_128.0hz_1.0-45.0+inner_speech_c1_action_128.0hz_1.0-45.0",
+      "condition_codes": [
+        0,
+        1
+      ],
+      "corrected_condition": [
+        "pronounced",
+        "inner"
+      ],
+      "previously_labelled": [
+        "inner",
+        "pronounced"
+      ],
+      "task_as_logged": "transfer-overt->imagined",
+      "accuracy_as_logged": 0.268462962962963,
+      "corrected_task": "transfer-imagined->overt",
+      "direction_reversed": true
+    }
+  }
+}

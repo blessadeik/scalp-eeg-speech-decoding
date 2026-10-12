@@ -1,0 +1,167 @@
+{
+  "run_id": "20260902_092921_bandpower_lr_bcic2020_SC-LOSO",
+  "timestamp": "2026-09-02T09:29:21",
+  "status": "OK",
+  "git_rev": "a567f94",
+  "git_sha": "a567f94ec28a775c3597225d779b3fe41872c334",
+  "dirty_worktree": true,
+  "python": "3.10.11",
+  "device": "cpu",
+  "wall_clock_s": 0.0,
+  "model": "bandpower_lr",
+  "dataset": "bcic2020",
+  "protocol": "SC-LOSO",
+  "task": "SHUFFLE_CONTROL_calib_bcic_target_only",
+  "task_name": "shuffle_calib_bcic_target_only",
+  "class_names": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "n_classes": 5,
+  "chance": 0.2,
+  "seed": 42,
+  "cache": "bcic2020_imagined5_128.0hz_1.0-45.0",
+  "cache_sha256": "10b6a56559263178eb16d43a85ed9052a7250011150d4d382c018169ab0a0e94",
+  "split_hash": "03f43cd7afdc1566c64c7aba68364e5461cf55fd0dc64ed2c50c386299b015be",
+  "fold_split_hashes": [
+    "shuffle-calib_bcic_target_only"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.295,
+  "acc_std": 0.0,
+  "macro_f1": 0.2277992277992278,
+  "n_train": null,
+  "n_val": 0,
+  "n_test": 1000,
+  "n_subjects": 1,
+  "per_subject_accuracy": [
+    0.295
+  ],
+  "per_subject": {
+    "pooled": 0.295
+  },
+  "validation": {
+    "val_source": "none - this model performs no model selection",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.295,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.2277992277992278,
+    "macro_f1_std": 0.0,
+    "macro_recall_mean": 0.1475,
+    "macro_recall_std": 0.0,
+    "macro_precision_mean": 0.5,
+    "macro_precision_std": 0.0,
+    "chance": 0.2
+  },
+  "folds": [
+    {
+      "fold_id": "pooled",
+      "n_test": 1000,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "shuffle-calib_bcic_target_only",
+      "accuracy": 0.295,
+      "macro_f1": 0.2277992277992278,
+      "macro_recall": 0.1475,
+      "macro_precision": 0.5,
+      "per_class": {
+        "1": {
+          "f1": 0.4555984555984556,
+          "recall": 0.295,
+          "precision": 1.0
+        },
+        "2": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "4": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "5": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          295,
+          705,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "target": "calib_bcic_target_only",
+    "n_shuffle": 5,
+    "observed": 0.29500000000000004,
+    "chance": 0.2,
+    "null_mean": 0.193,
+    "null_sd": 0.0027744424420408577,
+    "null_p95": 0.19688888888888892,
+    "p_empirical": 0.16666666666666666,
+    "p_empirical_floor": 0.16666666666666666,
+    "n_draws_at_or_above_observed": 0,
+    "p_null_mean_above_chance": 0.9963744365342239,
+    "verdict": "OK",
+    "permutation": "within_target_subject_calib_and_test_only",
+    "seed": 42,
+    "strategy": "target_only",
+    "n_per_class": 32,
+    "calibration": "prefix",
+    "omp_num_threads": "4"
+  },
+  "notes": "Shuffle control for a CALIBRATION positive: bcic2020, target_only, 32 labelled target trials per class, prefix calibration. Required by PROTOCOL.md invariant 5 before the cell is quoted anywhere. Labels are permuted WITHIN each target subject and over its calibration and test rows ONLY; the source subjects keep their labels, because the question is whether the TARGET's few labelled trials carry information, not whether the source pool does, and shuffling everything would also destroy the pooled arm's only structure. Uses target LABELS, which invariant 3 permits in a named calibration experiment. The observed value is recomputed by the same code path as the null draws."
+}

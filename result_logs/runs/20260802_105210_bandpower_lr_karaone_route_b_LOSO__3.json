@@ -1,0 +1,589 @@
+{
+  "run_id": "20260802_105210_bandpower_lr_karaone_route_b_LOSO__3",
+  "timestamp": "2026-08-02T10:52:10",
+  "status": "OK",
+  "git_rev": "9e1d35c",
+  "git_sha": "9e1d35c4fe231d80b92d6195e9d217bb0cb991b8",
+  "dirty_worktree": true,
+  "python": "3.10.13",
+  "device": "cpu",
+  "wall_clock_s": 0.3,
+  "model": "bandpower_lr",
+  "dataset": "karaone_route_b",
+  "protocol": "LOSO",
+  "task": "speech-vs-rest",
+  "task_name": null,
+  "class_names": [
+    "rest",
+    "speech"
+  ],
+  "n_classes": 2,
+  "chance": 0.5,
+  "seed": 42,
+  "cache": "karaone_route_b_timeshift_128.0hz_1.0-45.0",
+  "cache_sha256": "18ef89ebba8ebd93fefb9349a25086a7a35871a6b75f4b8aa4f4381c7eeb18dc",
+  "split_hash": "47e8f663c56d897f4c219872236443135c9bd8658f8ec50f91ee7738cedf3019",
+  "fold_split_hashes": [
+    "cbe6c7e8dd33162d27630d4de94d59dab4b553c43b916f47e1a80d04e45dc25d",
+    "68dbf380ecaa498d637ae02f7a30fc9d681bd9deae4b92305d83a2b402c26c8e",
+    "53264450ecd57b0a15588f706c06127d2466216a904a54b8d797ccabbea17178",
+    "cb379f4b4fd00a22fc47561fb01e86d8e5fd86e51ace9deeefbde3d55a2f11df",
+    "561cac1a53d1e9fc1ef119165f45593759cf56033f3386f935cbfaa56086e2ca",
+    "d261b0b66d505b113578718e881b99274ba24de063a42ad9db313654c55a993e",
+    "b7e7f8d08f27c3ef3c46589253bde4401094b7c364ec49fb3ff8fb8b32bfc729",
+    "cfe4a258e9d19675371aa0cfc7c5b4f395375cc156b23cbd561259fa0ead11cd",
+    "ba9f37f8c42bb5f36c4c812224ef6a81d96d42c3017a036c1f9225f77d97c881",
+    "53f7d27404cf566144033386425e56631db5789cf2eec34f48d06c60e58d1df5",
+    "0ce39c490be3cd5c65013fc37ae27ae79e340ec62f71dda4a051243efa696562",
+    "a1a6e2aab1188a5ae06522298f8c06880873999ffb6c0b6afaaf19810c4402df",
+    "ead5ac1cc56bf30770394fe148e42b76f8d219fce85dd4bf4ad562f09d69f5a4",
+    "c62bf65b2bfb255f91064313da739e90702b478a8271c041d4c48a149f0278c7"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.5716925250322198,
+  "acc_std": 0.042112924652317404,
+  "macro_f1": 0.532928091608793,
+  "n_train": 49738,
+  "n_val": 0,
+  "n_test": 3826,
+  "n_subjects": 14,
+  "per_subject_accuracy": [
+    0.5545454545454546,
+    0.5877862595419847,
+    0.6098484848484849,
+    0.48484848484848486,
+    0.5833333333333334,
+    0.5151515151515151,
+    0.6022727272727273,
+    0.6439393939393939,
+    0.5946969696969697,
+    0.5340909090909091,
+    0.6060606060606061,
+    0.5454545454545454,
+    0.6022727272727273,
+    0.5393939393939394
+  ],
+  "per_subject": {
+    "MM05": 0.5545454545454546,
+    "MM08": 0.5877862595419847,
+    "MM09": 0.6098484848484849,
+    "MM10": 0.48484848484848486,
+    "MM11": 0.5833333333333334,
+    "MM12": 0.5151515151515151,
+    "MM14": 0.6022727272727273,
+    "MM15": 0.6439393939393939,
+    "MM16": 0.5946969696969697,
+    "MM18": 0.5340909090909091,
+    "MM19": 0.6060606060606061,
+    "MM20": 0.5454545454545454,
+    "MM21": 0.6022727272727273,
+    "P02": 0.5393939393939394
+  },
+  "validation": {
+    "val_source": "none \u2014 this model performs no model selection; it is fitted once on the training rows and scored once on test",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.5716925250322198,
+    "accuracy_std": 0.042112924652317404,
+    "macro_f1_mean": 0.532928091608793,
+    "macro_f1_std": 0.0665885094210669,
+    "macro_recall_mean": 0.5716925250322198,
+    "macro_recall_std": 0.042112924652317404,
+    "macro_precision_mean": 0.604988905739693,
+    "macro_precision_std": 0.07156667639400191,
+    "chance": 0.5
+  },
+  "folds": [
+    {
+      "fold_id": "MM05",
+      "n_test": 330,
+      "n_train": 3496,
+      "n_val": 0,
+      "split_hash": "cbe6c7e8dd33162d27630d4de94d59dab4b553c43b916f47e1a80d04e45dc25d",
+      "accuracy": 0.5545454545454546,
+      "macro_f1": 0.545322473310776,
+      "macro_recall": 0.5545454545454546,
+      "macro_precision": 0.5593620083146786,
+      "per_class": {
+        "rest": {
+          "f1": 0.610079575596817,
+          "recall": 0.696969696969697,
+          "precision": 0.5424528301886793
+        },
+        "speech": {
+          "f1": 0.48056537102473496,
+          "recall": 0.4121212121212121,
+          "precision": 0.576271186440678
+        }
+      },
+      "confusion": [
+        [
+          115,
+          50
+        ],
+        [
+          97,
+          68
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM08",
+      "n_test": 262,
+      "n_train": 3564,
+      "n_val": 0,
+      "split_hash": "68dbf380ecaa498d637ae02f7a30fc9d681bd9deae4b92305d83a2b402c26c8e",
+      "accuracy": 0.5877862595419847,
+      "macro_f1": 0.576913875598086,
+      "macro_recall": 0.5877862595419847,
+      "macro_precision": 0.5978437357926869,
+      "per_class": {
+        "rest": {
+          "f1": 0.509090909090909,
+          "recall": 0.42748091603053434,
+          "precision": 0.6292134831460674
+        },
+        "speech": {
+          "f1": 0.6447368421052632,
+          "recall": 0.7480916030534351,
+          "precision": 0.5664739884393064
+        }
+      },
+      "confusion": [
+        [
+          56,
+          75
+        ],
+        [
+          33,
+          98
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM09",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "53264450ecd57b0a15588f706c06127d2466216a904a54b8d797ccabbea17178",
+      "accuracy": 0.6098484848484849,
+      "macro_f1": 0.6068645452311072,
+      "macro_recall": 0.6098484848484849,
+      "macro_precision": 0.613287955016277,
+      "per_class": {
+        "rest": {
+          "f1": 0.5726141078838174,
+          "recall": 0.5227272727272727,
+          "precision": 0.6330275229357798
+        },
+        "speech": {
+          "f1": 0.6411149825783972,
+          "recall": 0.696969696969697,
+          "precision": 0.5935483870967742
+        }
+      },
+      "confusion": [
+        [
+          69,
+          63
+        ],
+        [
+          40,
+          92
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM10",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "cb379f4b4fd00a22fc47561fb01e86d8e5fd86e51ace9deeefbde3d55a2f11df",
+      "accuracy": 0.48484848484848486,
+      "macro_f1": 0.4025161419157292,
+      "macro_recall": 0.48484848484848486,
+      "macro_precision": 0.46624040920716114,
+      "per_class": {
+        "rest": {
+          "f1": 0.6243093922651933,
+          "recall": 0.8560606060606061,
+          "precision": 0.49130434782608695
+        },
+        "speech": {
+          "f1": 0.18072289156626506,
+          "recall": 0.11363636363636363,
+          "precision": 0.4411764705882353
+        }
+      },
+      "confusion": [
+        [
+          113,
+          19
+        ],
+        [
+          117,
+          15
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM11",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "561cac1a53d1e9fc1ef119165f45593759cf56033f3386f935cbfaa56086e2ca",
+      "accuracy": 0.5833333333333334,
+      "macro_f1": 0.5537251044996312,
+      "macro_recall": 0.5833333333333334,
+      "macro_precision": 0.6134375000000001,
+      "per_class": {
+        "rest": {
+          "f1": 0.4387755102040816,
+          "recall": 0.32575757575757575,
+          "precision": 0.671875
+        },
+        "speech": {
+          "f1": 0.6686746987951807,
+          "recall": 0.8409090909090909,
+          "precision": 0.555
+        }
+      },
+      "confusion": [
+        [
+          43,
+          89
+        ],
+        [
+          21,
+          111
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM12",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "d261b0b66d505b113578718e881b99274ba24de063a42ad9db313654c55a993e",
+      "accuracy": 0.5151515151515151,
+      "macro_f1": 0.3991465149359886,
+      "macro_recall": 0.5151515151515151,
+      "macro_precision": 0.5665322580645161,
+      "per_class": {
+        "rest": {
+          "f1": 0.13513513513513514,
+          "recall": 0.07575757575757576,
+          "precision": 0.625
+        },
+        "speech": {
+          "f1": 0.6631578947368421,
+          "recall": 0.9545454545454546,
+          "precision": 0.5080645161290323
+        }
+      },
+      "confusion": [
+        [
+          10,
+          122
+        ],
+        [
+          6,
+          126
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM14",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "b7e7f8d08f27c3ef3c46589253bde4401094b7c364ec49fb3ff8fb8b32bfc729",
+      "accuracy": 0.6022727272727273,
+      "macro_f1": 0.6002019182231196,
+      "macro_recall": 0.6022727272727273,
+      "macro_precision": 0.6044365000293032,
+      "per_class": {
+        "rest": {
+          "f1": 0.6289752650176679,
+          "recall": 0.6742424242424242,
+          "precision": 0.5894039735099338
+        },
+        "speech": {
+          "f1": 0.5714285714285714,
+          "recall": 0.5303030303030303,
+          "precision": 0.6194690265486725
+        }
+      },
+      "confusion": [
+        [
+          89,
+          43
+        ],
+        [
+          62,
+          70
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM15",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "cfe4a258e9d19675371aa0cfc7c5b4f395375cc156b23cbd561259fa0ead11cd",
+      "accuracy": 0.6439393939393939,
+      "macro_f1": 0.6153273809523809,
+      "macro_recall": 0.6439393939393939,
+      "macro_precision": 0.7049019607843137,
+      "per_class": {
+        "rest": {
+          "f1": 0.5104166666666666,
+          "recall": 0.3712121212121212,
+          "precision": 0.8166666666666667
+        },
+        "speech": {
+          "f1": 0.7202380952380952,
+          "recall": 0.9166666666666666,
+          "precision": 0.5931372549019608
+        }
+      },
+      "confusion": [
+        [
+          49,
+          83
+        ],
+        [
+          11,
+          121
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM16",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "ba9f37f8c42bb5f36c4c812224ef6a81d96d42c3017a036c1f9225f77d97c881",
+      "accuracy": 0.5946969696969697,
+      "macro_f1": 0.557012247714335,
+      "macro_recall": 0.5946969696969697,
+      "macro_precision": 0.6435406698564594,
+      "per_class": {
+        "rest": {
+          "f1": 0.6862170087976539,
+          "recall": 0.8863636363636364,
+          "precision": 0.5598086124401914
+        },
+        "speech": {
+          "f1": 0.42780748663101603,
+          "recall": 0.30303030303030304,
+          "precision": 0.7272727272727273
+        }
+      },
+      "confusion": [
+        [
+          117,
+          15
+        ],
+        [
+          92,
+          40
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM18",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "53f7d27404cf566144033386425e56631db5789cf2eec34f48d06c60e58d1df5",
+      "accuracy": 0.5340909090909091,
+      "macro_f1": 0.5145244965389388,
+      "macro_recall": 0.5340909090909091,
+      "macro_precision": 0.5406431748203899,
+      "per_class": {
+        "rest": {
+          "f1": 0.41706161137440756,
+          "recall": 0.3333333333333333,
+          "precision": 0.5569620253164557
+        },
+        "speech": {
+          "f1": 0.61198738170347,
+          "recall": 0.7348484848484849,
+          "precision": 0.5243243243243243
+        }
+      },
+      "confusion": [
+        [
+          44,
+          88
+        ],
+        [
+          35,
+          97
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM19",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "0ce39c490be3cd5c65013fc37ae27ae79e340ec62f71dda4a051243efa696562",
+      "accuracy": 0.6060606060606061,
+      "macro_f1": 0.533695652173913,
+      "macro_recall": 0.6060606060606061,
+      "macro_precision": 0.7796610169491525,
+      "per_class": {
+        "rest": {
+          "f1": 0.717391304347826,
+          "recall": 1.0,
+          "precision": 0.559322033898305
+        },
+        "speech": {
+          "f1": 0.35,
+          "recall": 0.21212121212121213,
+          "precision": 1.0
+        }
+      },
+      "confusion": [
+        [
+          132,
+          0
+        ],
+        [
+          104,
+          28
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM20",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "a1a6e2aab1188a5ae06522298f8c06880873999ffb6c0b6afaaf19810c4402df",
+      "accuracy": 0.5454545454545454,
+      "macro_f1": 0.5066957334163812,
+      "macro_recall": 0.5454545454545454,
+      "macro_precision": 0.566287244727151,
+      "per_class": {
+        "rest": {
+          "f1": 0.6449704142011834,
+          "recall": 0.8257575757575758,
+          "precision": 0.529126213592233
+        },
+        "speech": {
+          "f1": 0.3684210526315789,
+          "recall": 0.26515151515151514,
+          "precision": 0.603448275862069
+        }
+      },
+      "confusion": [
+        [
+          109,
+          23
+        ],
+        [
+          97,
+          35
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM21",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "ead5ac1cc56bf30770394fe148e42b76f8d219fce85dd4bf4ad562f09d69f5a4",
+      "accuracy": 0.6022727272727273,
+      "macro_f1": 0.5798408488063661,
+      "macro_recall": 0.6022727272727273,
+      "macro_precision": 0.63004451579946,
+      "per_class": {
+        "rest": {
+          "f1": 0.4827586206896552,
+          "recall": 0.3712121212121212,
+          "precision": 0.6901408450704225
+        },
+        "speech": {
+          "f1": 0.676923076923077,
+          "recall": 0.8333333333333334,
+          "precision": 0.5699481865284974
+        }
+      },
+      "confusion": [
+        [
+          49,
+          83
+        ],
+        [
+          22,
+          110
+        ]
+      ]
+    },
+    {
+      "fold_id": "P02",
+      "n_test": 330,
+      "n_train": 3496,
+      "n_val": 0,
+      "split_hash": "c62bf65b2bfb255f91064313da739e90702b478a8271c041d4c48a149f0278c7",
+      "accuracy": 0.5393939393939394,
+      "macro_f1": 0.46920634920634924,
+      "macro_recall": 0.5393939393939394,
+      "macro_precision": 0.583625730994152,
+      "per_class": {
+        "rest": {
+          "f1": 0.6622222222222223,
+          "recall": 0.9030303030303031,
+          "precision": 0.5228070175438596
+        },
+        "speech": {
+          "f1": 0.2761904761904762,
+          "recall": 0.17575757575757575,
+          "precision": 0.6444444444444445
+        }
+      },
+      "confusion": [
+        [
+          149,
+          16
+        ],
+        [
+          136,
+          29
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "model": "logreg on log band power",
+    "C": 0.1,
+    "feature_window_s": "[0.0, 2.0]",
+    "feature_bands_hz": "[[30.0, 45.0]]",
+    "n_features": 62,
+    "n_channels": 62,
+    "channels": "scalp",
+    "rereference_subset": true,
+    "control_cell": "C4-null-rest 30-45Hz",
+    "window_latencies_s": "{'clearing_onset_2': [-4.9955625000000055, -2.9955625000000055], 'clearing_offset_2': [-2.0, 0.0], 'edge_gap_s': 0.996, 'centre_separation_s': 2.996}",
+    "seed": 42,
+    "cache": "karaone_route_b_timeshift_128.0hz_1.0-45.0",
+    "n_subjects": 14,
+    "sfreq": 128.0,
+    "l_freq": 1.0,
+    "h_freq": 45.0,
+    "signal_preprocessing": "re-extracted from .cnt with the build_route_b_cache.py chain verbatim: 60 Hz notch, 1-45 Hz, pick_types(eeg), CAR over 68, resample 128 Hz"
+  },
+  "notes": "Route B control cell C4-null-rest 30-45Hz: per-band decomposition of C4-null-rest, 30-45 Hz alone \u2014 read against C1's profile on the 14-subject cached contrast"
+}

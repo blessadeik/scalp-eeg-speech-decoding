@@ -1,0 +1,593 @@
+{
+  "run_id": "20260802_044057_bandpower_lr_karaone_LOSO",
+  "timestamp": "2026-08-02T04:40:57",
+  "status": "OK",
+  "git_rev": "7c9d6e7",
+  "git_sha": "7c9d6e7ed6aeed68c41e205c82f4491ace8f9ba5",
+  "dirty_worktree": true,
+  "python": "3.10.13",
+  "device": "cpu",
+  "wall_clock_s": 0.1,
+  "model": "bandpower_lr",
+  "dataset": "karaone",
+  "protocol": "LOSO",
+  "task": "karaone_uw",
+  "task_name": "karaone_uw",
+  "class_names": [
+    "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot",
+    "/uw/+knew"
+  ],
+  "n_classes": 2,
+  "chance": 0.5,
+  "seed": 42,
+  "cache": "karaone_imagined_all_t0.0-5.0_128.0hz_1.0-45.0",
+  "cache_sha256": "97a2e9fced6207999e076a3db8ee2a4b5cbb20a3f8322da7d36276d8a4c987cc",
+  "split_hash": "d30cebad72365fd1facbb32d14eb55e61b2c077a3171d6d71bcd627a12c8a11c",
+  "fold_split_hashes": [
+    "82215cf4bdcab1b6f34a0ff6eb0db40b61064b315ad181c6324e0a79a27c0e7d",
+    "b3350ded0b6fc251c9ca96196be927ca936d8d9332ab8ee48b3590175a001906",
+    "bcbabdbc69833d34f9969827cc49379c04c64cf7cb851fd8f43ff3a0ee994b60",
+    "96eb95027dd9be1c20c228b2dd3ee31525f1f52c9a24fdcc38b241d817832d9b",
+    "1fa833dda84bb0f6da5ab5c9bdddd0326c1ba44b9a169e558e04b40a150b96e8",
+    "5c24da892a4d8d68ead8b77a2e141cb4f2103cd2f72a3463e3139e5d0569284d",
+    "77a3944539c16a259af042a66f4ca81ccd81b341ecefbb4bf2d1efcddadf5331",
+    "d298b1b25f0e1efdfc38c4dbd49fa7d259c0b190778214227ae2a0cede1e2d8f",
+    "7136271e248a2489e0291b38c3d0972249574858bdb31fccbafff9d34dfa9b85",
+    "c5233ed45e7fcdfb2f787eae81d5add728ce4a5b678f0b4a39d1c7e740cbd2c0",
+    "a772d9bf26f911f75c40842cbf0f95b79c7b025925929924f20b72ad2750082b",
+    "236ff7dce28022ddc9d67a875f81b4376b7912caf5a3373e1dcb39e4f5893035",
+    "124505a2c272b7eda1511e3fc926c7c089659b1e1c2d46ae4f0ffe3d7a136667",
+    "9ae97146e80561da4a72010f24ca4dfd4d8a9731e9386eb6a26082b93f8a382e"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.523809523809524,
+  "acc_std": 0.04241671845552349,
+  "macro_f1": 0.4679167876700756,
+  "n_train": 9048,
+  "n_val": 0,
+  "n_test": 696,
+  "n_subjects": 14,
+  "per_subject_accuracy": [
+    0.5333333333333333,
+    0.5833333333333334,
+    0.5416666666666666,
+    0.5208333333333334,
+    0.4791666666666667,
+    0.5833333333333334,
+    0.4791666666666667,
+    0.5208333333333334,
+    0.6041666666666666,
+    0.4791666666666667,
+    0.4791666666666667,
+    0.4791666666666667,
+    0.5,
+    0.55
+  ],
+  "per_subject": {
+    "sub-MM05": 0.5333333333333333,
+    "sub-MM08": 0.5833333333333334,
+    "sub-MM09": 0.5416666666666666,
+    "sub-MM10": 0.5208333333333334,
+    "sub-MM11": 0.4791666666666667,
+    "sub-MM12": 0.5833333333333334,
+    "sub-MM14": 0.4791666666666667,
+    "sub-MM15": 0.5208333333333334,
+    "sub-MM16": 0.6041666666666666,
+    "sub-MM18": 0.4791666666666667,
+    "sub-MM19": 0.4791666666666667,
+    "sub-MM20": 0.4791666666666667,
+    "sub-MM21": 0.5,
+    "sub-P02": 0.55
+  },
+  "validation": {
+    "val_source": "none \u2014 this model performs no model selection; it is fitted once on the training rows and scored once on test",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.523809523809524,
+    "accuracy_std": 0.04241671845552349,
+    "macro_f1_mean": 0.4679167876700756,
+    "macro_f1_std": 0.08197839359117763,
+    "macro_recall_mean": 0.523809523809524,
+    "macro_recall_std": 0.0424167184555235,
+    "macro_precision_mean": 0.5327247382084138,
+    "macro_precision_std": 0.11194037773939959,
+    "chance": 0.5
+  },
+  "folds": [
+    {
+      "fold_id": "sub-MM05",
+      "n_test": 60,
+      "n_train": 636,
+      "n_val": 0,
+      "split_hash": "82215cf4bdcab1b6f34a0ff6eb0db40b61064b315ad181c6324e0a79a27c0e7d",
+      "accuracy": 0.5333333333333333,
+      "macro_f1": 0.42544459644322846,
+      "macro_recall": 0.5333333333333333,
+      "macro_precision": 0.6339285714285714,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.6744186046511628,
+          "recall": 0.9666666666666667,
+          "precision": 0.5178571428571429
+        },
+        "/uw/+knew": {
+          "f1": 0.17647058823529413,
+          "recall": 0.1,
+          "precision": 0.75
+        }
+      },
+      "confusion": [
+        [
+          29,
+          1
+        ],
+        [
+          27,
+          3
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM08",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "b3350ded0b6fc251c9ca96196be927ca936d8d9332ab8ee48b3590175a001906",
+      "accuracy": 0.5833333333333334,
+      "macro_f1": 0.5767195767195767,
+      "macro_recall": 0.5833333333333334,
+      "macro_precision": 0.5888888888888889,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.6296296296296297,
+          "recall": 0.7083333333333334,
+          "precision": 0.5666666666666667
+        },
+        "/uw/+knew": {
+          "f1": 0.5238095238095238,
+          "recall": 0.4583333333333333,
+          "precision": 0.6111111111111112
+        }
+      },
+      "confusion": [
+        [
+          17,
+          7
+        ],
+        [
+          13,
+          11
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM09",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "bcbabdbc69833d34f9969827cc49379c04c64cf7cb851fd8f43ff3a0ee994b60",
+      "accuracy": 0.5416666666666666,
+      "macro_f1": 0.5343915343915344,
+      "macro_recall": 0.5416666666666666,
+      "macro_precision": 0.5444444444444445,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.5925925925925926,
+          "recall": 0.6666666666666666,
+          "precision": 0.5333333333333333
+        },
+        "/uw/+knew": {
+          "f1": 0.47619047619047616,
+          "recall": 0.4166666666666667,
+          "precision": 0.5555555555555556
+        }
+      },
+      "confusion": [
+        [
+          16,
+          8
+        ],
+        [
+          14,
+          10
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM10",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "96eb95027dd9be1c20c228b2dd3ee31525f1f52c9a24fdcc38b241d817832d9b",
+      "accuracy": 0.5208333333333334,
+      "macro_f1": 0.46897546897546893,
+      "macro_recall": 0.5208333333333334,
+      "macro_precision": 0.5341880341880342,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.30303030303030304,
+          "recall": 0.20833333333333334,
+          "precision": 0.5555555555555556
+        },
+        "/uw/+knew": {
+          "f1": 0.6349206349206349,
+          "recall": 0.8333333333333334,
+          "precision": 0.5128205128205128
+        }
+      },
+      "confusion": [
+        [
+          5,
+          19
+        ],
+        [
+          4,
+          20
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM11",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "1fa833dda84bb0f6da5ab5c9bdddd0326c1ba44b9a169e558e04b40a150b96e8",
+      "accuracy": 0.4791666666666667,
+      "macro_f1": 0.4678492239467849,
+      "macro_recall": 0.47916666666666663,
+      "macro_precision": 0.47722960151802657,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.5454545454545454,
+          "recall": 0.625,
+          "precision": 0.4838709677419355
+        },
+        "/uw/+knew": {
+          "f1": 0.3902439024390244,
+          "recall": 0.3333333333333333,
+          "precision": 0.47058823529411764
+        }
+      },
+      "confusion": [
+        [
+          15,
+          9
+        ],
+        [
+          16,
+          8
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM12",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "5c24da892a4d8d68ead8b77a2e141cb4f2103cd2f72a3463e3139e5d0569284d",
+      "accuracy": 0.5833333333333334,
+      "macro_f1": 0.5644283121597096,
+      "macro_recall": 0.5833333333333333,
+      "macro_precision": 0.6008403361344539,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.47368421052631576,
+          "recall": 0.375,
+          "precision": 0.6428571428571429
+        },
+        "/uw/+knew": {
+          "f1": 0.6551724137931034,
+          "recall": 0.7916666666666666,
+          "precision": 0.5588235294117647
+        }
+      },
+      "confusion": [
+        [
+          9,
+          15
+        ],
+        [
+          5,
+          19
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM14",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "77a3944539c16a259af042a66f4ca81ccd81b341ecefbb4bf2d1efcddadf5331",
+      "accuracy": 0.4791666666666667,
+      "macro_f1": 0.47345326897762174,
+      "macro_recall": 0.4791666666666667,
+      "macro_precision": 0.4782214156079855,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.4186046511627907,
+          "recall": 0.375,
+          "precision": 0.47368421052631576
+        },
+        "/uw/+knew": {
+          "f1": 0.5283018867924528,
+          "recall": 0.5833333333333334,
+          "precision": 0.4827586206896552
+        }
+      },
+      "confusion": [
+        [
+          9,
+          15
+        ],
+        [
+          10,
+          14
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM15",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "d298b1b25f0e1efdfc38c4dbd49fa7d259c0b190778214227ae2a0cede1e2d8f",
+      "accuracy": 0.5208333333333334,
+      "macro_f1": 0.3780281690140845,
+      "macro_recall": 0.5208333333333334,
+      "macro_precision": 0.7553191489361701,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.08,
+          "recall": 0.041666666666666664,
+          "precision": 1.0
+        },
+        "/uw/+knew": {
+          "f1": 0.676056338028169,
+          "recall": 1.0,
+          "precision": 0.5106382978723404
+        }
+      },
+      "confusion": [
+        [
+          1,
+          23
+        ],
+        [
+          0,
+          24
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM16",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "7136271e248a2489e0291b38c3d0972249574858bdb31fccbafff9d34dfa9b85",
+      "accuracy": 0.6041666666666666,
+      "macro_f1": 0.6039947894051237,
+      "macro_recall": 0.6041666666666667,
+      "macro_precision": 0.6043478260869566,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.6122448979591837,
+          "recall": 0.625,
+          "precision": 0.6
+        },
+        "/uw/+knew": {
+          "f1": 0.5957446808510638,
+          "recall": 0.5833333333333334,
+          "precision": 0.6086956521739131
+        }
+      },
+      "confusion": [
+        [
+          15,
+          9
+        ],
+        [
+          10,
+          14
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM18",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "c5233ed45e7fcdfb2f787eae81d5add728ce4a5b678f0b4a39d1c7e740cbd2c0",
+      "accuracy": 0.4791666666666667,
+      "macro_f1": 0.323943661971831,
+      "macro_recall": 0.4791666666666667,
+      "macro_precision": 0.24468085106382978,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.647887323943662,
+          "recall": 0.9583333333333334,
+          "precision": 0.48936170212765956
+        },
+        "/uw/+knew": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          23,
+          1
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM19",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "a772d9bf26f911f75c40842cbf0f95b79c7b025925929924f20b72ad2750082b",
+      "accuracy": 0.4791666666666667,
+      "macro_f1": 0.47345326897762174,
+      "macro_recall": 0.4791666666666667,
+      "macro_precision": 0.4782214156079855,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.5283018867924528,
+          "recall": 0.5833333333333334,
+          "precision": 0.4827586206896552
+        },
+        "/uw/+knew": {
+          "f1": 0.4186046511627907,
+          "recall": 0.375,
+          "precision": 0.47368421052631576
+        }
+      },
+      "confusion": [
+        [
+          14,
+          10
+        ],
+        [
+          15,
+          9
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM20",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "236ff7dce28022ddc9d67a875f81b4376b7912caf5a3373e1dcb39e4f5893035",
+      "accuracy": 0.4791666666666667,
+      "macro_f1": 0.3823983530622749,
+      "macro_recall": 0.4791666666666667,
+      "macro_precision": 0.4441860465116279,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.13793103448275862,
+          "recall": 0.08333333333333333,
+          "precision": 0.4
+        },
+        "/uw/+knew": {
+          "f1": 0.6268656716417911,
+          "recall": 0.875,
+          "precision": 0.4883720930232558
+        }
+      },
+      "confusion": [
+        [
+          2,
+          22
+        ],
+        [
+          3,
+          21
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM21",
+      "n_test": 48,
+      "n_train": 648,
+      "n_val": 0,
+      "split_hash": "124505a2c272b7eda1511e3fc926c7c089659b1e1c2d46ae4f0ffe3d7a136667",
+      "accuracy": 0.5,
+      "macro_f1": 0.36703296703296706,
+      "macro_recall": 0.5,
+      "macro_precision": 0.5,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.07692307692307693,
+          "recall": 0.041666666666666664,
+          "precision": 0.5
+        },
+        "/uw/+knew": {
+          "f1": 0.6571428571428571,
+          "recall": 0.9583333333333334,
+          "precision": 0.5
+        }
+      },
+      "confusion": [
+        [
+          1,
+          23
+        ],
+        [
+          1,
+          23
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-P02",
+      "n_test": 60,
+      "n_train": 636,
+      "n_val": 0,
+      "split_hash": "9ae97146e80561da4a72010f24ca4dfd4d8a9731e9386eb6a26082b93f8a382e",
+      "accuracy": 0.55,
+      "macro_f1": 0.5107218363032316,
+      "macro_recall": 0.55,
+      "macro_precision": 0.5736497545008183,
+      "per_class": {
+        "/diy/+/iy/+/m/+/n/+/piy/+/tiy/+gnaw+pat+pot": {
+          "f1": 0.6493506493506493,
+          "recall": 0.8333333333333334,
+          "precision": 0.5319148936170213
+        },
+        "/uw/+knew": {
+          "f1": 0.37209302325581395,
+          "recall": 0.26666666666666666,
+          "precision": 0.6153846153846154
+        }
+      },
+      "confusion": [
+        [
+          25,
+          5
+        ],
+        [
+          22,
+          8
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "model": "logreg on log band power",
+    "C": 0.1,
+    "feature_set": "plateau_8_30",
+    "feature_window_s": "[0.0, 5.0]",
+    "feature_bands_hz": "[[8.0, 30.0]]",
+    "n_features": 62,
+    "n_channels": 62,
+    "channel_names": "['FP1', 'FPZ', 'FP2', 'AF3', 'AF4', 'F7', 'F5', 'F3', 'F1', 'FZ', 'F2', 'F4', 'F6', 'F8', 'FT7', 'FC5', 'FC3', 'FC1', 'FCZ', 'FC2', 'FC4', 'FC6', 'FT8', 'T7', 'C5', 'C3', 'C1', 'CZ', 'C2', 'C4', 'C6', 'T8', 'TP7', 'CP5', 'CP3', 'CP1', 'CPZ', 'CP2', 'CP4', 'CP6', 'TP8', 'P7', 'P5', 'P3', 'P1', 'PZ', 'P2', 'P4', 'P6', 'P8', 'PO7', 'PO5', 'PO3', 'POZ', 'PO4', 'PO6', 'PO8', 'CB1', 'O1', 'OZ', 'O2', 'CB2']",
+    "channels": "scalp",
+    "rereference_subset": true,
+    "balance": true,
+    "balance_seed": 42,
+    "n_trials_after_balance": 696,
+    "label_map": "{'/diy/': 0, '/iy/': 0, '/m/': 0, '/n/': 0, '/piy/': 0, '/tiy/': 0, '/uw/': 1, 'gnaw': 0, 'knew': 1, 'pat': 0, 'pot': 0}",
+    "seed": 42,
+    "cache": "karaone_imagined_all_t0.0-5.0_128.0hz_1.0-45.0",
+    "tmin": 0.0,
+    "tmax": 5.0,
+    "sfreq": 128.0,
+    "l_freq": 1.0,
+    "h_freq": 45.0
+  },
+  "notes": "S6 contrast battery: karaone_uw, band-power reference decoder. log 8-30 Hz power per channel over the full 0-5 s imagined window \u2014 the reference decoder of the S2-SYN sweep, whose sensitivity on these pipelines is measured at a 0.54 uV class-dependent desynchronization. Channels: 62 scalp channels, re-referenced to the scalp mean \u2014 the only subsetting that actually excludes the six non-scalp channels, whose signal the 68-channel cache CAR spread into every stored scalp value (J2). Run alongside EEGNet because S2-SYN showed EEGNet blind to band-power effects of any size on these pipelines, so an EEGNet null here would bound only that architecture. high-back vowel; knew added because /uw/ alone gives one positive prompt and no valid leave-one-prompt-out"
+}

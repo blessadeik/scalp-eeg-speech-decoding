@@ -1,0 +1,148 @@
+{
+ "run_id": "20260821_093450_bandpower_lr_bcic2020_within-subject-5fold",
+ "overall": "ARTIFACT",
+ "logged_accuracy": 0.5375,
+ "reproduced_accuracy": 0.5375,
+ "chance": 0.5,
+ "threshold": 0.56875,
+ "n_perm": 200,
+ "gates": [
+  {
+   "verdict": "PASS",
+   "numbers": {
+    "observed": 0.5375,
+    "null_mean": 0.48915416666666667,
+    "null_p95": 0.5066666666666666,
+    "null_se": 0.0008519021540944437,
+    "p_empirical": 0.004975124378109453,
+    "n_perm": 200,
+    "null_deflated": true
+   },
+   "detail": "observed 0.5375 > null p95 0.5067 over 200 draws, null mean 0.4892 not above chance (deflated, which is expected under a within-subject k-fold)",
+   "gate": 1,
+   "name": "shuffle control",
+   "raised": false
+  },
+  {
+   "verdict": "PASS",
+   "numbers": {
+    "accuracies": [
+     0.5375,
+     0.5466666666666666,
+     0.5408333333333333,
+     0.5308333333333334
+    ],
+    "spread": 0.015833333333333255,
+    "per_subject_sd": 0.04008918628686365,
+    "tolerance": 0.0801783725737273,
+    "cache_sha_matches": true,
+    "seeds": [
+     42,
+     7,
+     1234,
+     20260101
+    ]
+   },
+   "detail": "4 seeds span 0.0158 against a 2 SD tolerance of 0.0802",
+   "gate": 2,
+   "name": "cache integrity and split stability",
+   "raised": false
+  },
+  {
+   "verdict": "FAIL",
+   "numbers": {
+    "this_corpus_lift": 0.05774999999999997,
+    "other_corpora_lift": {
+     "karaone": 0.013194444444444462,
+     "inner_speech": 0.008716049382716029
+    }
+   },
+   "detail": "lift +0.0577 here; on other corpora karaone +0.0132, inner_speech +0.0087 -- same sign on ['karaone', 'inner_speech'] but none reaches half this magnitude, so the effect is corpus-specific",
+   "gate": 3,
+   "name": "external replication",
+   "raised": false
+  },
+  {
+   "verdict": "FAIL",
+   "numbers": {
+    "per_band": {
+     "1-4": 0.5316666666666667,
+     "4-8": 0.5375,
+     "8-13": 0.5375,
+     "13-20": 0.5795833333333333,
+     "20-30": 0.6016666666666667,
+     "30-45": 0.6408333333333334
+    },
+    "dominant_band": "30-45",
+    "threshold": 0.56875,
+    "mu_beta_best": 0.6016666666666667,
+    "high_best": 0.6408333333333334
+   },
+   "detail": "the dominant band is 30-45 Hz at 0.6408 -- the myogenic profile, not a mu/beta desynchronization",
+   "gate": 4,
+   "name": "physiological plausibility",
+   "raised": false
+  },
+  {
+   "verdict": "FAIL",
+   "numbers": {
+    "threshold": 0.56875,
+    "controls": {
+     "trial_index_only": 0.45958333333333334,
+     "band_30_45_only": 0.6408333333333334
+    },
+    "unavailable": [
+     "pre-cue baseline (the cached epoch starts at 0 s, which is the analysis window's own start, so there is no task-free interval to decode)",
+     "artifact-channel decoder (this corpus stores no EOG/EMG/EXG channels)"
+    ]
+   },
+   "detail": "control decoder(s) that should fail cleared the 0.569 threshold: band_30_45_only 0.6408 -- name this confound in any report of the parent result",
+   "gate": 5,
+   "name": "adversarial control decoders",
+   "raised": false
+  },
+  {
+   "verdict": "PASS",
+   "numbers": {
+    "channel_curve": {
+     "1.0": 0.5375,
+     "0.75": 0.5370833333333334,
+     "0.5": 0.5375833333333333,
+     "0.25": 0.532
+    },
+    "trial_curve": {
+     "1.0": 0.5375,
+     "0.75": 0.5307777777777778,
+     "0.5": 0.529,
+     "0.25": 0.5086666666666667
+    },
+    "fractions": [
+     1.0,
+     0.75,
+     0.5,
+     0.25
+    ],
+    "lift_at_full": 0.03749999999999998
+   },
+   "detail": "channels 0.5375 -> 0.5320, trials 0.5375 -> 0.5087 at 25% retained",
+   "gate": 6,
+   "name": "graceful degradation",
+   "raised": false
+  },
+  {
+   "verdict": "PASS",
+   "numbers": {
+    "within_subject": 0.5375,
+    "loso": 0.49833333333333335,
+    "margin": 0.03916666666666663,
+    "chance": 0.5,
+    "threshold": 0.56875
+   },
+   "detail": "within-subject 0.5375 > LOSO 0.4983, margin +0.0392",
+   "gate": 7,
+   "name": "ordering sanity",
+   "raised": false
+  }
+ ],
+ "wall_clock_s": 103.5
+}

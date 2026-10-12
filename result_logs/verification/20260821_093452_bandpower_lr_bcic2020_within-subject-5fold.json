@@ -1,0 +1,148 @@
+{
+ "run_id": "20260821_093452_bandpower_lr_bcic2020_within-subject-5fold",
+ "overall": "ARTIFACT",
+ "logged_accuracy": 0.5804166666666667,
+ "reproduced_accuracy": 0.5804166666666667,
+ "chance": 0.5,
+ "threshold": 0.56875,
+ "n_perm": 200,
+ "gates": [
+  {
+   "verdict": "PASS",
+   "numbers": {
+    "observed": 0.5804166666666667,
+    "null_mean": 0.4905541666666667,
+    "null_p95": 0.5125833333333333,
+    "null_se": 0.0009227806894736353,
+    "p_empirical": 0.004975124378109453,
+    "n_perm": 200,
+    "null_deflated": true
+   },
+   "detail": "observed 0.5804 > null p95 0.5126 over 200 draws, null mean 0.4906 not above chance (deflated, which is expected under a within-subject k-fold)",
+   "gate": 1,
+   "name": "shuffle control",
+   "raised": false
+  },
+  {
+   "verdict": "PASS",
+   "numbers": {
+    "accuracies": [
+     0.5804166666666667,
+     0.5758333333333333,
+     0.5733333333333334,
+     0.5887499999999999
+    ],
+    "spread": 0.015416666666666523,
+    "per_subject_sd": 0.05579511840739509,
+    "tolerance": 0.11159023681479018,
+    "cache_sha_matches": true,
+    "seeds": [
+     42,
+     7,
+     1234,
+     20260101
+    ]
+   },
+   "detail": "4 seeds span 0.0154 against a 2 SD tolerance of 0.1116",
+   "gate": 2,
+   "name": "cache integrity and split stability",
+   "raised": false
+  },
+  {
+   "verdict": "FAIL",
+   "numbers": {
+    "this_corpus_lift": 0.05774999999999997,
+    "other_corpora_lift": {
+     "karaone": 0.013194444444444462,
+     "inner_speech": 0.008716049382716029
+    }
+   },
+   "detail": "lift +0.0577 here; on other corpora karaone +0.0132, inner_speech +0.0087 -- same sign on ['karaone', 'inner_speech'] but none reaches half this magnitude, so the effect is corpus-specific",
+   "gate": 3,
+   "name": "external replication",
+   "raised": false
+  },
+  {
+   "verdict": "FAIL",
+   "numbers": {
+    "per_band": {
+     "1-4": 0.5712499999999999,
+     "4-8": 0.5558333333333333,
+     "8-13": 0.5804166666666667,
+     "13-20": 0.6116666666666667,
+     "20-30": 0.6312499999999999,
+     "30-45": 0.6575
+    },
+    "dominant_band": "30-45",
+    "threshold": 0.56875,
+    "mu_beta_best": 0.6312499999999999,
+    "high_best": 0.6575
+   },
+   "detail": "the dominant band is 30-45 Hz at 0.6575 -- the myogenic profile, not a mu/beta desynchronization",
+   "gate": 4,
+   "name": "physiological plausibility",
+   "raised": false
+  },
+  {
+   "verdict": "FAIL",
+   "numbers": {
+    "threshold": 0.56875,
+    "controls": {
+     "trial_index_only": 0.47041666666666665,
+     "band_30_45_only": 0.6575
+    },
+    "unavailable": [
+     "pre-cue baseline (the cached epoch starts at 0 s, which is the analysis window's own start, so there is no task-free interval to decode)",
+     "artifact-channel decoder (this corpus stores no EOG/EMG/EXG channels)"
+    ]
+   },
+   "detail": "control decoder(s) that should fail cleared the 0.569 threshold: band_30_45_only 0.6575 -- name this confound in any report of the parent result",
+   "gate": 5,
+   "name": "adversarial control decoders",
+   "raised": false
+  },
+  {
+   "verdict": "PASS",
+   "numbers": {
+    "channel_curve": {
+     "1.0": 0.5804166666666667,
+     "0.75": 0.5769166666666667,
+     "0.5": 0.5698333333333333,
+     "0.25": 0.5675
+    },
+    "trial_curve": {
+     "1.0": 0.5804166666666667,
+     "0.75": 0.5713333333333332,
+     "0.5": 0.5618333333333334,
+     "0.25": 0.549
+    },
+    "fractions": [
+     1.0,
+     0.75,
+     0.5,
+     0.25
+    ],
+    "lift_at_full": 0.08041666666666669
+   },
+   "detail": "channels 0.5804 -> 0.5675, trials 0.5804 -> 0.5490 at 25% retained",
+   "gate": 6,
+   "name": "graceful degradation",
+   "raised": false
+  },
+  {
+   "verdict": "PASS",
+   "numbers": {
+    "within_subject": 0.5804166666666667,
+    "loso": 0.5270833333333333,
+    "margin": 0.053333333333333344,
+    "chance": 0.5,
+    "threshold": 0.56875
+   },
+   "detail": "within-subject 0.5804 > LOSO 0.5271, margin +0.0533",
+   "gate": 7,
+   "name": "ordering sanity",
+   "raised": false
+  }
+ ],
+ "wall_clock_s": 103.6
+}

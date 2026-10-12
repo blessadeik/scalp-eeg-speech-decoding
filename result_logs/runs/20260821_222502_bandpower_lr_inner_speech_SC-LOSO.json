@@ -1,0 +1,706 @@
+{
+  "run_id": "20260821_222502_bandpower_lr_inner_speech_SC-LOSO",
+  "timestamp": "2026-08-21T22:25:02",
+  "status": "OK",
+  "git_rev": "1e6e392",
+  "git_sha": "1e6e3925f992ebb73646d8ddc7b99886b035e00f",
+  "dirty_worktree": true,
+  "python": "3.10.11",
+  "device": "cpu",
+  "wall_clock_s": 0.2,
+  "model": "bandpower_lr",
+  "dataset": "inner_speech",
+  "protocol": "SC-LOSO",
+  "task": "S8_calibration_inner_speech",
+  "task_name": "s8_inner_speech_prefix_target_only_n4_filterbank_full",
+  "class_names": [
+    "inner/up",
+    "inner/down",
+    "inner/right",
+    "inner/left"
+  ],
+  "n_classes": 4,
+  "chance": 0.25,
+  "seed": 42,
+  "cache": "inner_speech_c1_action_128.0hz_1.0-45.0",
+  "cache_sha256": "86960645752346cc629ac821c103e361720829af677e2a67ed24e6019b69fac4",
+  "split_hash": "be8a90fcf186421f708ba37efced4ea14d8c296faad30245fabdd544eb21354a",
+  "fold_split_hashes": [
+    "70b20baf021556eb8801c6807ab38c4b28267bda2349900f74d3e01b88e8178a",
+    "6f3f1cf7c253ffbb5c08349e2877b11cb5bd9b4217e11795f06332efbccf263f",
+    "192e986b8ef1afa007031d9fa55eea3439440b9b522819ade1ca53938acf0575",
+    "f2b3cd2f6086523f2c0a374c6115c6f2f0f2ca46ff80a148e0e9ca319c1f745a",
+    "0b44506caee45c963c34e1674843955a99fc21a84731487e602b865c7139584b",
+    "42220ca260e621dc6ecfe23c8bc0c517e05dc89a3fe656cf2f451f5ef30e0566",
+    "ae4cfaaf8451eb8e488f717e03379c99d3db6b7d7feab5709cef8c624d343dfb",
+    "5804490f0abc4129e1b72fb4483a3d7b3ae2c8d54feb89d90b27879f44d04d57",
+    "d986554aba9b5efaf0df81b7955b0d8e00291c1e685aefe19bd52cb1a4416b81",
+    "f37be48086b7333ecc22a6521cc9e34cf922f8a09c24b4ab6ca82fdcab0940b9"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.2566912778366914,
+  "acc_std": 0.01972043813346231,
+  "macro_f1": 0.23399361113617984,
+  "n_train": 160,
+  "n_val": 0,
+  "n_test": 2076,
+  "n_subjects": 10,
+  "per_subject_accuracy": [
+    0.23369565217391305,
+    0.2767857142857143,
+    0.25609756097560976,
+    0.21875,
+    0.26339285714285715,
+    0.285,
+    0.2767857142857143,
+    0.2608695652173913,
+    0.2544642857142857,
+    0.24107142857142858
+  ],
+  "per_subject": {
+    "sub-01/draw0": 0.23369565217391305,
+    "sub-02/draw0": 0.2767857142857143,
+    "sub-03/draw0": 0.25609756097560976,
+    "sub-04/draw0": 0.21875,
+    "sub-05/draw0": 0.26339285714285715,
+    "sub-06/draw0": 0.285,
+    "sub-07/draw0": 0.2767857142857143,
+    "sub-08/draw0": 0.2608695652173913,
+    "sub-09/draw0": 0.2544642857142857,
+    "sub-10/draw0": 0.24107142857142858
+  },
+  "validation": {
+    "val_source": "none \u2014 this model performs no model selection; it is fitted once on the training rows and scored once",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.2566912778366914,
+    "accuracy_std": 0.01972043813346231,
+    "macro_f1_mean": 0.23399361113617984,
+    "macro_f1_std": 0.03250257738898015,
+    "macro_recall_mean": 0.2566912778366914,
+    "macro_recall_std": 0.019720438133462314,
+    "macro_precision_mean": 0.2564173136629597,
+    "macro_precision_std": 0.022952839619921287,
+    "chance": 0.25
+  },
+  "folds": [
+    {
+      "fold_id": "sub-01/draw0",
+      "n_test": 184,
+      "n_train": 16,
+      "n_val": 0,
+      "split_hash": "70b20baf021556eb8801c6807ab38c4b28267bda2349900f74d3e01b88e8178a",
+      "accuracy": 0.23369565217391305,
+      "macro_f1": 0.2301300406511565,
+      "macro_recall": 0.23369565217391303,
+      "macro_precision": 0.2532113362140722,
+      "per_class": {
+        "inner/up": {
+          "f1": 0.15873015873015872,
+          "recall": 0.10869565217391304,
+          "precision": 0.29411764705882354
+        },
+        "inner/down": {
+          "f1": 0.28,
+          "recall": 0.30434782608695654,
+          "precision": 0.25925925925925924
+        },
+        "inner/right": {
+          "f1": 0.1896551724137931,
+          "recall": 0.2391304347826087,
+          "precision": 0.15714285714285714
+        },
+        "inner/left": {
+          "f1": 0.29213483146067415,
+          "recall": 0.2826086956521739,
+          "precision": 0.3023255813953488
+        }
+      },
+      "confusion": [
+        [
+          5,
+          9,
+          24,
+          8
+        ],
+        [
+          4,
+          14,
+          16,
+          12
+        ],
+        [
+          5,
+          20,
+          11,
+          10
+        ],
+        [
+          3,
+          11,
+          19,
+          13
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-02/draw0",
+      "n_test": 224,
+      "n_train": 16,
+      "n_val": 0,
+      "split_hash": "6f3f1cf7c253ffbb5c08349e2877b11cb5bd9b4217e11795f06332efbccf263f",
+      "accuracy": 0.2767857142857143,
+      "macro_f1": 0.2571708503933568,
+      "macro_recall": 0.2767857142857143,
+      "macro_precision": 0.29288078086392344,
+      "per_class": {
+        "inner/up": {
+          "f1": 0.3783783783783784,
+          "recall": 0.5,
+          "precision": 0.30434782608695654
+        },
+        "inner/down": {
+          "f1": 0.1411764705882353,
+          "recall": 0.10714285714285714,
+          "precision": 0.20689655172413793
+        },
+        "inner/right": {
+          "f1": 0.23376623376623376,
+          "recall": 0.16071428571428573,
+          "precision": 0.42857142857142855
+        },
+        "inner/left": {
+          "f1": 0.2753623188405797,
+          "recall": 0.3392857142857143,
+          "precision": 0.23170731707317074
+        }
+      },
+      "confusion": [
+        [
+          28,
+          6,
+          4,
+          18
+        ],
+        [
+          20,
+          6,
+          5,
+          25
+        ],
+        [
+          18,
+          9,
+          9,
+          20
+        ],
+        [
+          26,
+          8,
+          3,
+          19
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-03/draw0",
+      "n_test": 164,
+      "n_train": 16,
+      "n_val": 0,
+      "split_hash": "192e986b8ef1afa007031d9fa55eea3439440b9b522819ade1ca53938acf0575",
+      "accuracy": 0.25609756097560976,
+      "macro_f1": 0.24527762426698596,
+      "macro_recall": 0.25609756097560976,
+      "macro_precision": 0.24994800779215326,
+      "per_class": {
+        "inner/up": {
+          "f1": 0.3617021276595745,
+          "recall": 0.4146341463414634,
+          "precision": 0.32075471698113206
+        },
+        "inner/down": {
+          "f1": 0.25,
+          "recall": 0.21951219512195122,
+          "precision": 0.2903225806451613
+        },
+        "inner/right": {
+          "f1": 0.24242424242424243,
+          "recall": 0.2926829268292683,
+          "precision": 0.20689655172413793
+        },
+        "inner/left": {
+          "f1": 0.12698412698412698,
+          "recall": 0.0975609756097561,
+          "precision": 0.18181818181818182
+        }
+      },
+      "confusion": [
+        [
+          17,
+          5,
+          15,
+          4
+        ],
+        [
+          14,
+          9,
+          11,
+          7
+        ],
+        [
+          13,
+          9,
+          12,
+          7
+        ],
+        [
+          9,
+          8,
+          20,
+          4
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-04/draw0",
+      "n_test": 224,
+      "n_train": 16,
+      "n_val": 0,
+      "split_hash": "f2b3cd2f6086523f2c0a374c6115c6f2f0f2ca46ff80a148e0e9ca319c1f745a",
+      "accuracy": 0.21875,
+      "macro_f1": 0.2140757774645477,
+      "macro_recall": 0.21875,
+      "macro_precision": 0.2256341010754735,
+      "per_class": {
+        "inner/up": {
+          "f1": 0.2814814814814815,
+          "recall": 0.3392857142857143,
+          "precision": 0.24050632911392406
+        },
+        "inner/down": {
+          "f1": 0.19469026548672566,
+          "recall": 0.19642857142857142,
+          "precision": 0.19298245614035087
+        },
+        "inner/right": {
+          "f1": 0.19047619047619047,
+          "recall": 0.14285714285714285,
+          "precision": 0.2857142857142857
+        },
+        "inner/left": {
+          "f1": 0.1896551724137931,
+          "recall": 0.19642857142857142,
+          "precision": 0.18333333333333332
+        }
+      },
+      "confusion": [
+        [
+          19,
+          12,
+          9,
+          16
+        ],
+        [
+          18,
+          11,
+          6,
+          21
+        ],
+        [
+          19,
+          17,
+          8,
+          12
+        ],
+        [
+          23,
+          17,
+          5,
+          11
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-05/draw0",
+      "n_test": 224,
+      "n_train": 16,
+      "n_val": 0,
+      "split_hash": "0b44506caee45c963c34e1674843955a99fc21a84731487e602b865c7139584b",
+      "accuracy": 0.26339285714285715,
+      "macro_f1": 0.23823137160465474,
+      "macro_recall": 0.26339285714285715,
+      "macro_precision": 0.24936461388074288,
+      "per_class": {
+        "inner/up": {
+          "f1": 0.3157894736842105,
+          "recall": 0.375,
+          "precision": 0.2727272727272727
+        },
+        "inner/down": {
+          "f1": 0.2711864406779661,
+          "recall": 0.2857142857142857,
+          "precision": 0.25806451612903225
+        },
+        "inner/right": {
+          "f1": 0.06060606060606061,
+          "recall": 0.03571428571428571,
+          "precision": 0.2
+        },
+        "inner/left": {
+          "f1": 0.3053435114503817,
+          "recall": 0.35714285714285715,
+          "precision": 0.26666666666666666
+        }
+      },
+      "confusion": [
+        [
+          21,
+          16,
+          1,
+          18
+        ],
+        [
+          22,
+          16,
+          5,
+          13
+        ],
+        [
+          14,
+          16,
+          2,
+          24
+        ],
+        [
+          20,
+          14,
+          2,
+          20
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-06/draw0",
+      "n_test": 200,
+      "n_train": 16,
+      "n_val": 0,
+      "split_hash": "42220ca260e621dc6ecfe23c8bc0c517e05dc89a3fe656cf2f451f5ef30e0566",
+      "accuracy": 0.285,
+      "macro_f1": 0.2810890771931974,
+      "macro_recall": 0.285,
+      "macro_precision": 0.2930621796485694,
+      "per_class": {
+        "inner/up": {
+          "f1": 0.3220338983050847,
+          "recall": 0.38,
+          "precision": 0.27941176470588236
+        },
+        "inner/down": {
+          "f1": 0.2882882882882883,
+          "recall": 0.32,
+          "precision": 0.26229508196721313
+        },
+        "inner/right": {
+          "f1": 0.25316455696202533,
+          "recall": 0.2,
+          "precision": 0.3448275862068966
+        },
+        "inner/left": {
+          "f1": 0.2608695652173913,
+          "recall": 0.24,
+          "precision": 0.2857142857142857
+        }
+      },
+      "confusion": [
+        [
+          19,
+          11,
+          8,
+          12
+        ],
+        [
+          19,
+          16,
+          7,
+          8
+        ],
+        [
+          12,
+          18,
+          10,
+          10
+        ],
+        [
+          18,
+          16,
+          4,
+          12
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-07/draw0",
+      "n_test": 224,
+      "n_train": 16,
+      "n_val": 0,
+      "split_hash": "ae4cfaaf8451eb8e488f717e03379c99d3db6b7d7feab5709cef8c624d343dfb",
+      "accuracy": 0.2767857142857143,
+      "macro_f1": 0.2630544706447503,
+      "macro_recall": 0.2767857142857143,
+      "macro_precision": 0.2809537762373196,
+      "per_class": {
+        "inner/up": {
+          "f1": 0.28346456692913385,
+          "recall": 0.32142857142857145,
+          "precision": 0.2535211267605634
+        },
+        "inner/down": {
+          "f1": 0.38461538461538464,
+          "recall": 0.44642857142857145,
+          "precision": 0.33783783783783783
+        },
+        "inner/right": {
+          "f1": 0.22413793103448276,
+          "recall": 0.23214285714285715,
+          "precision": 0.21666666666666667
+        },
+        "inner/left": {
+          "f1": 0.16,
+          "recall": 0.10714285714285714,
+          "precision": 0.3157894736842105
+        }
+      },
+      "confusion": [
+        [
+          18,
+          16,
+          17,
+          5
+        ],
+        [
+          13,
+          25,
+          15,
+          3
+        ],
+        [
+          22,
+          16,
+          13,
+          5
+        ],
+        [
+          18,
+          17,
+          15,
+          6
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-08/draw0",
+      "n_test": 184,
+      "n_train": 16,
+      "n_val": 0,
+      "split_hash": "5804490f0abc4129e1b72fb4483a3d7b3ae2c8d54feb89d90b27879f44d04d57",
+      "accuracy": 0.2608695652173913,
+      "macro_f1": 0.15504196096301356,
+      "macro_recall": 0.2608695652173913,
+      "macro_precision": 0.23316717791411046,
+      "per_class": {
+        "inner/up": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "inner/down": {
+          "f1": 0.1111111111111111,
+          "recall": 0.06521739130434782,
+          "precision": 0.375
+        },
+        "inner/right": {
+          "f1": 0.4019138755980861,
+          "recall": 0.9130434782608695,
+          "precision": 0.25766871165644173
+        },
+        "inner/left": {
+          "f1": 0.10714285714285714,
+          "recall": 0.06521739130434782,
+          "precision": 0.3
+        }
+      },
+      "confusion": [
+        [
+          0,
+          2,
+          42,
+          2
+        ],
+        [
+          2,
+          3,
+          38,
+          3
+        ],
+        [
+          1,
+          1,
+          42,
+          2
+        ],
+        [
+          0,
+          2,
+          41,
+          3
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-09/draw0",
+      "n_test": 224,
+      "n_train": 16,
+      "n_val": 0,
+      "split_hash": "d986554aba9b5efaf0df81b7955b0d8e00291c1e685aefe19bd52cb1a4416b81",
+      "accuracy": 0.2544642857142857,
+      "macro_f1": 0.23502830163872615,
+      "macro_recall": 0.25446428571428575,
+      "macro_precision": 0.24758284351307608,
+      "per_class": {
+        "inner/up": {
+          "f1": 0.352112676056338,
+          "recall": 0.44642857142857145,
+          "precision": 0.29069767441860467
+        },
+        "inner/down": {
+          "f1": 0.26865671641791045,
+          "recall": 0.32142857142857145,
+          "precision": 0.23076923076923078
+        },
+        "inner/right": {
+          "f1": 0.12987012987012986,
+          "recall": 0.08928571428571429,
+          "precision": 0.23809523809523808
+        },
+        "inner/left": {
+          "f1": 0.18947368421052632,
+          "recall": 0.16071428571428573,
+          "precision": 0.23076923076923078
+        }
+      },
+      "confusion": [
+        [
+          25,
+          15,
+          6,
+          10
+        ],
+        [
+          25,
+          18,
+          2,
+          11
+        ],
+        [
+          13,
+          29,
+          5,
+          9
+        ],
+        [
+          23,
+          16,
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-10/draw0",
+      "n_test": 224,
+      "n_train": 16,
+      "n_val": 0,
+      "split_hash": "f37be48086b7333ecc22a6521cc9e34cf922f8a09c24b4ab6ca82fdcab0940b9",
+      "accuracy": 0.24107142857142858,
+      "macro_f1": 0.220836636541409,
+      "macro_recall": 0.24107142857142858,
+      "macro_precision": 0.23836831949015638,
+      "per_class": {
+        "inner/up": {
+          "f1": 0.13333333333333333,
+          "recall": 0.08928571428571429,
+          "precision": 0.2631578947368421
+        },
+        "inner/down": {
+          "f1": 0.2857142857142857,
+          "recall": 0.2857142857142857,
+          "precision": 0.2857142857142857
+        },
+        "inner/right": {
+          "f1": 0.3270440251572327,
+          "recall": 0.4642857142857143,
+          "precision": 0.2524271844660194
+        },
+        "inner/left": {
+          "f1": 0.13725490196078433,
+          "recall": 0.125,
+          "precision": 0.15217391304347827
+        }
+      },
+      "confusion": [
+        [
+          5,
+          14,
+          25,
+          12
+        ],
+        [
+          5,
+          16,
+          20,
+          15
+        ],
+        [
+          7,
+          11,
+          26,
+          12
+        ],
+        [
+          2,
+          15,
+          32,
+          7
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "corpus": "inner_speech",
+    "strategy": "target_only",
+    "calibration": "prefix",
+    "n_per_class": 4,
+    "n_draws": 1,
+    "bandset": "filterbank_full",
+    "feature_bands_hz": "[[1.0, 4.0], [4.0, 8.0], [8.0, 13.0], [13.0, 20.0], [20.0, 30.0], [30.0, 45.0]]",
+    "n_features": 768,
+    "channels": "all",
+    "cache": "inner_speech_c1_action_128.0hz_1.0-45.0",
+    "sfreq": 128.0,
+    "C": 0.1,
+    "tmin": 1.0,
+    "tmax": 3.5,
+    "seed": 42,
+    "omp_num_threads": 4
+  },
+  "notes": "S8 calibration curve: inner_speech, target_only, n=4 labelled target trials per class, filterbank_full, 1 draw(s). **THIS IS NOT SUBJECT-INDEPENDENT PERFORMANCE.** It uses TARGET LABELS, which PROTOCOL.md invariant 3 permits only in an explicitly named calibration experiment. It is a calibration-COST curve and must be reported as such. n=0 is plain LOSO and is asserted equal to it at runtime. The significance threshold RISES with n because calibration trials come out of the test set \u2014 it is recomputed per subject per n rather than held at the n=0 value. `target_only` ignores the source subjects entirely and is the control deciding whether cross-subject data is worth anything at deployment."
+}

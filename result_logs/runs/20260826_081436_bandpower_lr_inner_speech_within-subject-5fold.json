@@ -1,0 +1,443 @@
+{
+  "run_id": "20260826_081436_bandpower_lr_inner_speech_within-subject-5fold",
+  "timestamp": "2026-08-26T08:14:36",
+  "status": "OK",
+  "git_rev": "ea1d43e",
+  "git_sha": "ea1d43ecae034caf7e44fbc01f939f884d43ee63",
+  "dirty_worktree": true,
+  "python": "3.10.11",
+  "device": "cpu",
+  "wall_clock_s": 0.9,
+  "model": "bandpower_lr",
+  "dataset": "inner_speech",
+  "protocol": "within-subject-5fold",
+  "task": "GATE_inner_vs_visualized",
+  "task_name": "gate_inner_vs_visualized_within_subject",
+  "class_names": [
+    "inner",
+    "visualized"
+  ],
+  "n_classes": 2,
+  "chance": 0.5,
+  "seed": 42,
+  "cache": "inner_speech_c012_action_128.0hz_1.0-45.0",
+  "cache_sha256": "e5b9d2f0fca1abafd558be449cfe64ddf2cbce93de16ffb8072b20bb5c6c0ccb",
+  "split_hash": "41a227bfa815119af50a87d533ba45e4f4073dfffd1facc445d920a305bd014f",
+  "fold_split_hashes": [
+    "3324f43dadff4b61e962b8b742e24506092b6d52802ef46422b138e216460b40",
+    "817d78069bb2b70167ee533a2df1a56152ce11c3013ff8673b6a7ca139487a27",
+    "f1a121bdc1a147ebcdcf2e63b867a22f57a70502517f86e4430b136da5f239f4",
+    "8ed7aed6f56fbf00853b41ee7f8c71f68ef14bd2dbf6a957db3d41686c92715a",
+    "4984781fd0b05cdaef19dc00a753ce06d5368944dd33d92fe4e3cd7965989551",
+    "69c3a5dd1f880e2ce2f345dfd20c2e77c8c26a42bf20b6087910c449b691784e",
+    "8f064bf12cba46389153f9a0d1198d79921f36d429facf180ae41571cddded87",
+    "e0d34261802bc570f8f88cd31c92a198a66f44391ed9017b049457c47d884868",
+    "9096a86b6118b6405a903e5bfca8180e429e44b28a6ed7663f41ac529f564c92",
+    "1640aa78e358b2c45e74d53c417c84442a8271b2ed78914738b0c5c063a88ad4"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.8603551587301587,
+  "acc_std": 0.04746670360529247,
+  "macro_f1": 0.4621185222400336,
+  "n_train": null,
+  "n_val": 0,
+  "n_test": 4392,
+  "n_subjects": 10,
+  "per_subject_accuracy": [
+    0.8075,
+    0.8708333333333333,
+    0.7928571428571428,
+    0.80625,
+    0.9270833333333334,
+    0.9236111111111112,
+    0.8375,
+    0.8775,
+    0.8479166666666667,
+    0.9125
+  ],
+  "per_subject": {
+    "sub-01": 0.8075,
+    "sub-02": 0.8708333333333333,
+    "sub-03": 0.7928571428571428,
+    "sub-04": 0.80625,
+    "sub-05": 0.9270833333333334,
+    "sub-06": 0.9236111111111112,
+    "sub-07": 0.8375,
+    "sub-08": 0.8775,
+    "sub-09": 0.8479166666666667,
+    "sub-10": 0.9125
+  },
+  "validation": {
+    "val_source": "none - this model performs no model selection",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.8603551587301587,
+    "accuracy_std": 0.04746670360529247,
+    "macro_f1_mean": 0.4621185222400336,
+    "macro_f1_std": 0.013708693767802028,
+    "macro_recall_mean": 0.43017757936507933,
+    "macro_recall_std": 0.023733351802646234,
+    "macro_precision_mean": 0.5,
+    "macro_precision_std": 0.0,
+    "chance": 0.5
+  },
+  "folds": [
+    {
+      "fold_id": "sub-01",
+      "n_test": 400,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "3324f43dadff4b61e962b8b742e24506092b6d52802ef46422b138e216460b40",
+      "accuracy": 0.8075,
+      "macro_f1": 0.4467496542185339,
+      "macro_recall": 0.40375,
+      "macro_precision": 0.5,
+      "per_class": {
+        "inner": {
+          "f1": 0.8934993084370678,
+          "recall": 0.8075,
+          "precision": 1.0
+        },
+        "visualized": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          323,
+          77
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-02",
+      "n_test": 480,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "817d78069bb2b70167ee533a2df1a56152ce11c3013ff8673b6a7ca139487a27",
+      "accuracy": 0.8708333333333333,
+      "macro_f1": 0.46547884187082406,
+      "macro_recall": 0.4354166666666667,
+      "macro_precision": 0.5,
+      "per_class": {
+        "inner": {
+          "f1": 0.9309576837416481,
+          "recall": 0.8708333333333333,
+          "precision": 1.0
+        },
+        "visualized": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          418,
+          62
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-03",
+      "n_test": 280,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "f1a121bdc1a147ebcdcf2e63b867a22f57a70502517f86e4430b136da5f239f4",
+      "accuracy": 0.7928571428571428,
+      "macro_f1": 0.44223107569721115,
+      "macro_recall": 0.3964285714285714,
+      "macro_precision": 0.5,
+      "per_class": {
+        "inner": {
+          "f1": 0.8844621513944223,
+          "recall": 0.7928571428571428,
+          "precision": 1.0
+        },
+        "visualized": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          222,
+          58
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-04",
+      "n_test": 480,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "8ed7aed6f56fbf00853b41ee7f8c71f68ef14bd2dbf6a957db3d41686c92715a",
+      "accuracy": 0.80625,
+      "macro_f1": 0.4463667820069204,
+      "macro_recall": 0.403125,
+      "macro_precision": 0.5,
+      "per_class": {
+        "inner": {
+          "f1": 0.8927335640138409,
+          "recall": 0.80625,
+          "precision": 1.0
+        },
+        "visualized": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          387,
+          93
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-05",
+      "n_test": 480,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "4984781fd0b05cdaef19dc00a753ce06d5368944dd33d92fe4e3cd7965989551",
+      "accuracy": 0.9270833333333334,
+      "macro_f1": 0.4810810810810811,
+      "macro_recall": 0.4635416666666667,
+      "macro_precision": 0.5,
+      "per_class": {
+        "inner": {
+          "f1": 0.9621621621621622,
+          "recall": 0.9270833333333334,
+          "precision": 1.0
+        },
+        "visualized": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          445,
+          35
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-06",
+      "n_test": 432,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "69c3a5dd1f880e2ce2f345dfd20c2e77c8c26a42bf20b6087910c449b691784e",
+      "accuracy": 0.9236111111111112,
+      "macro_f1": 0.48014440433212996,
+      "macro_recall": 0.4618055555555556,
+      "macro_precision": 0.5,
+      "per_class": {
+        "inner": {
+          "f1": 0.9602888086642599,
+          "recall": 0.9236111111111112,
+          "precision": 1.0
+        },
+        "visualized": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          399,
+          33
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-07",
+      "n_test": 480,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "8f064bf12cba46389153f9a0d1198d79921f36d429facf180ae41571cddded87",
+      "accuracy": 0.8375,
+      "macro_f1": 0.4557823129251701,
+      "macro_recall": 0.41875,
+      "macro_precision": 0.5,
+      "per_class": {
+        "inner": {
+          "f1": 0.9115646258503401,
+          "recall": 0.8375,
+          "precision": 1.0
+        },
+        "visualized": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          402,
+          78
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-08",
+      "n_test": 400,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "e0d34261802bc570f8f88cd31c92a198a66f44391ed9017b049457c47d884868",
+      "accuracy": 0.8775,
+      "macro_f1": 0.4673768308921438,
+      "macro_recall": 0.43875,
+      "macro_precision": 0.5,
+      "per_class": {
+        "inner": {
+          "f1": 0.9347536617842876,
+          "recall": 0.8775,
+          "precision": 1.0
+        },
+        "visualized": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          351,
+          49
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-09",
+      "n_test": 480,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "9096a86b6118b6405a903e5bfca8180e429e44b28a6ed7663f41ac529f564c92",
+      "accuracy": 0.8479166666666667,
+      "macro_f1": 0.4588500563697858,
+      "macro_recall": 0.4239583333333333,
+      "macro_precision": 0.5,
+      "per_class": {
+        "inner": {
+          "f1": 0.9177001127395716,
+          "recall": 0.8479166666666667,
+          "precision": 1.0
+        },
+        "visualized": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          407,
+          73
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-10",
+      "n_test": 480,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "1640aa78e358b2c45e74d53c417c84442a8271b2ed78914738b0c5c063a88ad4",
+      "accuracy": 0.9125,
+      "macro_f1": 0.477124183006536,
+      "macro_recall": 0.45625,
+      "macro_precision": 0.5,
+      "per_class": {
+        "inner": {
+          "f1": 0.954248366013072,
+          "recall": 0.9125,
+          "precision": 1.0
+        },
+        "visualized": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          438,
+          42
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "task": "inner_vs_visualized",
+    "protocol_key": "within_subject",
+    "balanced": true,
+    "balanced_counts_per_cell": "{'inner': 2196, 'visualized': 2196}",
+    "feature_bands_hz": "[[1.0, 4.0], [4.0, 8.0], [8.0, 13.0], [13.0, 20.0], [20.0, 30.0], [30.0, 45.0]]",
+    "n_features": 768,
+    "cache": "inner_speech_c012_action_128.0hz_1.0-45.0",
+    "sfreq": 128.0,
+    "tmin": 1.0,
+    "tmax": 3.5,
+    "C": 0.1,
+    "seed": 42,
+    "drop_emg_flagged": false,
+    "omp_num_threads": "4",
+    "threadpool_info": "[{'internal_api': 'openblas', 'num_threads': 4}, {'internal_api': 'openmp', 'num_threads': 4}, {'internal_api': 'openblas', 'num_threads': 4}]"
+  },
+  "notes": "Phase 0 gate: inner_vs_visualized, within-subject-5fold. THE INTERESTING ONE. Both covert, same arrow cue, same session, same electrodes; they differ only in whether covert articulation occurred. Clearing threshold here would be a NON-MUSCULAR covert positive control, which S2 C8 and S17 both failed to supply. Decodes CONDITION, not word identity, on the c012 cache which had ZERO runs against it before this. Trials are SUBSAMPLED per subject per session to the smallest condition count in that cell: the cache is 1128/2236/2276, so unbalanced a majority-class predictor scores 0.4035 against a nominal chance of 0.3333 and every threshold in src/eval/stats.py would be wrong. A high score here is NOT a content result and fires none of PROTOCOL.md's content tripwires, which are about word identity -- do not escalate a passing gate to /verify. OMP_NUM_THREADS is pinned BEFORE the first import here, unlike the existing drivers which set it inside main() after numpy is already loaded."
+}

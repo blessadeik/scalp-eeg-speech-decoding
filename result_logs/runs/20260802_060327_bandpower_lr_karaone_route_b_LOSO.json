@@ -1,0 +1,227 @@
+{
+  "run_id": "20260802_060327_bandpower_lr_karaone_route_b_LOSO",
+  "timestamp": "2026-08-02T06:03:27",
+  "status": "OK",
+  "git_rev": "a8b3f9e",
+  "git_sha": "a8b3f9ee29082c80385213a8f36c7095dd1604db",
+  "dirty_worktree": true,
+  "python": "3.10.13",
+  "device": "cpu",
+  "wall_clock_s": 0.2,
+  "model": "bandpower_lr",
+  "dataset": "karaone_route_b",
+  "protocol": "LOSO",
+  "task": "speech-vs-rest",
+  "task_name": null,
+  "class_names": [
+    "rest",
+    "speech"
+  ],
+  "n_classes": 2,
+  "chance": 0.5,
+  "seed": 42,
+  "cache": "karaone_speech-vs-rest_4.0s_128.0hz_1.0-45.0",
+  "cache_sha256": "a1a8635b7f981fd44144edd0daee2de94f0f27c54db6ddd29d35b097b92ac8c4",
+  "split_hash": "ff1e449d23313aa7853d54e76e7012c52139a4e0c20efa68c7d39cb71d7e9d29",
+  "fold_split_hashes": [
+    "13b05a9d1a072caab7087d55d6bdd74ac789ac8073754d4cf1419f077f74fdbe",
+    "184df721767e3908e0c1a1d5345b237b3eeca47b98960680c2eb960a8e9b5545",
+    "506c1c0b33df1055041c6ac93a9623b659ff1dca42adfee7b74bd37984a53d9f",
+    "3900c2516d9858f905dd5d28ba33e64ad80a4a065d3f6094b2efca9cdb1576df"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.5672348484848485,
+  "acc_std": 0.04500846453907631,
+  "macro_f1": 0.5007668449521003,
+  "n_train": 3168,
+  "n_val": 0,
+  "n_test": 1056,
+  "n_subjects": 4,
+  "per_subject_accuracy": [
+    0.5075757575757576,
+    0.553030303030303,
+    0.6325757575757576,
+    0.5757575757575758
+  ],
+  "per_subject": {
+    "sub-MM12": 0.5075757575757576,
+    "sub-MM14": 0.553030303030303,
+    "sub-MM16": 0.6325757575757576,
+    "sub-MM21": 0.5757575757575758
+  },
+  "validation": {
+    "val_source": "none \u2014 this model performs no model selection; it is fitted once on the training rows and scored once on test",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.5672348484848485,
+    "accuracy_std": 0.04500846453907631,
+    "macro_f1_mean": 0.5007668449521003,
+    "macro_f1_std": 0.08927604218834606,
+    "macro_recall_mean": 0.5672348484848485,
+    "macro_recall_std": 0.04500846453907631,
+    "macro_precision_mean": 0.6713735230742415,
+    "macro_precision_std": 0.08702171441332832,
+    "chance": 0.5
+  },
+  "folds": [
+    {
+      "fold_id": "sub-MM12",
+      "n_test": 264,
+      "n_train": 792,
+      "n_val": 0,
+      "split_hash": "13b05a9d1a072caab7087d55d6bdd74ac789ac8073754d4cf1419f077f74fdbe",
+      "accuracy": 0.5075757575757576,
+      "macro_f1": 0.34995075384498825,
+      "macro_recall": 0.5075757575757576,
+      "macro_precision": 0.7519083969465649,
+      "per_class": {
+        "rest": {
+          "f1": 0.029850746268656716,
+          "recall": 0.015151515151515152,
+          "precision": 1.0
+        },
+        "speech": {
+          "f1": 0.6700507614213198,
+          "recall": 1.0,
+          "precision": 0.5038167938931297
+        }
+      },
+      "confusion": [
+        [
+          2,
+          130
+        ],
+        [
+          0,
+          132
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM14",
+      "n_test": 264,
+      "n_train": 792,
+      "n_val": 0,
+      "split_hash": "184df721767e3908e0c1a1d5345b237b3eeca47b98960680c2eb960a8e9b5545",
+      "accuracy": 0.553030303030303,
+      "macro_f1": 0.5251219512195122,
+      "macro_recall": 0.553030303030303,
+      "macro_precision": 0.569327731092437,
+      "per_class": {
+        "rest": {
+          "f1": 0.6402439024390244,
+          "recall": 0.7954545454545454,
+          "precision": 0.5357142857142857
+        },
+        "speech": {
+          "f1": 0.41,
+          "recall": 0.3106060606060606,
+          "precision": 0.6029411764705882
+        }
+      },
+      "confusion": [
+        [
+          105,
+          27
+        ],
+        [
+          91,
+          41
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM16",
+      "n_test": 264,
+      "n_train": 792,
+      "n_val": 0,
+      "split_hash": "506c1c0b33df1055041c6ac93a9623b659ff1dca42adfee7b74bd37984a53d9f",
+      "accuracy": 0.6325757575757576,
+      "macro_f1": 0.5805199272691532,
+      "macro_recall": 0.6325757575757576,
+      "macro_precision": 0.7632478632478632,
+      "per_class": {
+        "rest": {
+          "f1": 0.7282913165266106,
+          "recall": 0.9848484848484849,
+          "precision": 0.5777777777777777
+        },
+        "speech": {
+          "f1": 0.4327485380116959,
+          "recall": 0.2803030303030303,
+          "precision": 0.9487179487179487
+        }
+      },
+      "confusion": [
+        [
+          130,
+          2
+        ],
+        [
+          95,
+          37
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM21",
+      "n_test": 264,
+      "n_train": 792,
+      "n_val": 0,
+      "split_hash": "3900c2516d9858f905dd5d28ba33e64ad80a4a065d3f6094b2efca9cdb1576df",
+      "accuracy": 0.5757575757575758,
+      "macro_f1": 0.5474747474747474,
+      "macro_recall": 0.5757575757575758,
+      "macro_precision": 0.601010101010101,
+      "per_class": {
+        "rest": {
+          "f1": 0.43434343434343436,
+          "recall": 0.32575757575757575,
+          "precision": 0.6515151515151515
+        },
+        "speech": {
+          "f1": 0.6606060606060606,
+          "recall": 0.8257575757575758,
+          "precision": 0.5505050505050505
+        }
+      },
+      "confusion": [
+        [
+          43,
+          89
+        ],
+        [
+          23,
+          109
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "model": "logreg on log band power",
+    "C": 0.1,
+    "feature_window_s": "[0.0, 4.0]",
+    "feature_bands_hz": "[[1.0, 4.0], [4.0, 8.0], [8.0, 13.0], [13.0, 20.0], [20.0, 30.0], [30.0, 45.0]]",
+    "n_features": 372,
+    "n_channels": 62,
+    "channels": "scalp",
+    "rereference_subset": true,
+    "control_cell": "C4-cached4",
+    "restricted_to_subjects": "['MM12', 'MM14', 'MM16', 'MM21']",
+    "signal_preprocessing": "none \u2014 the original cache, no re-extraction",
+    "seed": 42,
+    "cache": "karaone_speech-vs-rest_4.0s_128.0hz_1.0-45.0",
+    "sfreq": 128.0,
+    "c4_0_reextracted_accuracy": 0.5672
+  },
+  "notes": "Route B control cell C4-cached4: the 14-subject baseline pipeline restricted to the 4 subjects with local raw data, on the ORIGINAL cache. Separates C4's anchor drop into 'the rebuild is unfaithful' vs 'LOSO over 4 subjects trains on 3'."
+}

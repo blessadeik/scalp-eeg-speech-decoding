@@ -1,0 +1,1729 @@
+{
+  "run_id": "20260819_111931_eegnet_karaone_within-subject-5fold",
+  "timestamp": "2026-08-19T11:19:31",
+  "status": "OK",
+  "git_rev": "83302b3",
+  "git_sha": "83302b3d6c4b104a72b3d925276211185a6502e0",
+  "dirty_worktree": true,
+  "python": "3.10.11",
+  "device": "cpu",
+  "wall_clock_s": 204.0,
+  "model": "eegnet",
+  "dataset": "karaone",
+  "protocol": "within-subject-5fold",
+  "task": "7class_action_S17_v2_nonscalp",
+  "task_name": "S17_v2_nonscalp",
+  "class_names": [
+    "spoken//diy/",
+    "spoken//iy/",
+    "spoken//m/",
+    "spoken//n/",
+    "spoken//piy/",
+    "spoken//tiy/",
+    "spoken//uw/"
+  ],
+  "n_classes": 7,
+  "chance": 0.14285714285714285,
+  "seed": 42,
+  "cache": "karaone_spoken_phonemes_t0.0-2.0_128.0hz_1.0-45.0",
+  "cache_sha256": "46b137db98acea3b6855acbfcb3c7c7a59327239da3949f298c9e8761a90f83a",
+  "split_hash": "96d8c5623a128e98344ee46898ead2768ee5e31b391aa563baa3490d1f180416",
+  "fold_split_hashes": [
+    "4182a51ea38ae943a893be1a38c890f8f25bfbbb4d93b83e2ba93a0781e3a496",
+    "194a101011c9e71b1adf9bedad05e20328843178303164360993c0a2de395b0e",
+    "7f9251a3f130fe044e53db62a52824f3b7521b9328bef7e20e3bca9ccae169b6",
+    "059d0fe731216e038f771a376f4d3b7adac0e8f037a45e9fe1b1c5ab4610c6ec",
+    "b111649411351bff154e399b4713ee2197ff0872b5910a0b9df84ab5b9993b02",
+    "9d0d5df6e29799f0bde1573c80e1dc40cddd0a7a987f7512565be49ddbf5afae",
+    "c7f1fd1333cff1ef0d7b80378a3bbc405a68ce2ef5c5cccd785295c958cfb47a",
+    "13f61f2daf84cdd6561b647bc089c061b651fdac76f2e2e004e31185b15ec1ea",
+    "e51e808d369371e4d175312ced4954f249cccdcf2aa3b7260047dc8dd2c930fa",
+    "100113cb7fe955e15d8b8d9382ab0e0eb17c453d44c9ee70760a3af75ef4a207",
+    "f2d8c9de62fd71ac2c8d729709e3498c87fc85956494f9351ebcc5e4fc253603",
+    "12cd50e2178d57981e1791cfcd3df6e47d499bb6b1af63e8c53a82cfeeb79a2d",
+    "8cdbd974e4b0660f2ff3a724179fe77c78c2bd7839c1af40919a8392476ac134"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "per_channel_z",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": "20260819_081011_eegnet_karaone_within-subject-5fold",
+  "leakage_free": true,
+  "accuracy": 0.161942274592877,
+  "acc_std": 0.04395995035716965,
+  "macro_f1": 0.15497752970817896,
+  "n_train": 3592,
+  "n_val": 940,
+  "n_test": 1133,
+  "n_subjects": 13,
+  "per_subject_accuracy": [
+    0.19047619047619047,
+    0.24096385542168675,
+    0.11904761904761904,
+    0.11904761904761904,
+    0.20238095238095238,
+    0.16666666666666666,
+    0.17857142857142858,
+    0.14285714285714285,
+    0.13095238095238096,
+    0.09523809523809523,
+    0.17857142857142858,
+    0.2261904761904762,
+    0.11428571428571428
+  ],
+  "per_subject": {
+    "sub-MM05": 0.19047619047619047,
+    "sub-MM08": 0.24096385542168675,
+    "sub-MM09": 0.11904761904761904,
+    "sub-MM10": 0.11904761904761904,
+    "sub-MM11": 0.20238095238095238,
+    "sub-MM12": 0.16666666666666666,
+    "sub-MM14": 0.17857142857142858,
+    "sub-MM15": 0.14285714285714285,
+    "sub-MM16": 0.13095238095238096,
+    "sub-MM18": 0.09523809523809523,
+    "sub-MM19": 0.17857142857142858,
+    "sub-MM21": 0.2261904761904762,
+    "sub-P02": 0.11428571428571428
+  },
+  "validation": {
+    "val_source": "held-out fraction of training folds (StratifiedShuffleSplit)",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.161942274592877,
+    "accuracy_std": 0.04395995035716965,
+    "macro_f1_mean": 0.15497752970817896,
+    "macro_f1_std": 0.04455078271764224,
+    "macro_recall_mean": 0.1618881118881119,
+    "macro_recall_std": 0.04386288172798116,
+    "macro_precision_mean": 0.1595013574246651,
+    "macro_precision_std": 0.05141274497201955,
+    "chance": 0.14285714285714285
+  },
+  "folds": [
+    {
+      "fold_id": "sub-MM05",
+      "n_test": 105,
+      "n_train": 335,
+      "n_val": 85,
+      "split_hash": "4182a51ea38ae943a893be1a38c890f8f25bfbbb4d93b83e2ba93a0781e3a496",
+      "accuracy": 0.19047619047619047,
+      "macro_f1": 0.18222524234341855,
+      "macro_recall": 0.19047619047619047,
+      "macro_precision": 0.1825589406416474,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.08695652173913043,
+          "recall": 0.06666666666666667,
+          "precision": 0.125
+        },
+        "spoken//iy/": {
+          "f1": 0.21621621621621623,
+          "recall": 0.26666666666666666,
+          "precision": 0.18181818181818182
+        },
+        "spoken//m/": {
+          "f1": 0.16,
+          "recall": 0.13333333333333333,
+          "precision": 0.2
+        },
+        "spoken//n/": {
+          "f1": 0.20689655172413793,
+          "recall": 0.2,
+          "precision": 0.21428571428571427
+        },
+        "spoken//piy/": {
+          "f1": 0.24242424242424243,
+          "recall": 0.26666666666666666,
+          "precision": 0.2222222222222222
+        },
+        "spoken//tiy/": {
+          "f1": 0.06896551724137931,
+          "recall": 0.06666666666666667,
+          "precision": 0.07142857142857142
+        },
+        "spoken//uw/": {
+          "f1": 0.29411764705882354,
+          "recall": 0.3333333333333333,
+          "precision": 0.2631578947368421
+        }
+      },
+      "confusion": [
+        [
+          1,
+          3,
+          0,
+          3,
+          2,
+          3,
+          3
+        ],
+        [
+          1,
+          4,
+          1,
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          2,
+          3,
+          4,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          3,
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          4,
+          2,
+          2
+        ],
+        [
+          2,
+          4,
+          2,
+          2,
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          4,
+          2,
+          1,
+          2,
+          0,
+          5
+        ]
+      ],
+      "val_best_f1": 0.2319,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "f57dd50bfe5400a960e8223016f2e0c52aaa325b4c3f596cca1e7bea012248ba",
+        "dbffb3a9d04db442e1fc83e2bda012087423eb5d3caaa80aaa474c9f1fa806e0",
+        "2845db1990c2d50a2db53b81c2bf356c88d09faab0b344f6b606b0a8ddcdbf8f",
+        "26baaf35592982d38aacab11485866503a4c7f630a5dcd055d4f963adec2a4cb",
+        "9781386d1b7a098f685c0ffcd4537eac2a223a0e81f5481d7016b0d2d1fbf096"
+      ]
+    },
+    {
+      "fold_id": "sub-MM08",
+      "n_test": 83,
+      "n_train": 262,
+      "n_val": 70,
+      "split_hash": "194a101011c9e71b1adf9bedad05e20328843178303164360993c0a2de395b0e",
+      "accuracy": 0.24096385542168675,
+      "macro_f1": 0.23055965285632235,
+      "macro_recall": 0.24025974025974026,
+      "macro_precision": 0.2542140742936851,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.25806451612903225,
+          "recall": 0.3333333333333333,
+          "precision": 0.21052631578947367
+        },
+        "spoken//iy/": {
+          "f1": 0.2222222222222222,
+          "recall": 0.18181818181818182,
+          "precision": 0.2857142857142857
+        },
+        "spoken//m/": {
+          "f1": 0.3448275862068966,
+          "recall": 0.4166666666666667,
+          "precision": 0.29411764705882354
+        },
+        "spoken//n/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//piy/": {
+          "f1": 0.35294117647058826,
+          "recall": 0.25,
+          "precision": 0.6
+        },
+        "spoken//tiy/": {
+          "f1": 0.16,
+          "recall": 0.16666666666666666,
+          "precision": 0.15384615384615385
+        },
+        "spoken//uw/": {
+          "f1": 0.27586206896551724,
+          "recall": 0.3333333333333333,
+          "precision": 0.23529411764705882
+        }
+      },
+      "confusion": [
+        [
+          4,
+          0,
+          2,
+          1,
+          0,
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          1,
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          5,
+          0,
+          1,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          2,
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          1,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          1,
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          4,
+          0,
+          1,
+          1,
+          0,
+          2,
+          4
+        ]
+      ],
+      "val_best_f1": 0.2849,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "1fc854066179332fd1f55708f8c6a8f66c49ff84920475c463b5694d3a93f430",
+        "3b59a9657fefa26b849f4f923c2973a229e9fb5e5de91594142e63a663848141",
+        "20f6fc0b2f554f021176b9160e0c22a9444f8040aa534f02680f4c546a2a6255",
+        "a3728bfd02797c6a478080934ec9dcd1c604686790f133a75e5d99fd9fdc8a60",
+        "7ee2961a6ae06fe9d1c9597f3b438a5e5ebaac1e41e9c2d69dd1227d2c328a00"
+      ]
+    },
+    {
+      "fold_id": "sub-MM09",
+      "n_test": 84,
+      "n_train": 266,
+      "n_val": 70,
+      "split_hash": "7f9251a3f130fe044e53db62a52824f3b7521b9328bef7e20e3bca9ccae169b6",
+      "accuracy": 0.11904761904761904,
+      "macro_f1": 0.1097724607084213,
+      "macro_recall": 0.11904761904761904,
+      "macro_precision": 0.10532931121166414,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.08,
+          "recall": 0.08333333333333333,
+          "precision": 0.07692307692307693
+        },
+        "spoken//iy/": {
+          "f1": 0.13793103448275862,
+          "recall": 0.16666666666666666,
+          "precision": 0.11764705882352941
+        },
+        "spoken//m/": {
+          "f1": 0.16,
+          "recall": 0.16666666666666666,
+          "precision": 0.15384615384615385
+        },
+        "spoken//n/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//piy/": {
+          "f1": 0.19047619047619047,
+          "recall": 0.16666666666666666,
+          "precision": 0.2222222222222222
+        },
+        "spoken//tiy/": {
+          "f1": 0.2,
+          "recall": 0.25,
+          "precision": 0.16666666666666666
+        },
+        "spoken//uw/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          1,
+          3,
+          2,
+          0,
+          2,
+          4,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          1,
+          0,
+          5,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          4,
+          0,
+          0,
+          2
+        ],
+        [
+          3,
+          3,
+          4,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          2,
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          3,
+          1,
+          0,
+          0,
+          3,
+          2
+        ],
+        [
+          3,
+          2,
+          1,
+          0,
+          4,
+          2,
+          0
+        ]
+      ],
+      "val_best_f1": 0.1616,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "2dca30991fbd7423c9bbeef87cc494b4d78a75b2d1375f4e1ef3215cbd169962",
+        "5abefeea0a413022b39dccfccad7ecf8d5cddfb0a36cb80e5d3d39e566682c42",
+        "55cedba71ae924dc684f9dc0b646f88579e2a85ec50adc8a14cf78f6369b193b",
+        "eeeb3d02bb0abc64d458c0b930499cb30e230d202bf573752b402b6b545d7b38",
+        "ae148f1a6ec8780705fb93bfc67c27bf9c10ece93893091c3d70b3eb21024072"
+      ]
+    },
+    {
+      "fold_id": "sub-MM10",
+      "n_test": 84,
+      "n_train": 266,
+      "n_val": 70,
+      "split_hash": "059d0fe731216e038f771a376f4d3b7adac0e8f037a45e9fe1b1c5ab4610c6ec",
+      "accuracy": 0.11904761904761904,
+      "macro_f1": 0.11205605988214683,
+      "macro_recall": 0.11904761904761904,
+      "macro_precision": 0.10709132137703566,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.08695652173913043,
+          "recall": 0.08333333333333333,
+          "precision": 0.09090909090909091
+        },
+        "spoken//iy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//m/": {
+          "f1": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        "spoken//n/": {
+          "f1": 0.13333333333333333,
+          "recall": 0.16666666666666666,
+          "precision": 0.1111111111111111
+        },
+        "spoken//piy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//tiy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//uw/": {
+          "f1": 0.23076923076923078,
+          "recall": 0.25,
+          "precision": 0.21428571428571427
+        }
+      },
+      "confusion": [
+        [
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          4,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          4,
+          5,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          1,
+          2,
+          0,
+          6,
+          1
+        ],
+        [
+          3,
+          1,
+          2,
+          2,
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          1,
+          4,
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          3,
+          3
+        ]
+      ],
+      "val_best_f1": 0.2259,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "3b7d24ac83e58163c7d0b243f9ae27c9b76ff5f3a47b90426c5200a56f4d2c0b",
+        "0f84d49aa000ec7f8dbea1c5f2ae484bca09b1d60b4e724f44340a6fb7f027cb",
+        "77964390b1e95f4c026a55c43d167d5d5295d03b5f9ffda6549e83d4ba61f844",
+        "471144537012e61f25a1c6a2302670e7e02845f64b2dbb657a922a53df61852b",
+        "583368be9e2ef99ca8ccdb84dc76e53c58946800c985e9917f4b62e20bbe741d"
+      ]
+    },
+    {
+      "fold_id": "sub-MM11",
+      "n_test": 84,
+      "n_train": 266,
+      "n_val": 70,
+      "split_hash": "b111649411351bff154e399b4713ee2197ff0872b5910a0b9df84ab5b9993b02",
+      "accuracy": 0.20238095238095238,
+      "macro_f1": 0.20103519668737063,
+      "macro_recall": 0.20238095238095238,
+      "macro_precision": 0.19996669996669997,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//iy/": {
+          "f1": 0.24,
+          "recall": 0.25,
+          "precision": 0.23076923076923078
+        },
+        "spoken//m/": {
+          "f1": 0.4166666666666667,
+          "recall": 0.4166666666666667,
+          "precision": 0.4166666666666667
+        },
+        "spoken//n/": {
+          "f1": 0.17391304347826086,
+          "recall": 0.16666666666666666,
+          "precision": 0.18181818181818182
+        },
+        "spoken//piy/": {
+          "f1": 0.16,
+          "recall": 0.16666666666666666,
+          "precision": 0.15384615384615385
+        },
+        "spoken//tiy/": {
+          "f1": 0.4166666666666667,
+          "recall": 0.4166666666666667,
+          "precision": 0.4166666666666667
+        },
+        "spoken//uw/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          0,
+          3,
+          2,
+          3,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          0,
+          5,
+          0,
+          4,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          1,
+          3,
+          1,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          2,
+          5,
+          3
+        ],
+        [
+          1,
+          3,
+          1,
+          2,
+          3,
+          2,
+          0
+        ]
+      ],
+      "val_best_f1": 0.2305,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "240392c39060ee153c1b1a20e5e2dd8092a6910ebd6909ee1df15f22adc2a0e5",
+        "06b719a689bffd8d030635eae64cf6f88d938b228d0c56555024bea364e146f4",
+        "8173589ce0aa0ed2c37195e9930aa3a59997e2fdd9c34b59c296eb04e56fbfc3",
+        "66d4b1208bb5842319ea331b70398691abb4583910fd87ced854602b4f75a1bb",
+        "67052905b6a684f788d446cf3e1e4884bf5a21bbc6a4b250bce06fa9d4117a1e"
+      ]
+    },
+    {
+      "fold_id": "sub-MM12",
+      "n_test": 84,
+      "n_train": 266,
+      "n_val": 70,
+      "split_hash": "9d0d5df6e29799f0bde1573c80e1dc40cddd0a7a987f7512565be49ddbf5afae",
+      "accuracy": 0.16666666666666666,
+      "macro_f1": 0.15609225508385172,
+      "macro_recall": 0.16666666666666666,
+      "macro_precision": 0.15603285603285602,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.09090909090909091,
+          "recall": 0.08333333333333333,
+          "precision": 0.1
+        },
+        "spoken//iy/": {
+          "f1": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "precision": 0.16666666666666666
+        },
+        "spoken//m/": {
+          "f1": 0.16,
+          "recall": 0.16666666666666666,
+          "precision": 0.15384615384615385
+        },
+        "spoken//n/": {
+          "f1": 0.29411764705882354,
+          "recall": 0.4166666666666667,
+          "precision": 0.22727272727272727
+        },
+        "spoken//piy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//tiy/": {
+          "f1": 0.09523809523809523,
+          "recall": 0.08333333333333333,
+          "precision": 0.1111111111111111
+        },
+        "spoken//uw/": {
+          "f1": 0.2857142857142857,
+          "recall": 0.25,
+          "precision": 0.3333333333333333
+        }
+      },
+      "confusion": [
+        [
+          1,
+          2,
+          2,
+          3,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          3,
+          3,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          1,
+          5,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          3,
+          1,
+          3,
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          3,
+          1,
+          2
+        ],
+        [
+          3,
+          1,
+          1,
+          3,
+          1,
+          0,
+          3
+        ]
+      ],
+      "val_best_f1": 0.14,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "4217ae54b901f0d7d62f1701ce4703e3859122e1d75b9bb72dc7964fce57b8d6",
+        "540403a1e81c4d5bec2de60b0e9724d76573f0a63936a2ce91e1812434ff4aac",
+        "417261d1782757ee75bc3f98f5a545dffb26a1ddd17c0aa84f2bca9773291b5f",
+        "c0c2a3004d7112a3e8a9b12e326e02fc54a201fc20d0641411c53b792fb86ac7",
+        "a251a713de838447e1ed24f91eddd975b2f7654af7cf04d71bc2af897cce5e56"
+      ]
+    },
+    {
+      "fold_id": "sub-MM14",
+      "n_test": 84,
+      "n_train": 266,
+      "n_val": 70,
+      "split_hash": "c7f1fd1333cff1ef0d7b80378a3bbc405a68ce2ef5c5cccd785295c958cfb47a",
+      "accuracy": 0.17857142857142858,
+      "macro_f1": 0.15083935672170967,
+      "macro_recall": 0.1785714285714286,
+      "macro_precision": 0.14860166288737717,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.11764705882352941,
+          "recall": 0.08333333333333333,
+          "precision": 0.2
+        },
+        "spoken//iy/": {
+          "f1": 0.18181818181818182,
+          "recall": 0.16666666666666666,
+          "precision": 0.2
+        },
+        "spoken//m/": {
+          "f1": 0.358974358974359,
+          "recall": 0.5833333333333334,
+          "precision": 0.25925925925925924
+        },
+        "spoken//n/": {
+          "f1": 0.23076923076923078,
+          "recall": 0.25,
+          "precision": 0.21428571428571427
+        },
+        "spoken//piy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//tiy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//uw/": {
+          "f1": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "precision": 0.16666666666666666
+        }
+      },
+      "confusion": [
+        [
+          1,
+          3,
+          4,
+          2,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          2,
+          0,
+          2,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          7,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          3,
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          0,
+          6,
+          4,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          4,
+          2,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          1,
+          3,
+          2
+        ]
+      ],
+      "val_best_f1": 0.1662,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "5591800621c647159687603ffb016254fcae12776997de88212ffb3c418e6ae2",
+        "68b3a088675ba0174a4cf1d7e845ba4a1aae77f3c61f578b385a412e26e03eab",
+        "bfcee6391768503c2849f78479efa58577deba85719f918c1db4a92c74d4e0f0",
+        "8fdf5bd14af0a52d53b00dafaf02282a34a266ac4eff2e5f6ea1eaccad1d9cd3",
+        "648dadce357263006db3e788250e4be5786c3169b54622e5d95f7470b07fe8dc"
+      ]
+    },
+    {
+      "fold_id": "sub-MM15",
+      "n_test": 84,
+      "n_train": 266,
+      "n_val": 70,
+      "split_hash": "13f61f2daf84cdd6561b647bc089c061b651fdac76f2e2e004e31185b15ec1ea",
+      "accuracy": 0.14285714285714285,
+      "macro_f1": 0.13090909090909092,
+      "macro_recall": 0.14285714285714285,
+      "macro_precision": 0.14756671899529042,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//iy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//m/": {
+          "f1": 0.13333333333333333,
+          "recall": 0.08333333333333333,
+          "precision": 0.3333333333333333
+        },
+        "spoken//n/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//piy/": {
+          "f1": 0.16,
+          "recall": 0.16666666666666666,
+          "precision": 0.15384615384615385
+        },
+        "spoken//tiy/": {
+          "f1": 0.30303030303030304,
+          "recall": 0.4166666666666667,
+          "precision": 0.23809523809523808
+        },
+        "spoken//uw/": {
+          "f1": 0.32,
+          "recall": 0.3333333333333333,
+          "precision": 0.3076923076923077
+        }
+      },
+      "confusion": [
+        [
+          0,
+          0,
+          1,
+          4,
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          6,
+          4
+        ],
+        [
+          2,
+          3,
+          0,
+          2,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          1,
+          2,
+          5,
+          1
+        ],
+        [
+          0,
+          5,
+          0,
+          2,
+          0,
+          1,
+          4
+        ]
+      ],
+      "val_best_f1": 0.2071,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "73937a37d2b6e8e884ccecc7d441ea100a75e0b5aaa0116c44a2ff0a17bdbe4e",
+        "481247959dede83a63b7593d5132f407a600514f0a1f29cec3cb105ba0d70dc5",
+        "844271cdfe1f2c3ee291fef82f266085634c3916ab2ceab4e2e62902e7a81556",
+        "fbc273d9c4adc6327c4b03e8a42c904a88cf4b20d4e88cfe10685aa7b8f8223e",
+        "08e960777bc5119883b648ba8a89419f85fc100ff576b43533c83983ddb771c8"
+      ]
+    },
+    {
+      "fold_id": "sub-MM16",
+      "n_test": 84,
+      "n_train": 266,
+      "n_val": 70,
+      "split_hash": "e51e808d369371e4d175312ced4954f249cccdcf2aa3b7260047dc8dd2c930fa",
+      "accuracy": 0.13095238095238096,
+      "macro_f1": 0.12989914872123173,
+      "macro_recall": 0.13095238095238096,
+      "macro_precision": 0.1395674059097323,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "precision": 0.16666666666666666
+        },
+        "spoken//iy/": {
+          "f1": 0.12903225806451613,
+          "recall": 0.16666666666666666,
+          "precision": 0.10526315789473684
+        },
+        "spoken//m/": {
+          "f1": 0.20689655172413793,
+          "recall": 0.25,
+          "precision": 0.17647058823529413
+        },
+        "spoken//n/": {
+          "f1": 0.09090909090909091,
+          "recall": 0.08333333333333333,
+          "precision": 0.1
+        },
+        "spoken//piy/": {
+          "f1": 0.3157894736842105,
+          "recall": 0.25,
+          "precision": 0.42857142857142855
+        },
+        "spoken//tiy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//uw/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          2,
+          3,
+          1,
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          4,
+          0,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          3,
+          1,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          2,
+          3,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          4,
+          2,
+          1,
+          1,
+          3,
+          0
+        ]
+      ],
+      "val_best_f1": 0.1607,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "237c2ce362521299ae8d91d34d9932f824cdf9b15b85bf1dd78016f01b3cfea1",
+        "c2c62a4b9a920b514d55fbf6bf3b58b460fd5b9f1ae8a2482e5f35453ab11e37",
+        "bf2bf628cf43aab1a711d1254ab71eb9d8cac117c41462c46e9340b0864136a4",
+        "1c5f8ffaf67c5b035c4792610a19dfa8cbb01756ad654b0a1424f6c5caf0e9cb",
+        "9c8865f58614512aaa343d316caae2940deadbdf966510c0776bff59b082e638"
+      ]
+    },
+    {
+      "fold_id": "sub-MM18",
+      "n_test": 84,
+      "n_train": 266,
+      "n_val": 70,
+      "split_hash": "100113cb7fe955e15d8b8d9382ab0e0eb17c453d44c9ee70760a3af75ef4a207",
+      "accuracy": 0.09523809523809523,
+      "macro_f1": 0.09535754100971493,
+      "macro_recall": 0.09523809523809523,
+      "macro_precision": 0.09570191713048858,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//iy/": {
+          "f1": 0.07692307692307693,
+          "recall": 0.08333333333333333,
+          "precision": 0.07142857142857142
+        },
+        "spoken//m/": {
+          "f1": 0.4166666666666667,
+          "recall": 0.4166666666666667,
+          "precision": 0.4166666666666667
+        },
+        "spoken//n/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//piy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//tiy/": {
+          "f1": 0.17391304347826086,
+          "recall": 0.16666666666666666,
+          "precision": 0.18181818181818182
+        },
+        "spoken//uw/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          0,
+          2,
+          0,
+          2,
+          3,
+          1,
+          4
+        ],
+        [
+          3,
+          1,
+          1,
+          3,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          5,
+          1,
+          3,
+          1,
+          1
+        ],
+        [
+          3,
+          3,
+          1,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          1,
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          5,
+          2,
+          1
+        ],
+        [
+          3,
+          3,
+          2,
+          0,
+          2,
+          2,
+          0
+        ]
+      ],
+      "val_best_f1": 0.1478,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "eb733e22efe9b50c75470b933b8c10fc3e3922c7b9b82c5d748f369a9e8e726f",
+        "a125d033db1ee852ca8e20e8a30004552df4ded0dc7a119d80d284eeff5899b9",
+        "54ad92513b9272fc8f433f9adcfd2bb25e714d5e8dddc44c9df8d9cc549ed3b4",
+        "b26840e3da4c6daa75f27b3097b2890071fc36484e5e9fce02f5f015d4706b68",
+        "40dbefdf2065ab59fea3a6fe3d83828924e6ff0570efebe895e7408e98364eea"
+      ]
+    },
+    {
+      "fold_id": "sub-MM19",
+      "n_test": 84,
+      "n_train": 266,
+      "n_val": 70,
+      "split_hash": "f2d8c9de62fd71ac2c8d729709e3498c87fc85956494f9351ebcc5e4fc253603",
+      "accuracy": 0.17857142857142858,
+      "macro_f1": 0.1782850482850483,
+      "macro_recall": 0.17857142857142858,
+      "macro_precision": 0.1794610151753009,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.16,
+          "recall": 0.16666666666666666,
+          "precision": 0.15384615384615385
+        },
+        "spoken//iy/": {
+          "f1": 0.07692307692307693,
+          "recall": 0.08333333333333333,
+          "precision": 0.07142857142857142
+        },
+        "spoken//m/": {
+          "f1": 0.09090909090909091,
+          "recall": 0.08333333333333333,
+          "precision": 0.1
+        },
+        "spoken//n/": {
+          "f1": 0.4166666666666667,
+          "recall": 0.4166666666666667,
+          "precision": 0.4166666666666667
+        },
+        "spoken//piy/": {
+          "f1": 0.2727272727272727,
+          "recall": 0.25,
+          "precision": 0.3
+        },
+        "spoken//tiy/": {
+          "f1": 0.23076923076923078,
+          "recall": 0.25,
+          "precision": 0.21428571428571427
+        },
+        "spoken//uw/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          2,
+          2,
+          1,
+          3,
+          0,
+          1,
+          3
+        ],
+        [
+          3,
+          1,
+          2,
+          1,
+          1,
+          4,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          3,
+          1,
+          4
+        ],
+        [
+          2,
+          3,
+          0,
+          5,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          3,
+          0,
+          2,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          2,
+          2,
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          0,
+          3,
+          4,
+          1,
+          1,
+          3,
+          0
+        ]
+      ],
+      "val_best_f1": 0.2117,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "da94f7d92f321f48d3c817babcb4978dde87ff0f6db227d9b287055210dd9d64",
+        "761266ffb3746dfc79894c8b4bd2760b9063865b363e93fde23d2c9bf830569c",
+        "f3a788dafb1022c39c1932ad7c4643b016dea8ff2d69628e81d1e4aacd09d695",
+        "410503afce160656c7608d5ed545e6593a45ddef2445a0e7f840ad4efec68e67",
+        "d3fe75e81dffd2ea250b7833c435d9486c4d7feddc2fc1a4a9b526f194cb05c8"
+      ]
+    },
+    {
+      "fold_id": "sub-MM21",
+      "n_test": 84,
+      "n_train": 266,
+      "n_val": 70,
+      "split_hash": "12cd50e2178d57981e1791cfcd3df6e47d499bb6b1af63e8c53a82cfeeb79a2d",
+      "accuracy": 0.2261904761904762,
+      "macro_f1": 0.23060924519732934,
+      "macro_recall": 0.2261904761904762,
+      "macro_precision": 0.2550802139037433,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.4,
+          "recall": 0.3333333333333333,
+          "precision": 0.5
+        },
+        "spoken//iy/": {
+          "f1": 0.11764705882352941,
+          "recall": 0.08333333333333333,
+          "precision": 0.2
+        },
+        "spoken//m/": {
+          "f1": 0.2608695652173913,
+          "recall": 0.25,
+          "precision": 0.2727272727272727
+        },
+        "spoken//n/": {
+          "f1": 0.17647058823529413,
+          "recall": 0.25,
+          "precision": 0.13636363636363635
+        },
+        "spoken//piy/": {
+          "f1": 0.16666666666666666,
+          "recall": 0.16666666666666666,
+          "precision": 0.16666666666666666
+        },
+        "spoken//tiy/": {
+          "f1": 0.20689655172413793,
+          "recall": 0.25,
+          "precision": 0.17647058823529413
+        },
+        "spoken//uw/": {
+          "f1": 0.2857142857142857,
+          "recall": 0.25,
+          "precision": 0.3333333333333333
+        }
+      },
+      "confusion": [
+        [
+          4,
+          0,
+          0,
+          3,
+          1,
+          3,
+          1
+        ],
+        [
+          0,
+          1,
+          2,
+          6,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          3,
+          3,
+          2,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1,
+          3,
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          2,
+          2,
+          4,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          2,
+          3,
+          3,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          3,
+          2,
+          0,
+          3
+        ]
+      ],
+      "val_best_f1": 0.2173,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "c0f6046f75b53aec92adc6cc989504ef983057d820541fe71f88021643c83d03",
+        "90a36b8eb4374147a18b6bc74812f23d3bcbb816c150771038a7064d97a52516",
+        "a8529eab73f02c607bcbf0956bb5fdefdfad205c8a829eb2d9e6e6f577487384",
+        "03297527feee02733ea0db74126c585ca6e2f255e0d8814f9f800783b151398c",
+        "c4eefb24ab9c13a301644bd017bf900297df4f852f239c73d98ff92b31278a0c"
+      ]
+    },
+    {
+      "fold_id": "sub-P02",
+      "n_test": 105,
+      "n_train": 335,
+      "n_val": 85,
+      "split_hash": "8cdbd974e4b0660f2ff3a724179fe77c78c2bd7839c1af40919a8392476ac134",
+      "accuracy": 0.11428571428571428,
+      "macro_f1": 0.10706758780067051,
+      "macro_recall": 0.1142857142857143,
+      "macro_precision": 0.10234550899512537,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.21428571428571427,
+          "recall": 0.2,
+          "precision": 0.23076923076923078
+        },
+        "spoken//iy/": {
+          "f1": 0.10526315789473684,
+          "recall": 0.13333333333333333,
+          "precision": 0.08695652173913043
+        },
+        "spoken//m/": {
+          "f1": 0.1875,
+          "recall": 0.2,
+          "precision": 0.17647058823529413
+        },
+        "spoken//n/": {
+          "f1": 0.24242424242424243,
+          "recall": 0.26666666666666666,
+          "precision": 0.2222222222222222
+        },
+        "spoken//piy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//tiy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//uw/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          3,
+          3,
+          2,
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          2,
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          0,
+          6,
+          3,
+          2,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          1,
+          4,
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          6,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        [
+          5,
+          3,
+          3,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          5,
+          3,
+          3,
+          2,
+          0
+        ]
+      ],
+      "val_best_f1": 0.1154,
+      "n_inner_folds": 5,
+      "inner_split_hashes": [
+        "b6b827d9d014c72138f2a1d6baae8b07ab532606bf1fa9e053c386cd4da4c949",
+        "b904893390117985c9dd2467dc376a169803110ea2f28b5c76614ce32aca6326",
+        "b1d7c19cf138c8aff47b98cc4e7bae162e8be56f733fd76df4278a76c74e2e3e",
+        "188cf636ef311da20b1ce4981b259d119bd86a3bbb979115a782387dfd7ed4e6",
+        "3a25f47e2db4e95da3d5b165de0892896b9bc5ee79d32cd03daeafcf59d534aa"
+      ]
+    }
+  ],
+  "config": {
+    "model": "eegnet",
+    "eval": "within_subject",
+    "n_folds": 5,
+    "val_frac": 0.2,
+    "seed": 42,
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.3,
+    "patience": 8,
+    "eval_every": 5,
+    "F1": 16,
+    "D": 4,
+    "kern_length": 64,
+    "cell": "v2_nonscalp",
+    "cell_group": "V2",
+    "cell_label": "the 6 non-cortical channels (M1/M2/VEO/HEO/EKG/EMG)",
+    "n_channels": 6,
+    "channel_names": "['M1', 'M2', 'VEO', 'HEO', 'EKG', 'EMG']",
+    "omp_num_threads": 4,
+    "tmin": 0.0,
+    "tmax": 2.0,
+    "sfreq": 128.0,
+    "l_freq": 1.0,
+    "h_freq": 45.0,
+    "cache": "karaone_spoken_phonemes_t0.0-2.0_128.0hz_1.0-45.0",
+    "channels": "nonscalp",
+    "rereference_subset": false,
+    "band_hz": "[1.0, 45.0]",
+    "note": "unreferenced; stored values are orig - mean_68"
+  },
+  "notes": "S17 pipeline validation on KaraOne SPOKEN (V2, EEGNet). no cortex at all; KaraOne's analogue of C8's EXG-only cell. Under audit: 20260819_081011_eegnet_karaone_within-subject-5fold at 0.1712 (all 68 channels including the dedicated EMG channel). The project has no validated positive control since S2 C8 returned MUSCULAR on ds003626 overt speech."
+}

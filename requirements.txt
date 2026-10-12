@@ -1,0 +1,42 @@
+# ── Core EEG / signal processing ──────────────────────────────────────────────
+mne==1.10.1
+mne-bids==0.17.0
+pyriemann==0.9
+
+# ── Deep learning ──────────────────────────────────────────────────────────────
+torch==2.8.0
+torchvision==0.23.0
+
+# ── Scientific Python stack ────────────────────────────────────────────────────
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+matplotlib==3.10.7
+
+# ── Machine learning / evaluation ─────────────────────────────────────────────
+scikit-learn==1.7.2
+
+# ── Data I/O ───────────────────────────────────────────────────────────────────
+pybv==0.7.6          # BrainVision writer (required by mne-bids for KaraOne BIDS export)
+
+# ── Utilities ──────────────────────────────────────────────────────────────────
+tqdm==4.67.1
+
+# ── Config parsing (used in older baseline scripts) ───────────────────────────
+omegaconf>=2.3.0     # used in scripts/train_baseline_riemann.py and src/preprocessing/pipeline.py
+
+# ── Report generation (used in scripts/inventory_datasets.py only) ────────────
+python-docx==1.2.0
+
+# ── Notes ──────────────────────────────────────────────────────────────────────
+# Python 3.10.13 required (see .python-version)
+# Install with:  pip install -r requirements.txt
+# MPS (Apple Silicon GPU) is auto-detected in train_model.py — no extra packages needed.
+# CUDA users: replace torch/torchvision with the appropriate CUDA-enabled builds from pytorch.org
+
+# Phase 3.5, the modern-architecture comparison (ShallowFBCSPNet, EEGConformer).
+# torchaudio MUST match the installed torch or braindecode fails at import with
+# "WinError 127 The specified procedure could not be found": pip pulled 2.11.0
+# against torch 2.8.0 and that combination does not load.
+braindecode==1.2.0
+torchaudio==2.8.0

@@ -1,0 +1,954 @@
+{
+  "run_id": "20260821_220903_bandpower_lr_karaone_SC-LOSO__2",
+  "timestamp": "2026-08-21T22:09:03",
+  "status": "OK",
+  "git_rev": "31cf4cb",
+  "git_sha": "31cf4cb7d192cb0706b01539fd24181fa28aacde",
+  "dirty_worktree": true,
+  "python": "3.10.11",
+  "device": "cpu",
+  "wall_clock_s": 0.1,
+  "model": "bandpower_lr",
+  "dataset": "karaone",
+  "protocol": "SC-LOSO",
+  "task": "S8_calibration_karaone",
+  "task_name": "s8_karaone_prefix_target_only_n3_plateau_8_30",
+  "class_names": [
+    "imagined/gnaw",
+    "imagined/knew",
+    "imagined/pat",
+    "imagined/pot"
+  ],
+  "n_classes": 4,
+  "chance": 0.25,
+  "seed": 42,
+  "cache": "karaone_imagined_words_t0.0-5.0_128.0hz_1.0-45.0",
+  "cache_sha256": "2656535254e2e4127a8c2a4d130d7fc8a47cf83eb5b75a80b9ff1afabc836341",
+  "split_hash": "adffb1910c62f18d4c0dc99d01060bc90ca1254bf2500a3fbba253f493688a1c",
+  "fold_split_hashes": [
+    "6fe52a985ec22944548be18a439d51785cc0378f1d989802b39b0e3c8c37688b",
+    "fdd2a40ce75538b96d35006785c3b15ddd2fb87d53ca309fff77244af45afbfa",
+    "887d5b3ba6d6dd2bba3dd85d89069e9bf88f3a64c6f6d98aeee5aa423afb5c3e",
+    "082a20e78588320ff2c71471e31f922f59bb6caa8e879a14c3d851c691b0ea57",
+    "784498dae9449de79d8cad91a5f54f0d82ffee2d5d7a92bbea6f57daf0148b5f",
+    "7c8ebba31f7abbbcc07ae7e59dfd527d55cee28e2ef7c8386650a916d77aa7e8",
+    "dbcc1d014e978c9146a953a50386ca9736caf7104424d34aee2f5cee4e738c3a",
+    "22eedac663b4d98a5b84c8d98790f06ce7e19df7a0e6a1defa3324f9aab5dd9d",
+    "3a0b1ee037ca0b407856043d73666388bc35caa5538a95d071ffa152abc39b6a",
+    "4820b36583f8041729d41cd0a43be32d70d29e8ea610a4a3e2d91c4b61d75058",
+    "4014d6bea8e01dbbb21e39f4426e9cb79e839a4f7d274ba8fe14af4d8c6c989b",
+    "10f72c13fc36fd7e44c7f80a8c42fda57e80796df4a8ba36785f92851cc48020",
+    "d7073163ce0a9a69370bde2c9e3d2cb6250c3cca584c5a827e6b47a82019f699",
+    "fe106371b302ec4de21e4d5a151ab64c9bd1d348d7694bfd37c1de5763d56b85"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.27678571428571425,
+  "acc_std": 0.07090998920043029,
+  "macro_f1": 0.24317636806247145,
+  "n_train": 168,
+  "n_val": 0,
+  "n_test": 528,
+  "n_subjects": 14,
+  "per_subject_accuracy": [
+    0.25,
+    0.3611111111111111,
+    0.3055555555555556,
+    0.25,
+    0.16666666666666666,
+    0.2222222222222222,
+    0.3055555555555556,
+    0.4444444444444444,
+    0.3055555555555556,
+    0.2222222222222222,
+    0.16666666666666666,
+    0.3055555555555556,
+    0.2777777777777778,
+    0.2916666666666667
+  ],
+  "per_subject": {
+    "sub-MM05/draw0": 0.25,
+    "sub-MM08/draw0": 0.3611111111111111,
+    "sub-MM09/draw0": 0.3055555555555556,
+    "sub-MM10/draw0": 0.25,
+    "sub-MM11/draw0": 0.16666666666666666,
+    "sub-MM12/draw0": 0.2222222222222222,
+    "sub-MM14/draw0": 0.3055555555555556,
+    "sub-MM15/draw0": 0.4444444444444444,
+    "sub-MM16/draw0": 0.3055555555555556,
+    "sub-MM18/draw0": 0.2222222222222222,
+    "sub-MM19/draw0": 0.16666666666666666,
+    "sub-MM20/draw0": 0.3055555555555556,
+    "sub-MM21/draw0": 0.2777777777777778,
+    "sub-P02/draw0": 0.2916666666666667
+  },
+  "validation": {
+    "val_source": "none \u2014 this model performs no model selection; it is fitted once on the training rows and scored once",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.27678571428571425,
+    "accuracy_std": 0.07090998920043029,
+    "macro_f1_mean": 0.24317636806247145,
+    "macro_f1_std": 0.08251047332177576,
+    "macro_recall_mean": 0.27678571428571425,
+    "macro_recall_std": 0.07090998920043028,
+    "macro_precision_mean": 0.25315880431426646,
+    "macro_precision_std": 0.09556358567824391,
+    "chance": 0.25
+  },
+  "folds": [
+    {
+      "fold_id": "sub-MM05/draw0",
+      "n_test": 48,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "6fe52a985ec22944548be18a439d51785cc0378f1d989802b39b0e3c8c37688b",
+      "accuracy": 0.25,
+      "macro_f1": 0.23373015873015873,
+      "macro_recall": 0.25,
+      "macro_precision": 0.2378472222222222,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.2,
+          "recall": 0.16666666666666666,
+          "precision": 0.25
+        },
+        "imagined/knew": {
+          "f1": 0.35714285714285715,
+          "recall": 0.4166666666666667,
+          "precision": 0.3125
+        },
+        "imagined/pat": {
+          "f1": 0.1111111111111111,
+          "recall": 0.08333333333333333,
+          "precision": 0.16666666666666666
+        },
+        "imagined/pot": {
+          "f1": 0.26666666666666666,
+          "recall": 0.3333333333333333,
+          "precision": 0.2222222222222222
+        }
+      },
+      "confusion": [
+        [
+          2,
+          7,
+          0,
+          3
+        ],
+        [
+          1,
+          5,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          1,
+          7
+        ],
+        [
+          4,
+          1,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM08/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "fdd2a40ce75538b96d35006785c3b15ddd2fb87d53ca309fff77244af45afbfa",
+      "accuracy": 0.3611111111111111,
+      "macro_f1": 0.35917919799498743,
+      "macro_recall": 0.3611111111111111,
+      "macro_precision": 0.368452380952381,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.47619047619047616,
+          "recall": 0.5555555555555556,
+          "precision": 0.4166666666666667
+        },
+        "imagined/knew": {
+          "f1": 0.21052631578947367,
+          "recall": 0.2222222222222222,
+          "precision": 0.2
+        },
+        "imagined/pat": {
+          "f1": 0.25,
+          "recall": 0.2222222222222222,
+          "precision": 0.2857142857142857
+        },
+        "imagined/pot": {
+          "f1": 0.5,
+          "recall": 0.4444444444444444,
+          "precision": 0.5714285714285714
+        }
+      },
+      "confusion": [
+        [
+          5,
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          2,
+          2,
+          1
+        ],
+        [
+          2,
+          4,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM09/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "887d5b3ba6d6dd2bba3dd85d89069e9bf88f3a64c6f6d98aeee5aa423afb5c3e",
+      "accuracy": 0.3055555555555556,
+      "macro_f1": 0.3,
+      "macro_recall": 0.3055555555555555,
+      "macro_precision": 0.31666666666666665,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.3333333333333333,
+          "recall": 0.4444444444444444,
+          "precision": 0.26666666666666666
+        },
+        "imagined/knew": {
+          "f1": 0.26666666666666666,
+          "recall": 0.2222222222222222,
+          "precision": 0.3333333333333333
+        },
+        "imagined/pat": {
+          "f1": 0.26666666666666666,
+          "recall": 0.2222222222222222,
+          "precision": 0.3333333333333333
+        },
+        "imagined/pot": {
+          "f1": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        }
+      },
+      "confusion": [
+        [
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          4,
+          2,
+          1,
+          2
+        ],
+        [
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          3,
+          2,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM10/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "082a20e78588320ff2c71471e31f922f59bb6caa8e879a14c3d851c691b0ea57",
+      "accuracy": 0.25,
+      "macro_f1": 0.19952861952861956,
+      "macro_recall": 0.25,
+      "macro_precision": 0.24305555555555555,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "imagined/knew": {
+          "f1": 0.32,
+          "recall": 0.4444444444444444,
+          "precision": 0.25
+        },
+        "imagined/pat": {
+          "f1": 0.2962962962962963,
+          "recall": 0.4444444444444444,
+          "precision": 0.2222222222222222
+        },
+        "imagined/pot": {
+          "f1": 0.18181818181818182,
+          "recall": 0.1111111111111111,
+          "precision": 0.5
+        }
+      },
+      "confusion": [
+        [
+          0,
+          2,
+          6,
+          1
+        ],
+        [
+          0,
+          4,
+          5,
+          0
+        ],
+        [
+          0,
+          5,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM11/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "784498dae9449de79d8cad91a5f54f0d82ffee2d5d7a92bbea6f57daf0148b5f",
+      "accuracy": 0.16666666666666666,
+      "macro_f1": 0.12701612903225806,
+      "macro_recall": 0.16666666666666666,
+      "macro_precision": 0.11688311688311688,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.25,
+          "recall": 0.2222222222222222,
+          "precision": 0.2857142857142857
+        },
+        "imagined/knew": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "imagined/pat": {
+          "f1": 0.25806451612903225,
+          "recall": 0.4444444444444444,
+          "precision": 0.18181818181818182
+        },
+        "imagined/pot": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          2,
+          0,
+          4,
+          3
+        ],
+        [
+          1,
+          0,
+          8,
+          0
+        ],
+        [
+          3,
+          0,
+          4,
+          2
+        ],
+        [
+          1,
+          2,
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM12/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "7c8ebba31f7abbbcc07ae7e59dfd527d55cee28e2ef7c8386650a916d77aa7e8",
+      "accuracy": 0.2222222222222222,
+      "macro_f1": 0.2101461038961039,
+      "macro_recall": 0.2222222222222222,
+      "macro_precision": 0.21158841158841157,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.3,
+          "recall": 0.3333333333333333,
+          "precision": 0.2727272727272727
+        },
+        "imagined/knew": {
+          "f1": 0.14285714285714285,
+          "recall": 0.1111111111111111,
+          "precision": 0.2
+        },
+        "imagined/pat": {
+          "f1": 0.2727272727272727,
+          "recall": 0.3333333333333333,
+          "precision": 0.23076923076923078
+        },
+        "imagined/pot": {
+          "f1": 0.125,
+          "recall": 0.1111111111111111,
+          "precision": 0.14285714285714285
+        }
+      },
+      "confusion": [
+        [
+          3,
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          4,
+          2
+        ],
+        [
+          3,
+          2,
+          3,
+          1
+        ],
+        [
+          3,
+          1,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM14/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "dbcc1d014e978c9146a953a50386ca9736caf7104424d34aee2f5cee4e738c3a",
+      "accuracy": 0.3055555555555556,
+      "macro_f1": 0.2950603318250377,
+      "macro_recall": 0.3055555555555555,
+      "macro_precision": 0.32965686274509803,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.35294117647058826,
+          "recall": 0.3333333333333333,
+          "precision": 0.375
+        },
+        "imagined/knew": {
+          "f1": 0.3076923076923077,
+          "recall": 0.4444444444444444,
+          "precision": 0.23529411764705882
+        },
+        "imagined/pat": {
+          "f1": 0.16666666666666666,
+          "recall": 0.1111111111111111,
+          "precision": 0.3333333333333333
+        },
+        "imagined/pot": {
+          "f1": 0.35294117647058826,
+          "recall": 0.3333333333333333,
+          "precision": 0.375
+        }
+      },
+      "confusion": [
+        [
+          3,
+          5,
+          0,
+          1
+        ],
+        [
+          2,
+          4,
+          1,
+          2
+        ],
+        [
+          1,
+          5,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM15/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "22eedac663b4d98a5b84c8d98790f06ce7e19df7a0e6a1defa3324f9aab5dd9d",
+      "accuracy": 0.4444444444444444,
+      "macro_f1": 0.436031746031746,
+      "macro_recall": 0.4444444444444444,
+      "macro_precision": 0.48159722222222223,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.5333333333333333,
+          "recall": 0.4444444444444444,
+          "precision": 0.6666666666666666
+        },
+        "imagined/knew": {
+          "f1": 0.42857142857142855,
+          "recall": 0.3333333333333333,
+          "precision": 0.6
+        },
+        "imagined/pat": {
+          "f1": 0.56,
+          "recall": 0.7777777777777778,
+          "precision": 0.4375
+        },
+        "imagined/pot": {
+          "f1": 0.2222222222222222,
+          "recall": 0.2222222222222222,
+          "precision": 0.2222222222222222
+        }
+      },
+      "confusion": [
+        [
+          4,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          0,
+          7,
+          2
+        ],
+        [
+          1,
+          1,
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM16/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "3a0b1ee037ca0b407856043d73666388bc35caa5538a95d071ffa152abc39b6a",
+      "accuracy": 0.3055555555555556,
+      "macro_f1": 0.2592592592592593,
+      "macro_recall": 0.3055555555555556,
+      "macro_precision": 0.2436868686868687,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "imagined/knew": {
+          "f1": 0.37037037037037035,
+          "recall": 0.5555555555555556,
+          "precision": 0.2777777777777778
+        },
+        "imagined/pat": {
+          "f1": 0.26666666666666666,
+          "recall": 0.2222222222222222,
+          "precision": 0.3333333333333333
+        },
+        "imagined/pot": {
+          "f1": 0.4,
+          "recall": 0.4444444444444444,
+          "precision": 0.36363636363636365
+        }
+      },
+      "confusion": [
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          1,
+          5,
+          1,
+          2
+        ],
+        [
+          0,
+          5,
+          2,
+          2
+        ],
+        [
+          0,
+          5,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM18/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "4820b36583f8041729d41cd0a43be32d70d29e8ea610a4a3e2d91c4b61d75058",
+      "accuracy": 0.2222222222222222,
+      "macro_f1": 0.21715686274509804,
+      "macro_recall": 0.2222222222222222,
+      "macro_precision": 0.2178030303030303,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.2,
+          "recall": 0.2222222222222222,
+          "precision": 0.18181818181818182
+        },
+        "imagined/knew": {
+          "f1": 0.13333333333333333,
+          "recall": 0.1111111111111111,
+          "precision": 0.16666666666666666
+        },
+        "imagined/pat": {
+          "f1": 0.3,
+          "recall": 0.3333333333333333,
+          "precision": 0.2727272727272727
+        },
+        "imagined/pot": {
+          "f1": 0.23529411764705882,
+          "recall": 0.2222222222222222,
+          "precision": 0.25
+        }
+      },
+      "confusion": [
+        [
+          2,
+          2,
+          2,
+          3
+        ],
+        [
+          3,
+          1,
+          3,
+          2
+        ],
+        [
+          4,
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM19/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "4014d6bea8e01dbbb21e39f4426e9cb79e839a4f7d274ba8fe14af4d8c6c989b",
+      "accuracy": 0.16666666666666666,
+      "macro_f1": 0.15656565656565657,
+      "macro_recall": 0.16666666666666669,
+      "macro_precision": 0.14957264957264957,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "imagined/knew": {
+          "f1": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        "imagined/pat": {
+          "f1": 0.18181818181818182,
+          "recall": 0.2222222222222222,
+          "precision": 0.15384615384615385
+        },
+        "imagined/pot": {
+          "f1": 0.1111111111111111,
+          "recall": 0.1111111111111111,
+          "precision": 0.1111111111111111
+        }
+      },
+      "confusion": [
+        [
+          0,
+          1,
+          5,
+          3
+        ],
+        [
+          1,
+          3,
+          2,
+          3
+        ],
+        [
+          1,
+          4,
+          2,
+          2
+        ],
+        [
+          3,
+          1,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM20/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "10f72c13fc36fd7e44c7f80a8c42fda57e80796df4a8ba36785f92851cc48020",
+      "accuracy": 0.3055555555555556,
+      "macro_f1": 0.2793040293040293,
+      "macro_recall": 0.3055555555555555,
+      "macro_precision": 0.29215686274509806,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.38095238095238093,
+          "recall": 0.4444444444444444,
+          "precision": 0.3333333333333333
+        },
+        "imagined/knew": {
+          "f1": 0.42857142857142855,
+          "recall": 0.3333333333333333,
+          "precision": 0.6
+        },
+        "imagined/pat": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "imagined/pot": {
+          "f1": 0.3076923076923077,
+          "recall": 0.4444444444444444,
+          "precision": 0.23529411764705882
+        }
+      },
+      "confusion": [
+        [
+          4,
+          0,
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          1,
+          4
+        ],
+        [
+          4,
+          0,
+          0,
+          5
+        ],
+        [
+          3,
+          2,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-MM21/draw0",
+      "n_test": 36,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "d7073163ce0a9a69370bde2c9e3d2cb6250c3cca584c5a827e6b47a82019f699",
+      "accuracy": 0.2777777777777778,
+      "macro_f1": 0.15109890109890112,
+      "macro_recall": 0.2777777777777778,
+      "macro_precision": 0.125,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "imagined/knew": {
+          "f1": 0.46153846153846156,
+          "recall": 1.0,
+          "precision": 0.3
+        },
+        "imagined/pat": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "imagined/pot": {
+          "f1": 0.14285714285714285,
+          "recall": 0.1111111111111111,
+          "precision": 0.2
+        }
+      },
+      "confusion": [
+        [
+          0,
+          7,
+          0,
+          2
+        ],
+        [
+          0,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0,
+          2
+        ],
+        [
+          0,
+          7,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "fold_id": "sub-P02/draw0",
+      "n_test": 48,
+      "n_train": 12,
+      "n_val": 0,
+      "split_hash": "fe106371b302ec4de21e4d5a151ab64c9bd1d348d7694bfd37c1de5763d56b85",
+      "accuracy": 0.2916666666666667,
+      "macro_f1": 0.1803921568627451,
+      "macro_recall": 0.29166666666666663,
+      "macro_precision": 0.21025641025641023,
+      "per_class": {
+        "imagined/gnaw": {
+          "f1": 0.13333333333333333,
+          "recall": 0.08333333333333333,
+          "precision": 0.3333333333333333
+        },
+        "imagined/knew": {
+          "f1": 0.47058823529411764,
+          "recall": 1.0,
+          "precision": 0.3076923076923077
+        },
+        "imagined/pat": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "imagined/pot": {
+          "f1": 0.11764705882352941,
+          "recall": 0.08333333333333333,
+          "precision": 0.2
+        }
+      },
+      "confusion": [
+        [
+          1,
+          9,
+          0,
+          2
+        ],
+        [
+          0,
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          2
+        ],
+        [
+          2,
+          8,
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "corpus": "karaone",
+    "strategy": "target_only",
+    "calibration": "prefix",
+    "n_per_class": 3,
+    "n_draws": 1,
+    "bandset": "plateau_8_30",
+    "feature_bands_hz": "[[8.0, 30.0]]",
+    "n_features": 62,
+    "channels": "scalp",
+    "cache": "karaone_imagined_words_t0.0-5.0_128.0hz_1.0-45.0",
+    "sfreq": 128.0,
+    "C": 0.1,
+    "tmin": 0.0,
+    "tmax": 5.0,
+    "seed": 42,
+    "omp_num_threads": 4
+  },
+  "notes": "S8 calibration curve: karaone, target_only, n=3 labelled target trials per class, plateau_8_30, 1 draw(s). **THIS IS NOT SUBJECT-INDEPENDENT PERFORMANCE.** It uses TARGET LABELS, which PROTOCOL.md invariant 3 permits only in an explicitly named calibration experiment. It is a calibration-COST curve and must be reported as such. n=0 is plain LOSO and is asserted equal to it at runtime. The significance threshold RISES with n because calibration trials come out of the test set \u2014 it is recomputed per subject per n rather than held at the n=0 value. `target_only` ignores the source subjects entirely and is the control deciding whether cross-subject data is worth anything at deployment."
+}

@@ -1,0 +1,589 @@
+{
+  "run_id": "20260802_105209_bandpower_lr_karaone_route_b_LOSO",
+  "timestamp": "2026-08-02T10:52:09",
+  "status": "OK",
+  "git_rev": "9e1d35c",
+  "git_sha": "9e1d35c4fe231d80b92d6195e9d217bb0cb991b8",
+  "dirty_worktree": true,
+  "python": "3.10.13",
+  "device": "cpu",
+  "wall_clock_s": 0.3,
+  "model": "bandpower_lr",
+  "dataset": "karaone_route_b",
+  "protocol": "LOSO",
+  "task": "speech-vs-rest",
+  "task_name": null,
+  "class_names": [
+    "rest",
+    "speech"
+  ],
+  "n_classes": 2,
+  "chance": 0.5,
+  "seed": 42,
+  "cache": "karaone_route_b_timeshift_128.0hz_1.0-45.0",
+  "cache_sha256": "18ef89ebba8ebd93fefb9349a25086a7a35871a6b75f4b8aa4f4381c7eeb18dc",
+  "split_hash": "47e8f663c56d897f4c219872236443135c9bd8658f8ec50f91ee7738cedf3019",
+  "fold_split_hashes": [
+    "cbe6c7e8dd33162d27630d4de94d59dab4b553c43b916f47e1a80d04e45dc25d",
+    "68dbf380ecaa498d637ae02f7a30fc9d681bd9deae4b92305d83a2b402c26c8e",
+    "53264450ecd57b0a15588f706c06127d2466216a904a54b8d797ccabbea17178",
+    "cb379f4b4fd00a22fc47561fb01e86d8e5fd86e51ace9deeefbde3d55a2f11df",
+    "561cac1a53d1e9fc1ef119165f45593759cf56033f3386f935cbfaa56086e2ca",
+    "d261b0b66d505b113578718e881b99274ba24de063a42ad9db313654c55a993e",
+    "b7e7f8d08f27c3ef3c46589253bde4401094b7c364ec49fb3ff8fb8b32bfc729",
+    "cfe4a258e9d19675371aa0cfc7c5b4f395375cc156b23cbd561259fa0ead11cd",
+    "ba9f37f8c42bb5f36c4c812224ef6a81d96d42c3017a036c1f9225f77d97c881",
+    "53f7d27404cf566144033386425e56631db5789cf2eec34f48d06c60e58d1df5",
+    "0ce39c490be3cd5c65013fc37ae27ae79e340ec62f71dda4a051243efa696562",
+    "a1a6e2aab1188a5ae06522298f8c06880873999ffb6c0b6afaaf19810c4402df",
+    "ead5ac1cc56bf30770394fe148e42b76f8d219fce85dd4bf4ad562f09d69f5a4",
+    "c62bf65b2bfb255f91064313da739e90702b478a8271c041d4c48a149f0278c7"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.6087224480354252,
+  "acc_std": 0.07109755936808775,
+  "macro_f1": 0.5873128080941202,
+  "n_train": 49738,
+  "n_val": 0,
+  "n_test": 3826,
+  "n_subjects": 14,
+  "per_subject_accuracy": [
+    0.5545454545454546,
+    0.5190839694656488,
+    0.5909090909090909,
+    0.6818181818181818,
+    0.5795454545454546,
+    0.5303030303030303,
+    0.6325757575757576,
+    0.7310606060606061,
+    0.678030303030303,
+    0.6590909090909091,
+    0.6931818181818182,
+    0.4962121212121212,
+    0.5454545454545454,
+    0.6303030303030303
+  ],
+  "per_subject": {
+    "MM05": 0.5545454545454546,
+    "MM08": 0.5190839694656488,
+    "MM09": 0.5909090909090909,
+    "MM10": 0.6818181818181818,
+    "MM11": 0.5795454545454546,
+    "MM12": 0.5303030303030303,
+    "MM14": 0.6325757575757576,
+    "MM15": 0.7310606060606061,
+    "MM16": 0.678030303030303,
+    "MM18": 0.6590909090909091,
+    "MM19": 0.6931818181818182,
+    "MM20": 0.4962121212121212,
+    "MM21": 0.5454545454545454,
+    "P02": 0.6303030303030303
+  },
+  "validation": {
+    "val_source": "none \u2014 this model performs no model selection; it is fitted once on the training rows and scored once on test",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.6087224480354252,
+    "accuracy_std": 0.07109755936808775,
+    "macro_f1_mean": 0.5873128080941202,
+    "macro_f1_std": 0.09220464481408193,
+    "macro_recall_mean": 0.6087224480354252,
+    "macro_recall_std": 0.07109755936808775,
+    "macro_precision_mean": 0.6312192985440983,
+    "macro_precision_std": 0.06910372594301724,
+    "chance": 0.5
+  },
+  "folds": [
+    {
+      "fold_id": "MM05",
+      "n_test": 330,
+      "n_train": 3496,
+      "n_val": 0,
+      "split_hash": "cbe6c7e8dd33162d27630d4de94d59dab4b553c43b916f47e1a80d04e45dc25d",
+      "accuracy": 0.5545454545454546,
+      "macro_f1": 0.4977168949771689,
+      "macro_recall": 0.5545454545454546,
+      "macro_precision": 0.5996376811594203,
+      "per_class": {
+        "rest": {
+          "f1": 0.6666666666666666,
+          "recall": 0.8909090909090909,
+          "precision": 0.532608695652174
+        },
+        "speech": {
+          "f1": 0.3287671232876712,
+          "recall": 0.21818181818181817,
+          "precision": 0.6666666666666666
+        }
+      },
+      "confusion": [
+        [
+          147,
+          18
+        ],
+        [
+          129,
+          36
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM08",
+      "n_test": 262,
+      "n_train": 3564,
+      "n_val": 0,
+      "split_hash": "68dbf380ecaa498d637ae02f7a30fc9d681bd9deae4b92305d83a2b402c26c8e",
+      "accuracy": 0.5190839694656488,
+      "macro_f1": 0.49606154973438354,
+      "macro_recall": 0.5190839694656488,
+      "macro_precision": 0.5233511586452764,
+      "per_class": {
+        "rest": {
+          "f1": 0.3883495145631068,
+          "recall": 0.3053435114503817,
+          "precision": 0.5333333333333333
+        },
+        "speech": {
+          "f1": 0.6037735849056604,
+          "recall": 0.732824427480916,
+          "precision": 0.5133689839572193
+        }
+      },
+      "confusion": [
+        [
+          40,
+          91
+        ],
+        [
+          35,
+          96
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM09",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "53264450ecd57b0a15588f706c06127d2466216a904a54b8d797ccabbea17178",
+      "accuracy": 0.5909090909090909,
+      "macro_f1": 0.5848089468779123,
+      "macro_recall": 0.5909090909090909,
+      "macro_precision": 0.5965853658536585,
+      "per_class": {
+        "rest": {
+          "f1": 0.6351351351351351,
+          "recall": 0.7121212121212122,
+          "precision": 0.573170731707317
+        },
+        "speech": {
+          "f1": 0.5344827586206896,
+          "recall": 0.4696969696969697,
+          "precision": 0.62
+        }
+      },
+      "confusion": [
+        [
+          94,
+          38
+        ],
+        [
+          70,
+          62
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM10",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "cb379f4b4fd00a22fc47561fb01e86d8e5fd86e51ace9deeefbde3d55a2f11df",
+      "accuracy": 0.6818181818181818,
+      "macro_f1": 0.6818181818181818,
+      "macro_recall": 0.6818181818181818,
+      "macro_precision": 0.6818181818181818,
+      "per_class": {
+        "rest": {
+          "f1": 0.6818181818181818,
+          "recall": 0.6818181818181818,
+          "precision": 0.6818181818181818
+        },
+        "speech": {
+          "f1": 0.6818181818181818,
+          "recall": 0.6818181818181818,
+          "precision": 0.6818181818181818
+        }
+      },
+      "confusion": [
+        [
+          90,
+          42
+        ],
+        [
+          42,
+          90
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM11",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "561cac1a53d1e9fc1ef119165f45593759cf56033f3386f935cbfaa56086e2ca",
+      "accuracy": 0.5795454545454546,
+      "macro_f1": 0.5794911532997546,
+      "macro_recall": 0.5795454545454546,
+      "macro_precision": 0.5795865633074935,
+      "per_class": {
+        "rest": {
+          "f1": 0.5842696629213483,
+          "recall": 0.5909090909090909,
+          "precision": 0.5777777777777777
+        },
+        "speech": {
+          "f1": 0.5747126436781609,
+          "recall": 0.5681818181818182,
+          "precision": 0.5813953488372093
+        }
+      },
+      "confusion": [
+        [
+          78,
+          54
+        ],
+        [
+          57,
+          75
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM12",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "d261b0b66d505b113578718e881b99274ba24de063a42ad9db313654c55a993e",
+      "accuracy": 0.5303030303030303,
+      "macro_f1": 0.40798611111111116,
+      "macro_recall": 0.5303030303030303,
+      "macro_precision": 0.6746031746031746,
+      "per_class": {
+        "rest": {
+          "f1": 0.6770833333333334,
+          "recall": 0.9848484848484849,
+          "precision": 0.5158730158730159
+        },
+        "speech": {
+          "f1": 0.1388888888888889,
+          "recall": 0.07575757575757576,
+          "precision": 0.8333333333333334
+        }
+      },
+      "confusion": [
+        [
+          130,
+          2
+        ],
+        [
+          122,
+          10
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM14",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "b7e7f8d08f27c3ef3c46589253bde4401094b7c364ec49fb3ff8fb8b32bfc729",
+      "accuracy": 0.6325757575757576,
+      "macro_f1": 0.6234948173197088,
+      "macro_recall": 0.6325757575757576,
+      "macro_precision": 0.646731880835927,
+      "per_class": {
+        "rest": {
+          "f1": 0.5650224215246636,
+          "recall": 0.4772727272727273,
+          "precision": 0.6923076923076923
+        },
+        "speech": {
+          "f1": 0.6819672131147541,
+          "recall": 0.7878787878787878,
+          "precision": 0.6011560693641619
+        }
+      },
+      "confusion": [
+        [
+          63,
+          69
+        ],
+        [
+          28,
+          104
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM15",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "cfe4a258e9d19675371aa0cfc7c5b4f395375cc156b23cbd561259fa0ead11cd",
+      "accuracy": 0.7310606060606061,
+      "macro_f1": 0.7309641027113146,
+      "macro_recall": 0.7310606060606061,
+      "macro_precision": 0.7313926087706191,
+      "per_class": {
+        "rest": {
+          "f1": 0.7360594795539034,
+          "recall": 0.75,
+          "precision": 0.7226277372262774
+        },
+        "speech": {
+          "f1": 0.7258687258687259,
+          "recall": 0.7121212121212122,
+          "precision": 0.7401574803149606
+        }
+      },
+      "confusion": [
+        [
+          99,
+          33
+        ],
+        [
+          38,
+          94
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM16",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "ba9f37f8c42bb5f36c4c812224ef6a81d96d42c3017a036c1f9225f77d97c881",
+      "accuracy": 0.678030303030303,
+      "macro_f1": 0.6779887209953076,
+      "macro_recall": 0.678030303030303,
+      "macro_precision": 0.6781223083548664,
+      "per_class": {
+        "rest": {
+          "f1": 0.6743295019157088,
+          "recall": 0.6666666666666666,
+          "precision": 0.6821705426356589
+        },
+        "speech": {
+          "f1": 0.6816479400749064,
+          "recall": 0.6893939393939394,
+          "precision": 0.674074074074074
+        }
+      },
+      "confusion": [
+        [
+          88,
+          44
+        ],
+        [
+          41,
+          91
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM18",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "53f7d27404cf566144033386425e56631db5789cf2eec34f48d06c60e58d1df5",
+      "accuracy": 0.6590909090909091,
+      "macro_f1": 0.6571230662664511,
+      "macro_recall": 0.6590909090909092,
+      "macro_precision": 0.662828947368421,
+      "per_class": {
+        "rest": {
+          "f1": 0.6830985915492958,
+          "recall": 0.7348484848484849,
+          "precision": 0.6381578947368421
+        },
+        "speech": {
+          "f1": 0.6311475409836066,
+          "recall": 0.5833333333333334,
+          "precision": 0.6875
+        }
+      },
+      "confusion": [
+        [
+          97,
+          35
+        ],
+        [
+          55,
+          77
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM19",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "0ce39c490be3cd5c65013fc37ae27ae79e340ec62f71dda4a051243efa696562",
+      "accuracy": 0.6931818181818182,
+      "macro_f1": 0.6921881072677808,
+      "macro_recall": 0.6931818181818181,
+      "macro_precision": 0.69570905285191,
+      "per_class": {
+        "rest": {
+          "f1": 0.6746987951807228,
+          "recall": 0.6363636363636364,
+          "precision": 0.717948717948718
+        },
+        "speech": {
+          "f1": 0.7096774193548387,
+          "recall": 0.75,
+          "precision": 0.673469387755102
+        }
+      },
+      "confusion": [
+        [
+          84,
+          48
+        ],
+        [
+          33,
+          99
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM20",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "a1a6e2aab1188a5ae06522298f8c06880873999ffb6c0b6afaaf19810c4402df",
+      "accuracy": 0.4962121212121212,
+      "macro_f1": 0.4908869459306625,
+      "macro_recall": 0.4962121212121212,
+      "macro_precision": 0.49604672057502247,
+      "per_class": {
+        "rest": {
+          "f1": 0.5429553264604811,
+          "recall": 0.5984848484848485,
+          "precision": 0.4968553459119497
+        },
+        "speech": {
+          "f1": 0.4388185654008439,
+          "recall": 0.3939393939393939,
+          "precision": 0.49523809523809526
+        }
+      },
+      "confusion": [
+        [
+          79,
+          53
+        ],
+        [
+          80,
+          52
+        ]
+      ]
+    },
+    {
+      "fold_id": "MM21",
+      "n_test": 264,
+      "n_train": 3562,
+      "n_val": 0,
+      "split_hash": "ead5ac1cc56bf30770394fe148e42b76f8d219fce85dd4bf4ad562f09d69f5a4",
+      "accuracy": 0.5454545454545454,
+      "macro_f1": 0.5089285714285714,
+      "macro_recall": 0.5454545454545454,
+      "macro_precision": 0.5647058823529412,
+      "per_class": {
+        "rest": {
+          "f1": 0.375,
+          "recall": 0.2727272727272727,
+          "precision": 0.6
+        },
+        "speech": {
+          "f1": 0.6428571428571429,
+          "recall": 0.8181818181818182,
+          "precision": 0.5294117647058824
+        }
+      },
+      "confusion": [
+        [
+          36,
+          96
+        ],
+        [
+          24,
+          108
+        ]
+      ]
+    },
+    {
+      "fold_id": "P02",
+      "n_test": 330,
+      "n_train": 3496,
+      "n_val": 0,
+      "split_hash": "c62bf65b2bfb255f91064313da739e90702b478a8271c041d4c48a149f0278c7",
+      "accuracy": 0.6303030303030303,
+      "macro_f1": 0.5929221435793731,
+      "macro_recall": 0.6303030303030304,
+      "macro_precision": 0.7059506531204645,
+      "per_class": {
+        "rest": {
+          "f1": 0.46956521739130436,
+          "recall": 0.32727272727272727,
+          "precision": 0.8307692307692308
+        },
+        "speech": {
+          "f1": 0.7162790697674418,
+          "recall": 0.9333333333333333,
+          "precision": 0.5811320754716981
+        }
+      },
+      "confusion": [
+        [
+          54,
+          111
+        ],
+        [
+          11,
+          154
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "model": "logreg on log band power",
+    "C": 0.1,
+    "feature_window_s": "[0.0, 2.0]",
+    "feature_bands_hz": "[[1.0, 4.0]]",
+    "n_features": 62,
+    "n_channels": 62,
+    "channels": "scalp",
+    "rereference_subset": true,
+    "control_cell": "C4-null-rest 1-4Hz",
+    "window_latencies_s": "{'clearing_onset_2': [-4.9955625000000055, -2.9955625000000055], 'clearing_offset_2': [-2.0, 0.0], 'edge_gap_s': 0.996, 'centre_separation_s': 2.996}",
+    "seed": 42,
+    "cache": "karaone_route_b_timeshift_128.0hz_1.0-45.0",
+    "n_subjects": 14,
+    "sfreq": 128.0,
+    "l_freq": 1.0,
+    "h_freq": 45.0,
+    "signal_preprocessing": "re-extracted from .cnt with the build_route_b_cache.py chain verbatim: 60 Hz notch, 1-45 Hz, pick_types(eeg), CAR over 68, resample 128 Hz"
+  },
+  "notes": "Route B control cell C4-null-rest 1-4Hz: per-band decomposition of C4-null-rest, 1-4 Hz alone \u2014 read against C1's profile on the 14-subject cached contrast"
+}

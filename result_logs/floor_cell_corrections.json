@@ -1,0 +1,55 @@
+{
+ "created": "2026-09-03",
+ "why": "The first conn/pac floor sweep read the LANGUAGE ROIs for every decoder. That is correct for the `conn` effect, which is injected between two language ROIs by construction, and wrong for `cfc`, whose spatial weight is a shared blob centred 15 degrees anterior of the vertex. The language ROIs receive 0.0005 to 0.017 of that weight against the central ROI's 0.36.",
+ "measured": {
+  "corpus": "ds003626",
+  "effect": "cfc",
+  "k": 0.8,
+  "largest_class_F_language_rois": {
+   "clean": 4.02,
+   "injected": 3.06
+  },
+  "largest_class_F_central_roi": {
+   "clean": 1.29,
+   "injected": 289.17
+  }
+ },
+ "superseded": [
+  {
+   "file": "result_logs/synthetic_floor_reference_ds003626_cfc_pac_cells.json",
+   "status": "INVALID_ROI",
+   "reason": "features read over language ROIs; the cfc effect is central",
+   "replaced_by": "result_logs/synthetic_floor_reference_ds003626_cfc_pac_central_cells.json"
+  },
+  {
+   "file": "result_logs/synthetic_floor_reference_bcic2020_cfc_pac_cells.json",
+   "status": "INVALID_ROI",
+   "reason": "features read over language ROIs; the cfc effect is central",
+   "replaced_by": "result_logs/synthetic_floor_reference_bcic2020_cfc_pac_central_cells.json"
+  },
+  {
+   "file": "result_logs/synthetic_floor_reference_karaone_cfc_pac_cells.json",
+   "status": "INVALID_ROI",
+   "reason": "features read over language ROIs; the cfc effect is central",
+   "replaced_by": "result_logs/synthetic_floor_reference_karaone_cfc_pac_central_cells.json"
+  }
+ ],
+ "unaffected": [
+  {
+   "file": "result_logs/synthetic_floor_reference_ds003626_conn_conn_cells.json",
+   "status": "OK",
+   "reason": "the conn effect IS injected between language ROIs, so the language ROI set was the correct one and these cells stand"
+  },
+  {
+   "file": "result_logs/synthetic_floor_reference_bcic2020_conn_conn_cells.json",
+   "status": "OK",
+   "reason": "the conn effect IS injected between language ROIs, so the language ROI set was the correct one and these cells stand"
+  },
+  {
+   "file": "result_logs/synthetic_floor_reference_karaone_conn_conn_cells.json",
+   "status": "OK",
+   "reason": "the conn effect IS injected between language ROIs, so the language ROI set was the correct one and these cells stand"
+  }
+ ],
+ "guard": "scripts/synthetic_floor_reference.py::assert_roi_receives_the_effect now raises rather than letting a cell measure a region the effect never reached."
+}

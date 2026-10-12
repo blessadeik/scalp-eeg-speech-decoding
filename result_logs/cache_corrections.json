@@ -1,0 +1,53 @@
+{
+ "_README": [
+  "Machine-readable corrections to the `cache`, `config.sfreq` and `config.h_freq`",
+  "fields of specific run JSONs. result_logs/ is APPEND-ONLY (PROTOCOL.md style rule),",
+  "so the run JSONs are NOT edited — anything reading them must resolve these fields",
+  "through this record, exactly as label_corrections.json is used for the ds003626",
+  "condition swap.",
+  "",
+  "HOW THE DEFECT IS DETECTABLE, and why it is not merely an assertion: the recorded",
+  "`cache_sha256` was always taken from the bundle that actually loaded, so a run whose",
+  "recorded cache NAME and recorded cache SHA belong to different caches is proven",
+  "mislabelled by its own provenance. Both runs below record sha 55222d1b7138..., which",
+  "is the manifest sha of bcic2020_imagined5_256.0hz_1.0-100.0, not of the 128 Hz cache",
+  "they name. tests/test_run_cache_provenance.py enforces name-sha agreement tree-wide",
+  "so this cannot recur silently.",
+  "",
+  "NO METRIC CHANGES. The features, splits, model and accuracies are unaffected — only",
+  "the recorded provenance was wrong. A 62-100 Hz band cannot exist inside a 1-45 Hz",
+  "passband, so the mislabelled runs were self-evidently impossible as recorded; the",
+  "risk was that a later reader would quietly conclude the band cells were bogus, or",
+  "would compare them against the 128 Hz cells as if the two were commensurable. They",
+  "are not: see docs/DATASETS.md 2.3b on brick-wall masking."
+ ],
+ "found": "2026-08-20",
+ "cause": {
+  "file": "scripts/bcic2020_bandpower.py",
+  "description": [
+   "main() chose the cache into LOCAL variables (`cache, sfreq = (CACHE_WIDE,",
+   "SFREQ_WIDE) if wide else (CACHE, SFREQ)`) but run_cell() read the MODULE-level",
+   "CACHE/SFREQ constants and a hardcoded h_freq=45.0. Only the `wide_*` feature sets",
+   "select the other cache, so only those cells were affected."
+  ],
+  "fixed_in": "run_cell now takes cache/sfreq/h_freq as parameters, passed from main()."
+ },
+ "corrections": [
+  {
+   "run_id": "20260820_141907_bandpower_lr_bcic2020_within-subject-5fold",
+   "feature_set": "wide_45_58",
+   "recorded": {"cache": "bcic2020_imagined5_128.0hz_1.0-45.0", "sfreq": 128.0, "h_freq": 45.0},
+   "actual": {"cache": "bcic2020_imagined5_256.0hz_1.0-100.0", "sfreq": 256.0, "h_freq": 100.0},
+   "evidence": "cache_sha256 55222d1b71389f720b91bad02def8a37f29456d3f243e17ecc8160291fb97924 is the 256 Hz cache's manifest sha",
+   "accuracy_affected": false
+  },
+  {
+   "run_id": "20260820_141927_bandpower_lr_bcic2020_within-subject-5fold",
+   "feature_set": "wide_62_100",
+   "recorded": {"cache": "bcic2020_imagined5_128.0hz_1.0-45.0", "sfreq": 128.0, "h_freq": 45.0},
+   "actual": {"cache": "bcic2020_imagined5_256.0hz_1.0-100.0", "sfreq": 256.0, "h_freq": 100.0},
+   "evidence": "cache_sha256 55222d1b71389f720b91bad02def8a37f29456d3f243e17ecc8160291fb97924 is the 256 Hz cache's manifest sha",
+   "accuracy_affected": false
+  }
+ ]
+}

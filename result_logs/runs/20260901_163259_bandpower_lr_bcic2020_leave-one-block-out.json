@@ -1,0 +1,165 @@
+{
+  "run_id": "20260901_163259_bandpower_lr_bcic2020_leave-one-block-out",
+  "timestamp": "2026-09-01T16:32:59",
+  "status": "OK",
+  "git_rev": "8e1b8cc",
+  "git_sha": "8e1b8ccb8b04ddedf75a9176ea758c328601e78b",
+  "dirty_worktree": true,
+  "python": "3.10.11",
+  "device": "cpu",
+  "wall_clock_s": 0.0,
+  "model": "bandpower_lr",
+  "dataset": "bcic2020",
+  "protocol": "leave-one-block-out",
+  "task": "SHUFFLE_CONTROL_bcic_within_subject",
+  "task_name": "shuffle_bcic_within_subject",
+  "class_names": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "n_classes": 5,
+  "chance": 0.2,
+  "seed": 42,
+  "cache": "bcic2020_imagined5_128.0hz_1.0-45.0",
+  "cache_sha256": "10b6a56559263178eb16d43a85ed9052a7250011150d4d382c018169ab0a0e94",
+  "split_hash": "7c20b24310de60adcc475932a14cdcb7e340f71fcc885983fe633aadf7c24857",
+  "fold_split_hashes": [
+    "shuffle-bcic_within_subject"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "log_bandpower_train_scaler",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": null,
+  "leakage_free": true,
+  "accuracy": 0.315,
+  "acc_std": 0.0,
+  "macro_f1": 0.23954372623574144,
+  "n_train": null,
+  "n_val": 0,
+  "n_test": 1000,
+  "n_subjects": 1,
+  "per_subject_accuracy": [
+    0.315
+  ],
+  "per_subject": {
+    "pooled": 0.315
+  },
+  "validation": {
+    "val_source": "none - this model performs no model selection",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.315,
+    "accuracy_std": 0.0,
+    "macro_f1_mean": 0.23954372623574144,
+    "macro_f1_std": 0.0,
+    "macro_recall_mean": 0.1575,
+    "macro_recall_std": 0.0,
+    "macro_precision_mean": 0.5,
+    "macro_precision_std": 0.0,
+    "chance": 0.2
+  },
+  "folds": [
+    {
+      "fold_id": "pooled",
+      "n_test": 1000,
+      "n_train": null,
+      "n_val": 0,
+      "split_hash": "shuffle-bcic_within_subject",
+      "accuracy": 0.315,
+      "macro_f1": 0.23954372623574144,
+      "macro_recall": 0.1575,
+      "macro_precision": 0.5,
+      "per_class": {
+        "1": {
+          "f1": 0.4790874524714829,
+          "recall": 0.315,
+          "precision": 1.0
+        },
+        "2": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "4": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "5": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          315,
+          685,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "config": {
+    "target": "bcic_within_subject",
+    "n_shuffle": 200,
+    "observed": 0.31468222795795464,
+    "chance": 0.2,
+    "null_mean": 0.19689252359755108,
+    "null_sd": 0.005759448462252714,
+    "null_p95": 0.20566783875110664,
+    "p_empirical": 0.004975124378109453,
+    "p_empirical_floor": 0.004975124378109453,
+    "n_draws_at_or_above_observed": 0,
+    "p_null_mean_above_chance": 0.9999999999994673,
+    "verdict": "OK",
+    "permutation": "within_subject",
+    "seed": 42,
+    "cache": "bcic2020_imagined5_128.0hz_1.0-45.0",
+    "omp_num_threads": "4"
+  },
+  "notes": "Shuffle-label control for bcic_within_subject: the one within-subject positive, 15 of 15 subjects. PROTOCOL.md invariant 5 requires one before any positive result is quoted, and an audit found that none of the four positives this manuscript quotes had one. Labels are permuted WITHIN SUBJECT and the identical pipeline re-run 200 times; a global permutation would also destroy the subject structure, so an inflated null could come from that rather than from the labels. The observed value is recomputed by the SAME code path as the null draws rather than copied from the parent run, so the comparison cannot drift if a loader changes. The null is judged by its MEAN against chance, which is what invariant 5 names, because this project has measured that LOSO nulls land on chance while within-subject nulls land BELOW it, making p_empirical anti-conservative within subject."
+}

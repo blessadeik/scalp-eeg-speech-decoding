@@ -1,0 +1,1742 @@
+{
+  "run_id": "20261005_160126_eegnet_karaone_LOSO",
+  "timestamp": "2026-10-05T16:01:26",
+  "status": "OK",
+  "git_rev": "e62ee7a",
+  "git_sha": "e62ee7af499f0f80c56470cb37463e446abbad0a",
+  "dirty_worktree": true,
+  "python": "3.10.11",
+  "device": "cpu",
+  "wall_clock_s": 636.7,
+  "model": "eegnet",
+  "dataset": "karaone",
+  "protocol": "LOSO",
+  "task": "7class_action_S17pre_v2_nonscalp",
+  "task_name": "S17pre_v2_nonscalp",
+  "class_names": [
+    "spoken//diy/",
+    "spoken//iy/",
+    "spoken//m/",
+    "spoken//n/",
+    "spoken//piy/",
+    "spoken//tiy/",
+    "spoken//uw/"
+  ],
+  "n_classes": 7,
+  "chance": 0.14285714285714285,
+  "seed": 42,
+  "cache": "karaone_preimagery_phonemes_t0.0-2.0_128.0hz_1.0-45.0",
+  "cache_sha256": "39f8953a95643b4e6cf49b9540fa34114f1af31f8a587961e9b7993fa86a08fc",
+  "split_hash": "f047a24a6c8b83e5a134d4648b6318c49ef239acb65a7e690444cffcfaaa7e51",
+  "fold_split_hashes": [
+    "187a7fc3baeccf2397c322009a624aa68ce49530c583eb2468d94ca279938cab",
+    "3129efa0867f135a45378afb58fe9b68e4cff3a5906b91a50ea61d3cb788293a",
+    "bded979d9b82445643f244222a8240d8ccebe7dcada1381cfd845b87bf59317f",
+    "dc9898cfdceddd876a09268a93846cb9843202dc097725fff4e02cbd748ecf82",
+    "74d3a9d12d1297d6761a144925f745ba037079314a64060b785fddf5876e41ad",
+    "8731cdb54d98dffd35d8ec017864a3e5049bcf4c4e72341a02384afcc10eb7b9",
+    "fcdd9fd44baaa5f74bb33cfc755de46e54f010ff18ae88d173a3ed19c606c0e1",
+    "c90863c2a017b9887ba78f3ce564c3ab3c00a46b979a88c0096d89cbceffebb8",
+    "c043a01e595e7644e078be2e1dd046e344ccedaa05cc5526e3fd07f6c357cdec",
+    "7b1c128cd44dac1e18ff13ed4f9500650bd0b482ecee7edaa55fbc3f95748e78",
+    "879a1d6ebe10aa64b4401829527b3d6543b15d80c35c9524bf6ae3239297fbe6",
+    "193bc3253bb8e9db2c2716a0b9003505d05cfd3424384fe25d9ad2b87b7a52c2",
+    "90ee51293b39b418512ea52dfe120370db608c7c347c81fe3a7bec641b4c6657",
+    "cadd40dd9339ac0bdf243d3ba248bf6443bdb7399401c4f29efa6dfaab8064af"
+  ],
+  "alignment_mode": "none",
+  "normalization_mode": "per_channel_z",
+  "uses_target_unlabelled": false,
+  "held_out_condition": null,
+  "held_out_prompts": null,
+  "parent_run_id": "20260819_084343_eegnet_karaone_LOSO",
+  "leakage_free": true,
+  "accuracy": 0.1594085905223312,
+  "acc_std": 0.03440551798382377,
+  "macro_f1": 0.14220825440139354,
+  "n_train": 11630,
+  "n_val": 3788,
+  "n_test": 1186,
+  "n_subjects": 14,
+  "per_subject_accuracy": [
+    0.17142857142857143,
+    0.21686746987951808,
+    0.0875,
+    0.14285714285714285,
+    0.15873015873015872,
+    0.10843373493975904,
+    0.20481927710843373,
+    0.1728395061728395,
+    0.16666666666666666,
+    0.19047619047619047,
+    0.17857142857142858,
+    0.16666666666666666,
+    0.13253012048192772,
+    0.13333333333333333
+  ],
+  "per_subject": {
+    "sub-MM05": 0.17142857142857143,
+    "sub-MM08": 0.21686746987951808,
+    "sub-MM09": 0.0875,
+    "sub-MM10": 0.14285714285714285,
+    "sub-MM11": 0.15873015873015872,
+    "sub-MM12": 0.10843373493975904,
+    "sub-MM14": 0.20481927710843373,
+    "sub-MM15": 0.1728395061728395,
+    "sub-MM16": 0.16666666666666666,
+    "sub-MM18": 0.19047619047619047,
+    "sub-MM19": 0.17857142857142858,
+    "sub-MM20": 0.16666666666666666,
+    "sub-MM21": 0.13253012048192772,
+    "sub-P02": 0.13333333333333333
+  },
+  "validation": {
+    "val_source": "held-out training subjects (GroupShuffleSplit)",
+    "leakage_free": true,
+    "note": "Model selection used data disjoint from the test set."
+  },
+  "shuffle_control": null,
+  "aggregate": {
+    "accuracy_mean": 0.1594085905223312,
+    "accuracy_std": 0.03440551798382377,
+    "macro_f1_mean": 0.14220825440139354,
+    "macro_f1_std": 0.03364714845288337,
+    "macro_recall_mean": 0.16096386606590687,
+    "macro_recall_std": 0.03534399478277851,
+    "macro_precision_mean": 0.15811503998518278,
+    "macro_precision_std": 0.04785949160027873,
+    "chance": 0.14285714285714285
+  },
+  "folds": [
+    {
+      "fold_id": "sub-MM05",
+      "n_test": 105,
+      "n_train": 831,
+      "n_val": 250,
+      "split_hash": "187a7fc3baeccf2397c322009a624aa68ce49530c583eb2468d94ca279938cab",
+      "accuracy": 0.17142857142857143,
+      "macro_f1": 0.16030517101945674,
+      "macro_recall": 0.17142857142857143,
+      "macro_precision": 0.16001430875380457,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.15384615384615385,
+          "recall": 0.13333333333333333,
+          "precision": 0.18181818181818182
+        },
+        "spoken//iy/": {
+          "f1": 0.09090909090909091,
+          "recall": 0.06666666666666667,
+          "precision": 0.14285714285714285
+        },
+        "spoken//m/": {
+          "f1": 0.34285714285714286,
+          "recall": 0.4,
+          "precision": 0.3
+        },
+        "spoken//n/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//piy/": {
+          "f1": 0.125,
+          "recall": 0.13333333333333333,
+          "precision": 0.11764705882352941
+        },
+        "spoken//tiy/": {
+          "f1": 0.14285714285714285,
+          "recall": 0.2,
+          "precision": 0.1111111111111111
+        },
+        "spoken//uw/": {
+          "f1": 0.26666666666666666,
+          "recall": 0.26666666666666666,
+          "precision": 0.26666666666666666
+        }
+      },
+      "confusion": [
+        [
+          2,
+          0,
+          2,
+          2,
+          1,
+          6,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          4,
+          4,
+          2
+        ],
+        [
+          1,
+          2,
+          6,
+          0,
+          3,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          3,
+          0,
+          1,
+          4,
+          3
+        ],
+        [
+          1,
+          1,
+          5,
+          3,
+          2,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          1,
+          3,
+          3,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          3,
+          6,
+          4
+        ]
+      ],
+      "val_best_f1": 0.1892
+    },
+    {
+      "fold_id": "sub-MM08",
+      "n_test": 83,
+      "n_train": 831,
+      "n_val": 272,
+      "split_hash": "3129efa0867f135a45378afb58fe9b68e4cff3a5906b91a50ea61d3cb788293a",
+      "accuracy": 0.21686746987951808,
+      "macro_f1": 0.18555020248568635,
+      "macro_recall": 0.21536796536796537,
+      "macro_precision": 0.20747702589807854,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.36363636363636365,
+          "recall": 0.3333333333333333,
+          "precision": 0.4
+        },
+        "spoken//iy/": {
+          "f1": 0.125,
+          "recall": 0.09090909090909091,
+          "precision": 0.2
+        },
+        "spoken//m/": {
+          "f1": 0.2916666666666667,
+          "recall": 0.5833333333333334,
+          "precision": 0.19444444444444445
+        },
+        "spoken//n/": {
+          "f1": 0.125,
+          "recall": 0.08333333333333333,
+          "precision": 0.25
+        },
+        "spoken//piy/": {
+          "f1": 0.2,
+          "recall": 0.16666666666666666,
+          "precision": 0.25
+        },
+        "spoken//tiy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//uw/": {
+          "f1": 0.1935483870967742,
+          "recall": 0.25,
+          "precision": 0.15789473684210525
+        }
+      },
+      "confusion": [
+        [
+          4,
+          1,
+          4,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          4,
+          1,
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          7,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          4,
+          1,
+          0,
+          0,
+          5
+        ],
+        [
+          2,
+          0,
+          6,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          5,
+          0,
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          6,
+          1,
+          2,
+          0,
+          3
+        ]
+      ],
+      "val_best_f1": 0.1645
+    },
+    {
+      "fold_id": "sub-MM09",
+      "n_test": 80,
+      "n_train": 834,
+      "n_val": 272,
+      "split_hash": "bded979d9b82445643f244222a8240d8ccebe7dcada1381cfd845b87bf59317f",
+      "accuracy": 0.0875,
+      "macro_f1": 0.08354037267080745,
+      "macro_recall": 0.0844155844155844,
+      "macro_precision": 0.08591012162440734,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//iy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//m/": {
+          "f1": 0.2608695652173913,
+          "recall": 0.25,
+          "precision": 0.2727272727272727
+        },
+        "spoken//n/": {
+          "f1": 0.05,
+          "recall": 0.08333333333333333,
+          "precision": 0.03571428571428571
+        },
+        "spoken//piy/": {
+          "f1": 0.1,
+          "recall": 0.09090909090909091,
+          "precision": 0.1111111111111111
+        },
+        "spoken//tiy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//uw/": {
+          "f1": 0.17391304347826086,
+          "recall": 0.16666666666666666,
+          "precision": 0.18181818181818182
+        }
+      },
+      "confusion": [
+        [
+          0,
+          2,
+          1,
+          5,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          6,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          3,
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          4,
+          2,
+          1,
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          4,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          6,
+          3,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          2,
+          4,
+          0,
+          3,
+          2
+        ]
+      ],
+      "val_best_f1": 0.1631
+    },
+    {
+      "fold_id": "sub-MM10",
+      "n_test": 84,
+      "n_train": 830,
+      "n_val": 272,
+      "split_hash": "dc9898cfdceddd876a09268a93846cb9843202dc097725fff4e02cbd748ecf82",
+      "accuracy": 0.14285714285714285,
+      "macro_f1": 0.12682707270942564,
+      "macro_recall": 0.14285714285714285,
+      "macro_precision": 0.24655344655344655,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.15384615384615385,
+          "recall": 0.08333333333333333,
+          "precision": 1.0
+        },
+        "spoken//iy/": {
+          "f1": 0.2222222222222222,
+          "recall": 0.4166666666666667,
+          "precision": 0.15151515151515152
+        },
+        "spoken//m/": {
+          "f1": 0.24,
+          "recall": 0.25,
+          "precision": 0.23076923076923078
+        },
+        "spoken//n/": {
+          "f1": 0.07407407407407407,
+          "recall": 0.08333333333333333,
+          "precision": 0.06666666666666667
+        },
+        "spoken//piy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//tiy/": {
+          "f1": 0.08,
+          "recall": 0.08333333333333333,
+          "precision": 0.07692307692307693
+        },
+        "spoken//uw/": {
+          "f1": 0.11764705882352941,
+          "recall": 0.08333333333333333,
+          "precision": 0.2
+        }
+      },
+      "confusion": [
+        [
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          5,
+          1,
+          4,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          3,
+          2,
+          2,
+          4,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          1,
+          2,
+          3,
+          2
+        ],
+        [
+          0,
+          3,
+          4,
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          7,
+          2,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          7,
+          1,
+          3,
+          0,
+          0,
+          1
+        ]
+      ],
+      "val_best_f1": 0.1664
+    },
+    {
+      "fold_id": "sub-MM11",
+      "n_test": 63,
+      "n_train": 851,
+      "n_val": 272,
+      "split_hash": "74d3a9d12d1297d6761a144925f745ba037079314a64060b785fddf5876e41ad",
+      "accuracy": 0.15873015873015872,
+      "macro_f1": 0.1320664629488159,
+      "macro_recall": 0.1792517006802721,
+      "macro_precision": 0.12489795918367348,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.375,
+          "recall": 0.3333333333333333,
+          "precision": 0.42857142857142855
+        },
+        "spoken//iy/": {
+          "f1": 0.18181818181818182,
+          "recall": 0.25,
+          "precision": 0.14285714285714285
+        },
+        "spoken//m/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//n/": {
+          "f1": 0.25,
+          "recall": 0.5714285714285714,
+          "precision": 0.16
+        },
+        "spoken//piy/": {
+          "f1": 0.11764705882352941,
+          "recall": 0.1,
+          "precision": 0.14285714285714285
+        },
+        "spoken//tiy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//uw/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          3,
+          3,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          4,
+          3,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          6,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          4,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          2,
+          0,
+          3,
+          1,
+          2,
+          0
+        ]
+      ],
+      "val_best_f1": 0.166
+    },
+    {
+      "fold_id": "sub-MM12",
+      "n_test": 83,
+      "n_train": 831,
+      "n_val": 272,
+      "split_hash": "8731cdb54d98dffd35d8ec017864a3e5049bcf4c4e72341a02384afcc10eb7b9",
+      "accuracy": 0.10843373493975904,
+      "macro_f1": 0.08519366979321212,
+      "macro_recall": 0.10822510822510822,
+      "macro_precision": 0.07973189275710284,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.08,
+          "recall": 0.09090909090909091,
+          "precision": 0.07142857142857142
+        },
+        "spoken//iy/": {
+          "f1": 0.08333333333333333,
+          "recall": 0.08333333333333333,
+          "precision": 0.08333333333333333
+        },
+        "spoken//m/": {
+          "f1": 0.17391304347826086,
+          "recall": 0.3333333333333333,
+          "precision": 0.11764705882352941
+        },
+        "spoken//n/": {
+          "f1": 0.10526315789473684,
+          "recall": 0.08333333333333333,
+          "precision": 0.14285714285714285
+        },
+        "spoken//piy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//tiy/": {
+          "f1": 0.15384615384615385,
+          "recall": 0.16666666666666666,
+          "precision": 0.14285714285714285
+        },
+        "spoken//uw/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      },
+      "confusion": [
+        [
+          1,
+          1,
+          4,
+          1,
+          0,
+          4,
+          0
+        ],
+        [
+          3,
+          1,
+          6,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          3,
+          4,
+          1,
+          0,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          6,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          5,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          1,
+          3,
+          2,
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          6,
+          0,
+          1,
+          2,
+          0
+        ]
+      ],
+      "val_best_f1": 0.1816
+    },
+    {
+      "fold_id": "sub-MM14",
+      "n_test": 83,
+      "n_train": 831,
+      "n_val": 272,
+      "split_hash": "fcdd9fd44baaa5f74bb33cfc755de46e54f010ff18ae88d173a3ed19c606c0e1",
+      "accuracy": 0.20481927710843373,
+      "macro_f1": 0.17174329191135912,
+      "macro_recall": 0.20670995670995668,
+      "macro_precision": 0.16162280701754383,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//iy/": {
+          "f1": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "precision": 0.3333333333333333
+        },
+        "spoken//m/": {
+          "f1": 0.21428571428571427,
+          "recall": 0.25,
+          "precision": 0.1875
+        },
+        "spoken//n/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//piy/": {
+          "f1": 0.2702702702702703,
+          "recall": 0.4166666666666667,
+          "precision": 0.2
+        },
+        "spoken//tiy/": {
+          "f1": 0.11764705882352941,
+          "recall": 0.08333333333333333,
+          "precision": 0.2
+        },
+        "spoken//uw/": {
+          "f1": 0.26666666666666666,
+          "recall": 0.36363636363636365,
+          "precision": 0.21052631578947367
+        }
+      },
+      "confusion": [
+        [
+          0,
+          1,
+          2,
+          1,
+          6,
+          0,
+          2
+        ],
+        [
+          0,
+          4,
+          1,
+          1,
+          3,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3,
+          0,
+          4,
+          2,
+          1
+        ],
+        [
+          1,
+          1,
+          4,
+          0,
+          4,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          5,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          5
+        ],
+        [
+          1,
+          2,
+          2,
+          0,
+          2,
+          0,
+          4
+        ]
+      ],
+      "val_best_f1": 0.1733
+    },
+    {
+      "fold_id": "sub-MM15",
+      "n_test": 81,
+      "n_train": 833,
+      "n_val": 272,
+      "split_hash": "c90863c2a017b9887ba78f3ce564c3ab3c00a46b979a88c0096d89cbceffebb8",
+      "accuracy": 0.1728395061728395,
+      "macro_f1": 0.13939806225520512,
+      "macro_recall": 0.17640692640692637,
+      "macro_precision": 0.17227891156462585,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//iy/": {
+          "f1": 0.24,
+          "recall": 0.2727272727272727,
+          "precision": 0.21428571428571427
+        },
+        "spoken//m/": {
+          "f1": 0.18181818181818182,
+          "recall": 0.3333333333333333,
+          "precision": 0.125
+        },
+        "spoken//n/": {
+          "f1": 0.13333333333333333,
+          "recall": 0.08333333333333333,
+          "precision": 0.3333333333333333
+        },
+        "spoken//piy/": {
+          "f1": 0.2777777777777778,
+          "recall": 0.45454545454545453,
+          "precision": 0.2
+        },
+        "spoken//tiy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//uw/": {
+          "f1": 0.14285714285714285,
+          "recall": 0.09090909090909091,
+          "precision": 0.3333333333333333
+        }
+      },
+      "confusion": [
+        [
+          0,
+          3,
+          5,
+          0,
+          3,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          6,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          4,
+          1,
+          4,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          6,
+          1,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          4,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          4,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          3,
+          1,
+          4,
+          0,
+          1
+        ]
+      ],
+      "val_best_f1": 0.1671
+    },
+    {
+      "fold_id": "sub-MM16",
+      "n_test": 84,
+      "n_train": 830,
+      "n_val": 272,
+      "split_hash": "c043a01e595e7644e078be2e1dd046e344ccedaa05cc5526e3fd07f6c357cdec",
+      "accuracy": 0.16666666666666666,
+      "macro_f1": 0.16084668101474825,
+      "macro_recall": 0.16666666666666666,
+      "macro_precision": 0.17671717171717174,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.1111111111111111,
+          "recall": 0.08333333333333333,
+          "precision": 0.16666666666666666
+        },
+        "spoken//iy/": {
+          "f1": 0.21621621621621623,
+          "recall": 0.3333333333333333,
+          "precision": 0.16
+        },
+        "spoken//m/": {
+          "f1": 0.38095238095238093,
+          "recall": 0.3333333333333333,
+          "precision": 0.4444444444444444
+        },
+        "spoken//n/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//piy/": {
+          "f1": 0.11764705882352941,
+          "recall": 0.16666666666666666,
+          "precision": 0.09090909090909091
+        },
+        "spoken//tiy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//uw/": {
+          "f1": 0.3,
+          "recall": 0.25,
+          "precision": 0.375
+        }
+      },
+      "confusion": [
+        [
+          1,
+          3,
+          3,
+          1,
+          3,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          1,
+          2,
+          3,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          4,
+          1,
+          4,
+          0,
+          1
+        ],
+        [
+          1,
+          6,
+          0,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          1,
+          5,
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          6,
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          2,
+          4,
+          1,
+          3
+        ]
+      ],
+      "val_best_f1": 0.1816
+    },
+    {
+      "fold_id": "sub-MM18",
+      "n_test": 84,
+      "n_train": 830,
+      "n_val": 272,
+      "split_hash": "7b1c128cd44dac1e18ff13ed4f9500650bd0b482ecee7edaa55fbc3f95748e78",
+      "accuracy": 0.19047619047619047,
+      "macro_f1": 0.17651315912185478,
+      "macro_recall": 0.19047619047619047,
+      "macro_precision": 0.1765945165945166,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.26666666666666666,
+          "recall": 0.3333333333333333,
+          "precision": 0.2222222222222222
+        },
+        "spoken//iy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//m/": {
+          "f1": 0.16216216216216217,
+          "recall": 0.25,
+          "precision": 0.12
+        },
+        "spoken//n/": {
+          "f1": 0.2608695652173913,
+          "recall": 0.25,
+          "precision": 0.2727272727272727
+        },
+        "spoken//piy/": {
+          "f1": 0.17391304347826086,
+          "recall": 0.16666666666666666,
+          "precision": 0.18181818181818182
+        },
+        "spoken//tiy/": {
+          "f1": 0.2608695652173913,
+          "recall": 0.25,
+          "precision": 0.2727272727272727
+        },
+        "spoken//uw/": {
+          "f1": 0.1111111111111111,
+          "recall": 0.08333333333333333,
+          "precision": 0.16666666666666666
+        }
+      },
+      "confusion": [
+        [
+          4,
+          0,
+          5,
+          2,
+          1,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          1,
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          0,
+          3,
+          3,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          4,
+          3,
+          3,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          4,
+          2,
+          2,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          3,
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          1,
+          5,
+          1,
+          0,
+          2,
+          1
+        ]
+      ],
+      "val_best_f1": 0.1597
+    },
+    {
+      "fold_id": "sub-MM19",
+      "n_test": 84,
+      "n_train": 830,
+      "n_val": 272,
+      "split_hash": "879a1d6ebe10aa64b4401829527b3d6543b15d80c35c9524bf6ae3239297fbe6",
+      "accuracy": 0.17857142857142858,
+      "macro_f1": 0.17454198101527998,
+      "macro_recall": 0.1785714285714286,
+      "macro_precision": 0.20211017053122315,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.1935483870967742,
+          "recall": 0.25,
+          "precision": 0.15789473684210525
+        },
+        "spoken//iy/": {
+          "f1": 0.2857142857142857,
+          "recall": 0.25,
+          "precision": 0.3333333333333333
+        },
+        "spoken//m/": {
+          "f1": 0.2727272727272727,
+          "recall": 0.25,
+          "precision": 0.3
+        },
+        "spoken//n/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//piy/": {
+          "f1": 0.13333333333333333,
+          "recall": 0.08333333333333333,
+          "precision": 0.3333333333333333
+        },
+        "spoken//tiy/": {
+          "f1": 0.17647058823529413,
+          "recall": 0.25,
+          "precision": 0.13636363636363635
+        },
+        "spoken//uw/": {
+          "f1": 0.16,
+          "recall": 0.16666666666666666,
+          "precision": 0.15384615384615385
+        }
+      },
+      "confusion": [
+        [
+          3,
+          2,
+          0,
+          1,
+          0,
+          4,
+          2
+        ],
+        [
+          4,
+          3,
+          1,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          1,
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          1,
+          4,
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          3,
+          0,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          2,
+          0,
+          3,
+          4
+        ],
+        [
+          4,
+          1,
+          0,
+          2,
+          1,
+          2,
+          2
+        ]
+      ],
+      "val_best_f1": 0.1687
+    },
+    {
+      "fold_id": "sub-MM20",
+      "n_test": 84,
+      "n_train": 830,
+      "n_val": 272,
+      "split_hash": "193bc3253bb8e9db2c2716a0b9003505d05cfd3424384fe25d9ad2b87b7a52c2",
+      "accuracy": 0.16666666666666666,
+      "macro_f1": 0.1747079330780519,
+      "macro_recall": 0.16666666666666666,
+      "macro_precision": 0.20035252967583794,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.16,
+          "recall": 0.16666666666666666,
+          "precision": 0.15384615384615385
+        },
+        "spoken//iy/": {
+          "f1": 0.1111111111111111,
+          "recall": 0.08333333333333333,
+          "precision": 0.16666666666666666
+        },
+        "spoken//m/": {
+          "f1": 0.12903225806451613,
+          "recall": 0.16666666666666666,
+          "precision": 0.10526315789473684
+        },
+        "spoken//n/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//piy/": {
+          "f1": 0.42105263157894735,
+          "recall": 0.3333333333333333,
+          "precision": 0.5714285714285714
+        },
+        "spoken//tiy/": {
+          "f1": 0.12903225806451613,
+          "recall": 0.16666666666666666,
+          "precision": 0.10526315789473684
+        },
+        "spoken//uw/": {
+          "f1": 0.2727272727272727,
+          "recall": 0.25,
+          "precision": 0.3
+        }
+      },
+      "confusion": [
+        [
+          2,
+          1,
+          1,
+          3,
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          1,
+          4,
+          3,
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          1,
+          4,
+          3
+        ],
+        [
+          1,
+          1,
+          5,
+          0,
+          0,
+          4,
+          1
+        ],
+        [
+          3,
+          2,
+          2,
+          0,
+          4,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          3,
+          3,
+          1,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          2,
+          0,
+          1,
+          3,
+          3
+        ]
+      ],
+      "val_best_f1": 0.1459
+    },
+    {
+      "fold_id": "sub-MM21",
+      "n_test": 83,
+      "n_train": 830,
+      "n_val": 273,
+      "split_hash": "90ee51293b39b418512ea52dfe120370db608c7c347c81fe3a7bec641b4c6657",
+      "accuracy": 0.13253012048192772,
+      "macro_f1": 0.11211484593837535,
+      "macro_recall": 0.1331168831168831,
+      "macro_precision": 0.1136807636807637,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.125,
+          "recall": 0.08333333333333333,
+          "precision": 0.25
+        },
+        "spoken//iy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//m/": {
+          "f1": 0.16666666666666666,
+          "recall": 0.18181818181818182,
+          "precision": 0.15384615384615385
+        },
+        "spoken//n/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//piy/": {
+          "f1": 0.25,
+          "recall": 0.3333333333333333,
+          "precision": 0.2
+        },
+        "spoken//tiy/": {
+          "f1": 0.06666666666666667,
+          "recall": 0.08333333333333333,
+          "precision": 0.05555555555555555
+        },
+        "spoken//uw/": {
+          "f1": 0.17647058823529413,
+          "recall": 0.25,
+          "precision": 0.13636363636363635
+        }
+      },
+      "confusion": [
+        [
+          1,
+          0,
+          1,
+          0,
+          2,
+          3,
+          5
+        ],
+        [
+          0,
+          0,
+          2,
+          3,
+          2,
+          4,
+          1
+        ],
+        [
+          1,
+          0,
+          2,
+          1,
+          3,
+          0,
+          4
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          0,
+          2,
+          0,
+          4,
+          3,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          2,
+          3,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          4,
+          4,
+          3
+        ]
+      ],
+      "val_best_f1": 0.163
+    },
+    {
+      "fold_id": "sub-P02",
+      "n_test": 105,
+      "n_train": 808,
+      "n_val": 273,
+      "split_hash": "cadd40dd9339ac0bdf243d3ba248bf6443bdb7399401c4f29efa6dfaab8064af",
+      "accuracy": 0.13333333333333333,
+      "macro_f1": 0.10756665565723093,
+      "macro_recall": 0.13333333333333333,
+      "macro_precision": 0.1056689342403628,
+      "per_class": {
+        "spoken//diy/": {
+          "f1": 0.18604651162790697,
+          "recall": 0.26666666666666666,
+          "precision": 0.14285714285714285
+        },
+        "spoken//iy/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//m/": {
+          "f1": 0.16,
+          "recall": 0.13333333333333333,
+          "precision": 0.2
+        },
+        "spoken//n/": {
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "spoken//piy/": {
+          "f1": 0.08333333333333333,
+          "recall": 0.06666666666666667,
+          "precision": 0.1111111111111111
+        },
+        "spoken//tiy/": {
+          "f1": 0.17543859649122806,
+          "recall": 0.3333333333333333,
+          "precision": 0.11904761904761904
+        },
+        "spoken//uw/": {
+          "f1": 0.14814814814814814,
+          "recall": 0.13333333333333333,
+          "precision": 0.16666666666666666
+        }
+      },
+      "confusion": [
+        [
+          4,
+          0,
+          2,
+          0,
+          2,
+          7,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          1,
+          9,
+          2
+        ],
+        [
+          4,
+          0,
+          2,
+          0,
+          2,
+          4,
+          3
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          3,
+          8,
+          0
+        ],
+        [
+          4,
+          2,
+          1,
+          0,
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          1,
+          3,
+          0,
+          0,
+          5,
+          2
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          0,
+          5,
+          2
+        ]
+      ],
+      "val_best_f1": 0.1533
+    }
+  ],
+  "config": {
+    "model": "eegnet",
+    "eval": "loso",
+    "n_folds": 5,
+    "val_frac": 0.2,
+    "seed": 42,
+    "epochs": 100,
+    "batch_size": 32,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.3,
+    "patience": 8,
+    "eval_every": 5,
+    "F1": 16,
+    "D": 4,
+    "kern_length": 64,
+    "cell": "v2_nonscalp",
+    "cell_group": "V2",
+    "cell_label": "the 6 non-cortical channels (M1/M2/VEO/HEO/EKG/EMG)",
+    "n_channels": 6,
+    "channel_names": "['M1', 'M2', 'VEO', 'HEO', 'EKG', 'EMG']",
+    "omp_num_threads": 4,
+    "tmin": 0.0,
+    "tmax": 2.0,
+    "cache": "karaone_preimagery_phonemes_t0.0-2.0_128.0hz_1.0-45.0",
+    "channels": "nonscalp",
+    "rereference_subset": false,
+    "band_hz": "[1.0, 45.0]",
+    "sfreq": 128.0,
+    "l_freq": 1.0,
+    "h_freq": 45.0,
+    "note": "unreferenced; stored values are orig - mean_68"
+  },
+  "notes": "S17 pipeline validation on KaraOne PRE-IMAGERY (rebuilt from the end of rest; scripts/build_karaone_preimagery_cache.py) (V2, EEGNet). no cortex at all; KaraOne's analogue of C8's EXG-only cell. Under audit: 20260819_084343_eegnet_karaone_LOSO at 0.1543 (all 68 channels including the dedicated EMG channel). The project has no validated positive control since S2 C8 returned MUSCULAR on ds003626 overt speech."
+}
